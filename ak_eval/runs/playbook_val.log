@@ -1,0 +1,17 @@
+09:17:28 attempt 1
+200/2417  2.32 s/clip  eta 1.43 h
+400/2417  2.34 s/clip  eta 1.31 h
+600/2417  2.31 s/clip  eta 1.16 h
+800/2417  2.31 s/clip  eta 1.04 h
+1000/2417  2.32 s/clip  eta 0.91 h
+1200/2417  2.32 s/clip  eta 0.78 h
+1400/2417  2.31 s/clip  eta 0.65 h
+1600/2417  2.32 s/clip  eta 0.53 h
+1800/2417  2.33 s/clip  eta 0.40 h
+2000/2417  2.33 s/clip  eta 0.27 h
+2200/2417  2.34 s/clip  eta 0.14 h
+2400/2417  2.33 s/clip  eta 0.01 h
+done 2417 / 2417 skipped 0 5628 s
+2417/2417 clips cached, 1 order(s); checked 200
+|head(cache) - live logits|: max 0.0000, mean 0.00000; top-1 agreement 1.0000
+zero-shot from cached logits (orders averaged; mAP over the classes in this cache, head/mid/tail n/a for subsets): {"mAP": 0.1922, "active_classes": 118, "mAP_head": 0.4175, "mAP_middle": 0.2002, "mAP_tail": 0.1367, "F1_top1": 0.2994, "F1_top2": 0.3037}

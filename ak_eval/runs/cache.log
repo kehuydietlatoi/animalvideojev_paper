@@ -1,0 +1,249 @@
+16:22:54 train 1: attempt 1
+200/21587  0.94 s/clip  eta 5.56 h
+400/21587  0.94 s/clip  eta 5.51 h
+600/21587  0.94 s/clip  eta 5.46 h
+800/21587  0.95 s/clip  eta 5.49 h
+1000/21587  0.96 s/clip  eta 5.48 h
+1200/21587  0.97 s/clip  eta 5.47 h
+1400/21587  0.97 s/clip  eta 5.42 h
+1600/21587  0.96 s/clip  eta 5.34 h
+1800/21587  0.96 s/clip  eta 5.25 h
+2000/21587  0.96 s/clip  eta 5.23 h
+2200/21587  0.96 s/clip  eta 5.15 h
+2400/21587  0.95 s/clip  eta 5.07 h
+2600/21587  0.95 s/clip  eta 5.01 h
+2800/21587  0.95 s/clip  eta 4.98 h
+3000/21587  0.96 s/clip  eta 4.93 h
+3200/21587  0.95 s/clip  eta 4.88 h
+3400/21587  0.95 s/clip  eta 4.81 h
+3600/21587  0.95 s/clip  eta 4.72 h
+3800/21587  0.95 s/clip  eta 4.68 h
+4000/21587  0.95 s/clip  eta 4.64 h
+4200/21587  0.95 s/clip  eta 4.58 h
+4400/21587  0.94 s/clip  eta 4.51 h
+4600/21587  0.94 s/clip  eta 4.44 h
+4800/21587  0.94 s/clip  eta 4.40 h
+5000/21587  0.95 s/clip  eta 4.36 h
+5200/21587  0.95 s/clip  eta 4.32 h
+5400/21587  0.95 s/clip  eta 4.27 h
+5600/21587  0.95 s/clip  eta 4.21 h
+5800/21587  0.95 s/clip  eta 4.16 h
+6000/21587  0.95 s/clip  eta 4.10 h
+6200/21587  0.95 s/clip  eta 4.05 h
+6400/21587  0.95 s/clip  eta 3.99 h
+6600/21587  0.95 s/clip  eta 3.93 h
+6800/21587  0.94 s/clip  eta 3.87 h
+7000/21587  0.94 s/clip  eta 3.82 h
+7200/21587  0.94 s/clip  eta 3.77 h
+7400/21587  0.94 s/clip  eta 3.72 h
+7600/21587  0.94 s/clip  eta 3.66 h
+7800/21587  0.94 s/clip  eta 3.60 h
+8000/21587  0.94 s/clip  eta 3.55 h
+8200/21587  0.94 s/clip  eta 3.50 h
+8400/21587  0.94 s/clip  eta 3.45 h
+8600/21587  0.94 s/clip  eta 3.40 h
+8800/21587  0.94 s/clip  eta 3.35 h
+9000/21587  0.94 s/clip  eta 3.30 h
+9200/21587  0.94 s/clip  eta 3.24 h
+9400/21587  0.94 s/clip  eta 3.19 h
+9600/21587  0.94 s/clip  eta 3.14 h
+9800/21587  0.94 s/clip  eta 3.08 h
+10000/21587  0.94 s/clip  eta 3.03 h
+10200/21587  0.94 s/clip  eta 2.97 h
+10400/21587  0.94 s/clip  eta 2.91 h
+10600/21587  0.94 s/clip  eta 2.85 h
+10800/21587  0.94 s/clip  eta 2.80 h
+11000/21587  0.94 s/clip  eta 2.76 h
+11200/21587  0.94 s/clip  eta 2.70 h
+11400/21587  0.94 s/clip  eta 2.65 h
+11600/21587  0.94 s/clip  eta 2.60 h
+11800/21587  0.94 s/clip  eta 2.54 h
+12000/21587  0.93 s/clip  eta 2.49 h
+12200/21587  0.94 s/clip  eta 2.44 h
+12400/21587  0.94 s/clip  eta 2.39 h
+12600/21587  0.94 s/clip  eta 2.34 h
+12800/21587  0.94 s/clip  eta 2.29 h
+13000/21587  0.94 s/clip  eta 2.23 h
+13200/21587  0.94 s/clip  eta 2.18 h
+13400/21587  0.94 s/clip  eta 2.13 h
+13600/21587  0.94 s/clip  eta 2.08 h
+13800/21587  0.94 s/clip  eta 2.03 h
+14000/21587  0.94 s/clip  eta 1.97 h
+14200/21587  0.94 s/clip  eta 1.92 h
+14400/21587  0.94 s/clip  eta 1.87 h
+14600/21587  0.94 s/clip  eta 1.82 h
+14800/21587  0.94 s/clip  eta 1.76 h
+15000/21587  0.93 s/clip  eta 1.71 h
+15200/21587  0.93 s/clip  eta 1.66 h
+15400/21587  0.93 s/clip  eta 1.61 h
+15600/21587  0.93 s/clip  eta 1.55 h
+15800/21587  0.93 s/clip  eta 1.50 h
+16000/21587  0.93 s/clip  eta 1.45 h
+16200/21587  0.93 s/clip  eta 1.40 h
+16400/21587  0.93 s/clip  eta 1.35 h
+16600/21587  0.93 s/clip  eta 1.29 h
+16800/21587  0.93 s/clip  eta 1.24 h
+17000/21587  0.93 s/clip  eta 1.19 h
+17200/21587  0.93 s/clip  eta 1.14 h
+17400/21587  0.93 s/clip  eta 1.08 h
+17600/21587  0.93 s/clip  eta 1.03 h
+17800/21587  0.93 s/clip  eta 0.98 h
+18000/21587  0.93 s/clip  eta 0.93 h
+18200/21587  0.93 s/clip  eta 0.88 h
+18400/21587  0.93 s/clip  eta 0.82 h
+18600/21587  0.93 s/clip  eta 0.77 h
+18800/21587  0.93 s/clip  eta 0.72 h
+19000/21587  0.93 s/clip  eta 0.67 h
+19200/21587  0.93 s/clip  eta 0.62 h
+19400/21587  0.93 s/clip  eta 0.57 h
+19600/21587  0.93 s/clip  eta 0.51 h
+19800/21587  0.93 s/clip  eta 0.46 h
+20000/21587  0.93 s/clip  eta 0.41 h
+20200/21587  0.93 s/clip  eta 0.36 h
+20400/21587  0.93 s/clip  eta 0.31 h
+20600/21587  0.93 s/clip  eta 0.25 h
+20800/21587  0.93 s/clip  eta 0.20 h
+Invalid NAL unit size (519985340 > 182).
+missing picture in access unit with size 186
+Invalid NAL unit size (519985340 > 182).
+Error splitting the input into NAL units.
+Invalid NAL unit size (-505683329 > 6798).
+missing picture in access unit with size 6802
+Invalid NAL unit size (-505683329 > 6798).
+Error splitting the input into NAL units.
+Traceback (most recent call last):
+  File "/home/dpham/Documents/donghungpham/videojev/ak_eval/cache_feats.py", line 78, in <module>
+    pixels, record = mod.prepare_video(proc, path, fps=fps, max_frames=2048, context=CTX)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/dpham/.cache/huggingface/modules/transformers_modules/VideoJev_hyphen_4B/38850b3ee47a8a0b/processing_videojev.py", line 113, in prepare_video
+    sample = read_video(dict(video_path=str(path), duration=duration), fps, max_frames=max_frames)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/dpham/.cache/huggingface/modules/transformers_modules/VideoJev_hyphen_4B/38850b3ee47a8a0b/videojev_video.py", line 29, in read_video
+    for frame in container.decode(stream):
+                 ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "av/container/input.py", line 255, in decode
+  File "av/packet.py", line 318, in av.packet.Packet.decode
+  File "av/video/stream.py", line 51, in av.video.stream.VideoStream.decode
+  File "av/video/stream.py", line 61, in av.video.stream.VideoStream.decode
+  File "av/codec/context.py", line 725, in av.codec.context.CodecContext.decode
+  File "av/codec/context.py", line 739, in av.codec.context.CodecContext._decode
+  File "av/error.py", line 354, in av.error.err_check
+av.error.InvalidDataError: [Errno 1094995529] Invalid data found when processing input: 'avcodec_send_packet()'; last error log: [h264] missing picture in access unit with size 6802
+21:46:55 train 1: attempt 2
+Invalid NAL unit size (519985340 > 182).
+missing picture in access unit with size 186
+Invalid NAL unit size (519985340 > 182).
+Error splitting the input into NAL units.
+Invalid NAL unit size (-505683329 > 6798).
+missing picture in access unit with size 6802
+Invalid NAL unit size (-505683329 > 6798).
+Error splitting the input into NAL units.
+Traceback (most recent call last):
+  File "/home/dpham/Documents/donghungpham/videojev/ak_eval/cache_feats.py", line 78, in <module>
+    pixels, record = mod.prepare_video(proc, path, fps=fps, max_frames=2048, context=CTX)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/dpham/.cache/huggingface/modules/transformers_modules/VideoJev_hyphen_4B/38850b3ee47a8a0b/processing_videojev.py", line 113, in prepare_video
+    sample = read_video(dict(video_path=str(path), duration=duration), fps, max_frames=max_frames)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/dpham/.cache/huggingface/modules/transformers_modules/VideoJev_hyphen_4B/38850b3ee47a8a0b/videojev_video.py", line 29, in read_video
+    for frame in container.decode(stream):
+                 ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "av/container/input.py", line 255, in decode
+  File "av/packet.py", line 318, in av.packet.Packet.decode
+  File "av/video/stream.py", line 51, in av.video.stream.VideoStream.decode
+  File "av/video/stream.py", line 61, in av.video.stream.VideoStream.decode
+  File "av/codec/context.py", line 725, in av.codec.context.CodecContext.decode
+  File "av/codec/context.py", line 739, in av.codec.context.CodecContext._decode
+  File "av/error.py", line 354, in av.error.err_check
+av.error.InvalidDataError: [Errno 1094995529] Invalid data found when processing input: 'avcodec_send_packet()'; last error log: [h264] missing picture in access unit with size 6802
+21:48:18 train 1: attempt 3
+Invalid NAL unit size (519985340 > 182).
+missing picture in access unit with size 186
+Invalid NAL unit size (519985340 > 182).
+Error splitting the input into NAL units.
+Invalid NAL unit size (-505683329 > 6798).
+missing picture in access unit with size 6802
+Invalid NAL unit size (-505683329 > 6798).
+Error splitting the input into NAL units.
+Traceback (most recent call last):
+  File "/home/dpham/Documents/donghungpham/videojev/ak_eval/cache_feats.py", line 78, in <module>
+    pixels, record = mod.prepare_video(proc, path, fps=fps, max_frames=2048, context=CTX)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/dpham/.cache/huggingface/modules/transformers_modules/VideoJev_hyphen_4B/38850b3ee47a8a0b/processing_videojev.py", line 113, in prepare_video
+    sample = read_video(dict(video_path=str(path), duration=duration), fps, max_frames=max_frames)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/dpham/.cache/huggingface/modules/transformers_modules/VideoJev_hyphen_4B/38850b3ee47a8a0b/videojev_video.py", line 29, in read_video
+    for frame in container.decode(stream):
+                 ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "av/container/input.py", line 255, in decode
+  File "av/packet.py", line 318, in av.packet.Packet.decode
+  File "av/video/stream.py", line 51, in av.video.stream.VideoStream.decode
+  File "av/video/stream.py", line 61, in av.video.stream.VideoStream.decode
+  File "av/codec/context.py", line 725, in av.codec.context.CodecContext.decode
+  File "av/codec/context.py", line 739, in av.codec.context.CodecContext._decode
+  File "av/error.py", line 354, in av.error.err_check
+av.error.InvalidDataError: [Errno 1094995529] Invalid data found when processing input: 'avcodec_send_packet()'; last error log: [h264] missing picture in access unit with size 6802
+21:49:41 train 1: attempt 4
+Invalid NAL unit size (519985340 > 182).
+missing picture in access unit with size 186
+Invalid NAL unit size (519985340 > 182).
+Error splitting the input into NAL units.
+Invalid NAL unit size (-505683329 > 6798).
+missing picture in access unit with size 6802
+Invalid NAL unit size (-505683329 > 6798).
+Error splitting the input into NAL units.
+Traceback (most recent call last):
+  File "/home/dpham/Documents/donghungpham/videojev/ak_eval/cache_feats.py", line 78, in <module>
+    pixels, record = mod.prepare_video(proc, path, fps=fps, max_frames=2048, context=CTX)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/dpham/.cache/huggingface/modules/transformers_modules/VideoJev_hyphen_4B/38850b3ee47a8a0b/processing_videojev.py", line 113, in prepare_video
+    sample = read_video(dict(video_path=str(path), duration=duration), fps, max_frames=max_frames)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/dpham/.cache/huggingface/modules/transformers_modules/VideoJev_hyphen_4B/38850b3ee47a8a0b/videojev_video.py", line 29, in read_video
+    for frame in container.decode(stream):
+                 ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "av/container/input.py", line 255, in decode
+  File "av/packet.py", line 318, in av.packet.Packet.decode
+  File "av/video/stream.py", line 51, in av.video.stream.VideoStream.decode
+  File "av/video/stream.py", line 61, in av.video.stream.VideoStream.decode
+  File "av/codec/context.py", line 725, in av.codec.context.CodecContext.decode
+  File "av/codec/context.py", line 739, in av.codec.context.CodecContext._decode
+  File "av/error.py", line 354, in av.error.err_check
+av.error.InvalidDataError: [Errno 1094995529] Invalid data found when processing input: 'avcodec_send_packet()'; last error log: [h264] missing picture in access unit with size 6802
+21:50:35 train 1 FAILED
+--- relaunch 00:10:18 after skip-unreadable fix
+00:10:18 train 1: attempt 1
+Invalid NAL unit size (519985340 > 182).
+missing picture in access unit with size 186
+Invalid NAL unit size (519985340 > 182).
+Error splitting the input into NAL units.
+Invalid NAL unit size (-505683329 > 6798).
+missing picture in access unit with size 6802
+Invalid NAL unit size (-505683329 > 6798).
+Error splitting the input into NAL units.
+SKIP unreadable ZAKHHVKA InvalidDataError: [Errno 1094995529] Invalid data found when processing input: 'avcodec_send_packet()'; last error log: 
+21000/21587  0.94 s/clip  eta 0.15 h
+21200/21587  0.91 s/clip  eta 0.10 h
+21400/21587  0.94 s/clip  eta 0.05 h
+done 21586 / 21587 skipped 1 745 s
+21586/21587 clips cached, 1 order(s); checked 200
+|head(cache) - live logits|: max 0.0000, mean 0.00000; top-1 agreement 1.0000
+zero-shot from cached logits (orders averaged): {"mAP": 0.1443, "active_classes": 140, "mAP_head": 0.4044, "mAP_middle": 0.1388, "mAP_tail": 0.099, "F1_top1": 0.2248, "F1_top2": 0.2465}
+00:22:58 val 3: attempt 1
+200/2417  2.06 s/clip  eta 1.27 h
+400/2417  2.02 s/clip  eta 1.13 h
+600/2417  2.00 s/clip  eta 1.01 h
+800/2417  2.00 s/clip  eta 0.90 h
+1000/2417  1.99 s/clip  eta 0.78 h
+1200/2417  1.99 s/clip  eta 0.67 h
+1400/2417  1.98 s/clip  eta 0.56 h
+1600/2417  1.99 s/clip  eta 0.45 h
+1800/2417  2.00 s/clip  eta 0.34 h
+2000/2417  2.00 s/clip  eta 0.23 h
+2200/2417  2.00 s/clip  eta 0.12 h
+2400/2417  1.99 s/clip  eta 0.01 h
+done 2417 / 2417 skipped 0 4812 s
+2417/2417 clips cached, 3 order(s); checked 200
+|head(cache) - live logits|: max 0.0000, mean 0.00000; top-1 agreement 1.0000
+zero-shot from cached logits (orders averaged): {"mAP": 0.2112, "active_classes": 118, "mAP_head": 0.4295, "mAP_middle": 0.1903, "mAP_tail": 0.1683, "F1_top1": 0.2264, "F1_top2": 0.2537}
+01:43:19 ALL DONE

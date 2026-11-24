@@ -1,0 +1,2417 @@
+{"clip_id": "AAIHFPKK", "label_ids": [38, 67, 68, 104, 133], "family": "birds"}
+{"clip_id": "AAOAJKBS", "label_ids": [100], "family": "reptiles"}
+{"clip_id": "AAXNMDCC", "label_ids": [68, 102], "family": "birds"}
+{"clip_id": "AAYCBRHB", "label_ids": [15], "family": "birds"}
+{"clip_id": "ABFHKIQR", "label_ids": [39, 102, 133], "family": "reptiles"}
+{"clip_id": "ABTJZVEI", "label_ids": [2, 40, 104, 133], "family": "birds"}
+{"clip_id": "ABXWIZLK", "label_ids": [90], "family": "birds"}
+{"clip_id": "ACCYACJH", "label_ids": [7, 40, 78], "family": "insects"}
+{"clip_id": "ACIOCKOU", "label_ids": [13, 15, 40, 67, 102, 105, 110, 133], "family": "birds"}
+{"clip_id": "ACIOMPKK", "label_ids": [38], "family": "birds"}
+{"clip_id": "ACJGHCDA", "label_ids": [2], "family": "insects"}
+{"clip_id": "ACQKWWWK", "label_ids": [123], "family": "sea_animals"}
+{"clip_id": "ACQNBEOD", "label_ids": [2, 15, 102], "family": "birds"}
+{"clip_id": "ACTNXSOM", "label_ids": [48, 52, 101], "family": "birds"}
+{"clip_id": "ACYXOMME", "label_ids": [68], "family": "birds"}
+{"clip_id": "ACZHYBOE", "label_ids": [15, 102], "family": "birds"}
+{"clip_id": "ACZJMJIR", "label_ids": [15], "family": "birds"}
+{"clip_id": "ADOHVPTK", "label_ids": [68], "family": "birds"}
+{"clip_id": "ADPZTMCV", "label_ids": [85], "family": "insects"}
+{"clip_id": "ADRLLJWU", "label_ids": [133], "family": "birds"}
+{"clip_id": "ADWTXIQR", "label_ids": [1, 8, 39, 62, 97, 102, 120], "family": "reptiles"}
+{"clip_id": "AEPJJHSA", "label_ids": [2, 15, 52, 102], "family": "birds"}
+{"clip_id": "AERZRNQN", "label_ids": [2, 15], "family": "birds"}
+{"clip_id": "AFGHLSEB", "label_ids": [15, 102], "family": "birds"}
+{"clip_id": "AFGNOJVY", "label_ids": [102], "family": "birds"}
+{"clip_id": "AFOLADSN", "label_ids": [100], "family": "reptiles"}
+{"clip_id": "AFXMXEWB", "label_ids": [33], "family": "birds"}
+{"clip_id": "AFXPVMHZ", "label_ids": [18], "family": "reptiles"}
+{"clip_id": "AGBKOFGA", "label_ids": [15, 128], "family": "birds"}
+{"clip_id": "AGELRXDO", "label_ids": [133], "family": "mammals"}
+{"clip_id": "AGEUEZQJ", "label_ids": [47], "family": "sea_animals"}
+{"clip_id": "AGFIVTFT", "label_ids": [38, 102], "family": "birds"}
+{"clip_id": "AHAEZVYU", "label_ids": [133], "family": "mammals"}
+{"clip_id": "AHFKPZJZ", "label_ids": [2, 69, 102], "family": "birds"}
+{"clip_id": "AHOOGCIN", "label_ids": [12, 78], "family": "insects"}
+{"clip_id": "AIAPAZJZ", "label_ids": [102, 133], "family": "birds"}
+{"clip_id": "AIOPYMVW", "label_ids": [2, 10, 58, 68, 78, 102, 104, 118, 128], "family": "birds"}
+{"clip_id": "AIPNOBRS", "label_ids": [58, 133], "family": "insects"}
+{"clip_id": "AITARXDO", "label_ids": [133], "family": "mammals"}
+{"clip_id": "AJHTPBRS", "label_ids": [52], "family": "insects"}
+{"clip_id": "AJKCKVMP", "label_ids": [15], "family": "birds"}
+{"clip_id": "AJZFOVEI", "label_ids": [102, 103], "family": "birds"}
+{"clip_id": "AKCOBVKA", "label_ids": [90], "family": "birds"}
+{"clip_id": "AKLIHMVW", "label_ids": [15, 68, 102], "family": "birds"}
+{"clip_id": "AKUVTOXJ", "label_ids": [133], "family": "reptiles"}
+{"clip_id": "AKWFUBXG", "label_ids": [2], "family": "birds"}
+{"clip_id": "ALBTDLSQ", "label_ids": [68], "family": "birds"}
+{"clip_id": "ALKXHFAU", "label_ids": [44, 78], "family": "insects"}
+{"clip_id": "ALSLJZQJ", "label_ids": [139], "family": "reptiles"}
+{"clip_id": "ALZXBJKQ", "label_ids": [7, 40], "family": "insects"}
+{"clip_id": "AMAGFKTH", "label_ids": [15, 102], "family": "birds"}
+{"clip_id": "AMCTZTHG", "label_ids": [67], "family": "mammals"}
+{"clip_id": "AMPSJPKK", "label_ids": [27, 40, 52, 69, 102, 114, 133], "family": "birds"}
+{"clip_id": "ANGIMFFP", "label_ids": [40, 78], "family": "sea_animals"}
+{"clip_id": "ANQTDSDK", "label_ids": [133], "family": "reptiles"}
+{"clip_id": "AONYWBSK", "label_ids": [123], "family": "fish"}
+{"clip_id": "APAHPMZL", "label_ids": [68], "family": "insects"}
+{"clip_id": "APBGPVOG", "label_ids": [78, 94, 102], "family": "reptiles"}
+{"clip_id": "APPQWCNX", "label_ids": [13], "family": "mammals"}
+{"clip_id": "APQKUYUQ", "label_ids": [78, 102], "family": "insects"}
+{"clip_id": "APRODHEB", "label_ids": [2], "family": "insects"}
+{"clip_id": "APXNBRDX", "label_ids": [38], "family": "birds"}
+{"clip_id": "APXYUHVR", "label_ids": [68, 78], "family": "reptiles"}
+{"clip_id": "AQEOBXPO", "label_ids": [73], "family": "reptiles"}
+{"clip_id": "AQKVYDCC", "label_ids": [102], "family": "birds"}
+{"clip_id": "ARSYELDC", "label_ids": [68], "family": "reptiles"}
+{"clip_id": "ARWOAPIF", "label_ids": [47], "family": "mammals"}
+{"clip_id": "ASDHNXGD", "label_ids": [123, 133], "family": "mammals"}
+{"clip_id": "ASECJFUG", "label_ids": [102], "family": "birds"}
+{"clip_id": "ASICBFUP", "label_ids": [112], "family": "reptiles"}
+{"clip_id": "ASIHHXHP", "label_ids": [40, 102, 133], "family": "birds"}
+{"clip_id": "ASZSJKRV", "label_ids": [8], "family": "birds"}
+{"clip_id": "ATAXUSVW", "label_ids": [78, 102], "family": "insects"}
+{"clip_id": "ATLLMPAB", "label_ids": [5, 8, 120], "family": "reptiles"}
+{"clip_id": "ATOIGADX", "label_ids": [16, 52, 69, 102], "family": "birds"}
+{"clip_id": "ATYLRSOB", "label_ids": [78], "family": "reptiles"}
+{"clip_id": "ATZQMVDY", "label_ids": [15, 102], "family": "birds"}
+{"clip_id": "AUAUANCR", "label_ids": [104], "family": "birds"}
+{"clip_id": "AUNSFMHZ", "label_ids": [78], "family": "reptiles"}
+{"clip_id": "AVQKOLSQ", "label_ids": [40, 68], "family": "birds"}
+{"clip_id": "AVQNCFUP", "label_ids": [68, 112], "family": "reptiles"}
+{"clip_id": "AVTZQCJH", "label_ids": [1, 102], "family": "insects"}
+{"clip_id": "AVZDRFNJ", "label_ids": [123], "family": "reptiles"}
+{"clip_id": "AWBGJLZD", "label_ids": [40], "family": "insects"}
+{"clip_id": "AWMOOBQT", "label_ids": [4, 12, 78], "family": "insects"}
+{"clip_id": "AXQGFBSK", "label_ids": [123], "family": "fish"}
+{"clip_id": "AYAXJDQX", "label_ids": [102], "family": "birds"}
+{"clip_id": "AYQWMVKA", "label_ids": [102], "family": "birds"}
+{"clip_id": "AYTAMFNJ", "label_ids": [102, 133], "family": "reptiles"}
+{"clip_id": "AYVALSOB", "label_ids": [78], "family": "reptiles"}
+{"clip_id": "AZFKGBQT", "label_ids": [68], "family": "mammals"}
+{"clip_id": "AZKGTXGD", "label_ids": [40], "family": "mammals"}
+{"clip_id": "AZLANBQT", "label_ids": [68], "family": "reptiles"}
+{"clip_id": "AZOSINQN", "label_ids": [2], "family": "birds"}
+{"clip_id": "AZYXHHGA", "label_ids": [97, 102], "family": "reptiles"}
+{"clip_id": "BAGFZGQD", "label_ids": [12, 78], "family": "insects"}
+{"clip_id": "BAKRLFYY", "label_ids": [2, 104], "family": "birds"}
+{"clip_id": "BAOEEXDO", "label_ids": [133], "family": "mammals"}
+{"clip_id": "BAQDBDKB", "label_ids": [40, 105], "family": "birds"}
+{"clip_id": "BATMCQDT", "label_ids": [78], "family": "insects"}
+{"clip_id": "BBUKZTHG", "label_ids": [2, 102], "family": "mammals"}
+{"clip_id": "BBVNLPTK", "label_ids": [2, 15, 102], "family": "birds"}
+{"clip_id": "BCAWHBGG", "label_ids": [15], "family": "birds"}
+{"clip_id": "BCKEXPKL", "label_ids": [68, 78], "family": "sea_animals"}
+{"clip_id": "BCMWRVKA", "label_ids": [15], "family": "birds"}
+{"clip_id": "BCWTOPLS", "label_ids": [104], "family": "birds"}
+{"clip_id": "BDHCOUJL", "label_ids": [1, 107, 123], "family": "birds"}
+{"clip_id": "BEDUGQJN", "label_ids": [2], "family": "insects"}
+{"clip_id": "BENBEWUH", "label_ids": [2, 52], "family": "birds"}
+{"clip_id": "BEYIJVKA", "label_ids": [102], "family": "birds"}
+{"clip_id": "BEZIZKOU", "label_ids": [15, 40, 67, 69, 102, 105], "family": "birds"}
+{"clip_id": "BFCDXFXO", "label_ids": [48, 102, 135], "family": "birds"}
+{"clip_id": "BFGQFIBW", "label_ids": [49], "family": "birds"}
+{"clip_id": "BFMZNKGZ", "label_ids": [78], "family": "sea_animals"}
+{"clip_id": "BFSXFKOU", "label_ids": [15, 69], "family": "birds"}
+{"clip_id": "BFWTXDAL", "label_ids": [32, 40, 68, 104], "family": "birds"}
+{"clip_id": "BGRHTVEI", "label_ids": [32, 49, 52, 90, 102, 133], "family": "birds"}
+{"clip_id": "BGSFNCIW", "label_ids": [1, 68], "family": "insects"}
+{"clip_id": "BHABZVEI", "label_ids": [40, 45, 90, 102, 133], "family": "birds"}
+{"clip_id": "BHFNDDSN", "label_ids": [25], "family": "mammals"}
+{"clip_id": "BHGKUVKA", "label_ids": [2, 102, 128, 133], "family": "birds"}
+{"clip_id": "BHIXVIMN", "label_ids": [133], "family": "mammals"}
+{"clip_id": "BHNYRVEI", "label_ids": [2, 68, 90, 103], "family": "birds"}
+{"clip_id": "BHOBWXGD", "label_ids": [40, 102], "family": "mammals"}
+{"clip_id": "BHOTGIBW", "label_ids": [52], "family": "birds"}
+{"clip_id": "BHPMQBQT", "label_ids": [16, 67], "family": "mammals"}
+{"clip_id": "BHWJYKRV", "label_ids": [48, 49], "family": "birds"}
+{"clip_id": "BIHYXEQQ", "label_ids": [133], "family": "insects"}
+{"clip_id": "BINFMHGA", "label_ids": [68], "family": "reptiles"}
+{"clip_id": "BIPVIEUL", "label_ids": [68], "family": "reptiles"}
+{"clip_id": "BIRDEGQD", "label_ids": [78], "family": "amphibians"}
+{"clip_id": "BIVGAXGD", "label_ids": [47], "family": "mammals"}
+{"clip_id": "BIXGPIQR", "label_ids": [100, 102], "family": "reptiles"}
+{"clip_id": "BIZJLPTK", "label_ids": [2, 15, 68, 90, 102, 104], "family": "birds"}
+{"clip_id": "BJMXYPTK", "label_ids": [15, 68, 102], "family": "birds"}
+{"clip_id": "BJPEXPTK", "label_ids": [2, 15, 68], "family": "birds"}
+{"clip_id": "BKMJITEK", "label_ids": [102], "family": "birds"}
+{"clip_id": "BKPMVBQT", "label_ids": [45], "family": "mammals"}
+{"clip_id": "BKSYJJVY", "label_ids": [40, 128], "family": "birds"}
+{"clip_id": "BKWPCMVW", "label_ids": [10, 68, 78, 102, 128], "family": "birds"}
+{"clip_id": "BKYLXRAC", "label_ids": [68, 78], "family": "mammals"}
+{"clip_id": "BLAMZUXS", "label_ids": [2, 68, 78, 102], "family": "reptiles"}
+{"clip_id": "BLGTINQN", "label_ids": [2, 15, 102], "family": "birds"}
+{"clip_id": "BLLKTRAC", "label_ids": [102, 104], "family": "mammals"}
+{"clip_id": "BLTJDHSA", "label_ids": [52, 102], "family": "birds"}
+{"clip_id": "BLUIEDSN", "label_ids": [14, 100], "family": "mammals"}
+{"clip_id": "BLVKGCCR", "label_ids": [102], "family": "birds"}
+{"clip_id": "BLXPVPKK", "label_ids": [2, 68], "family": "birds"}
+{"clip_id": "BMLPJOIM", "label_ids": [78], "family": "reptiles"}
+{"clip_id": "BMMBWFUP", "label_ids": [68, 102, 112], "family": "reptiles"}
+{"clip_id": "BMRWYPAB", "label_ids": [68], "family": "reptiles"}
+{"clip_id": "BMTUSUJL", "label_ids": [78, 102, 104], "family": "birds"}
+{"clip_id": "BMTYVQXC", "label_ids": [133], "family": "birds"}
+{"clip_id": "BMVTVLHH", "label_ids": [16, 65], "family": "amphibians"}
+{"clip_id": "BNBSXEUL", "label_ids": [126], "family": "mammals"}
+{"clip_id": "BNCDSEQQ", "label_ids": [133], "family": "reptiles"}
+{"clip_id": "BNGNUHFB", "label_ids": [68], "family": "birds"}
+{"clip_id": "BNJQIMVW", "label_ids": [2, 10, 58, 68, 78, 102, 104, 118, 128], "family": "birds"}
+{"clip_id": "BNSITKRF", "label_ids": [102], "family": "reptiles"}
+{"clip_id": "BOEFDXGD", "label_ids": [40, 133], "family": "mammals"}
+{"clip_id": "BOFXPPTK", "label_ids": [15, 102], "family": "birds"}
+{"clip_id": "BOUHWHSA", "label_ids": [2], "family": "birds"}
+{"clip_id": "BPCHRUIV", "label_ids": [69], "family": "birds"}
+{"clip_id": "BPEGEDAL", "label_ids": [1, 68, 103, 104], "family": "birds"}
+{"clip_id": "BPSSEONO", "label_ids": [15, 102], "family": "birds"}
+{"clip_id": "BPVBMXGD", "label_ids": [123], "family": "mammals"}
+{"clip_id": "BQGQRUXS", "label_ids": [2, 40, 102, 133], "family": "mammals"}
+{"clip_id": "BQRGTVEI", "label_ids": [40, 133], "family": "birds"}
+{"clip_id": "BQUJWWUH", "label_ids": [102], "family": "birds"}
+{"clip_id": "BRMFOLQI", "label_ids": [16, 102], "family": "mammals"}
+{"clip_id": "BSNBYZJZ", "label_ids": [67, 133], "family": "birds"}
+{"clip_id": "BSXLSXGD", "label_ids": [2, 40, 45, 63, 67, 102, 104], "family": "mammals"}
+{"clip_id": "BTCQJCNX", "label_ids": [40], "family": "mammals"}
+{"clip_id": "BTFIADAL", "label_ids": [1, 103], "family": "birds"}
+{"clip_id": "BTGYHFXO", "label_ids": [15, 102], "family": "birds"}
+{"clip_id": "BTPZLVEI", "label_ids": [32, 90, 104], "family": "birds"}
+{"clip_id": "BTSSGGIW", "label_ids": [68], "family": "birds"}
+{"clip_id": "BUICJNPL", "label_ids": [121, 123], "family": "fish"}
+{"clip_id": "BUKNBBQT", "label_ids": [40], "family": "mammals"}
+{"clip_id": "BUQKXPTK", "label_ids": [15, 68, 102], "family": "birds"}
+{"clip_id": "BVJBKXMC", "label_ids": [40, 80, 102], "family": "birds"}
+{"clip_id": "BVOGDZJZ", "label_ids": [40], "family": "birds"}
+{"clip_id": "BVTJTPKK", "label_ids": [38, 68, 90, 104, 133], "family": "birds"}
+{"clip_id": "BWISFWUH", "label_ids": [90, 102], "family": "birds"}
+{"clip_id": "BXBJDBGG", "label_ids": [2, 15, 90, 103], "family": "birds"}
+{"clip_id": "BXPOCPKK", "label_ids": [68, 133], "family": "birds"}
+{"clip_id": "BXQOHPKL", "label_ids": [68], "family": "sea_animals"}
+{"clip_id": "BXYOIUXV", "label_ids": [15], "family": "birds"}
+{"clip_id": "BYDTUFFP", "label_ids": [102, 133], "family": "mammals"}
+{"clip_id": "BYPGVZAA", "label_ids": [123], "family": "fish"}
+{"clip_id": "BYVHYNQN", "label_ids": [15, 102], "family": "birds"}
+{"clip_id": "BYZEMCVX", "label_ids": [20], "family": "birds"}
+{"clip_id": "BZBBQAMC", "label_ids": [99, 106, 133], "family": "mammals"}
+{"clip_id": "BZLZVKOU", "label_ids": [67, 114], "family": "birds"}
+{"clip_id": "BZMCOQDT", "label_ids": [102], "family": "insects"}
+{"clip_id": "BZQKZNXN", "label_ids": [123], "family": "fish"}
+{"clip_id": "BZSGJWUH", "label_ids": [90, 110], "family": "birds"}
+{"clip_id": "BZYDKJBD", "label_ids": [15], "family": "birds"}
+{"clip_id": "CAEIDVTI", "label_ids": [2, 102, 123], "family": "birds"}
+{"clip_id": "CAJMQRDX", "label_ids": [38, 102], "family": "birds"}
+{"clip_id": "CAJZBUDX", "label_ids": [52], "family": "birds"}
+{"clip_id": "CANDICEI", "label_ids": [78], "family": "insects"}
+{"clip_id": "CANNMSOM", "label_ids": [48, 52, 101], "family": "birds"}
+{"clip_id": "CAZTCEBY", "label_ids": [102], "family": "mammals"}
+{"clip_id": "CBINOMME", "label_ids": [40], "family": "birds"}
+{"clip_id": "CBIVFRME", "label_ids": [68], "family": "reptiles"}
+{"clip_id": "CBRXMHGA", "label_ids": [78, 97, 102, 116, 133], "family": "reptiles"}
+{"clip_id": "CCBUFQXC", "label_ids": [40, 133], "family": "birds"}
+{"clip_id": "CCDFQHFB", "label_ids": [102], "family": "birds"}
+{"clip_id": "CCJMRUIV", "label_ids": [90], "family": "birds"}
+{"clip_id": "CCMCJDUC", "label_ids": [78], "family": "insects"}
+{"clip_id": "CCPFGADX", "label_ids": [40], "family": "birds"}
+{"clip_id": "CECHUUOY", "label_ids": [13, 69], "family": "birds"}
+{"clip_id": "CEEHDXGD", "label_ids": [16], "family": "amphibians"}
+{"clip_id": "CEXHNXGD", "label_ids": [45, 68, 102, 104, 133], "family": "mammals"}
+{"clip_id": "CFACJXYT", "label_ids": [48, 67, 99, 104, 116], "family": "birds"}
+{"clip_id": "CFCMMFYS", "label_ids": [8, 52, 68], "family": "birds"}
+{"clip_id": "CFDPJAHW", "label_ids": [58], "family": "insects"}
+{"clip_id": "CFGQHMVW", "label_ids": [2, 10, 58, 68, 78, 102, 104, 118, 132], "family": "birds"}
+{"clip_id": "CFNSKLZD", "label_ids": [68], "family": "insects"}
+{"clip_id": "CFNXQONO", "label_ids": [15, 103], "family": "birds"}
+{"clip_id": "CGETWVMW", "label_ids": [68], "family": "reptiles"}
+{"clip_id": "CGLAUXGD", "label_ids": [2, 40], "family": "mammals"}
+{"clip_id": "CGPLTZIE", "label_ids": [68, 69, 90, 102], "family": "birds"}
+{"clip_id": "CGQAPPKK", "label_ids": [69, 102, 133], "family": "birds"}
+{"clip_id": "CGSORPAB", "label_ids": [5, 8, 120], "family": "reptiles"}
+{"clip_id": "CGTNEVMP", "label_ids": [32, 123], "family": "birds"}
+{"clip_id": "CGYOREBY", "label_ids": [40], "family": "mammals"}
+{"clip_id": "CHPLQNQN", "label_ids": [2, 15, 102], "family": "birds"}
+{"clip_id": "CIBWEADX", "label_ids": [133], "family": "birds"}
+{"clip_id": "CINPIKGZ", "label_ids": [123], "family": "fish"}
+{"clip_id": "CITPDPIF", "label_ids": [1, 51, 123], "family": "fish"}
+{"clip_id": "CJNBKDAL", "label_ids": [102, 123], "family": "birds"}
+{"clip_id": "CJPYDVCV", "label_ids": [68], "family": "amphibians"}
+{"clip_id": "CJUZZNPL", "label_ids": [64], "family": "birds"}
+{"clip_id": "CKDLIOIM", "label_ids": [78], "family": "reptiles"}
+{"clip_id": "CKHWTZYO", "label_ids": [45], "family": "birds"}
+{"clip_id": "CKMBIUPH", "label_ids": [123], "family": "fish"}
+{"clip_id": "CLFAKPKK", "label_ids": [38, 68, 90, 102, 133], "family": "birds"}
+{"clip_id": "CLMXOANS", "label_ids": [66, 68], "family": "insects"}
+{"clip_id": "CMJZZTFT", "label_ids": [26, 27, 38, 47, 102], "family": "birds"}
+{"clip_id": "CMNHHDAL", "label_ids": [2, 40, 68, 133], "family": "birds"}
+{"clip_id": "CMQZLFUP", "label_ids": [102], "family": "reptiles"}
+{"clip_id": "CNDSTDMX", "label_ids": [102], "family": "birds"}
+{"clip_id": "CNIZLPDU", "label_ids": [2, 68], "family": "birds"}
+{"clip_id": "CNJPWUOY", "label_ids": [28, 52], "family": "birds"}
+{"clip_id": "CNUZBRAC", "label_ids": [102], "family": "birds"}
+{"clip_id": "COPHMIKV", "label_ids": [123], "family": "fish"}
+{"clip_id": "COQCRMVW", "label_ids": [2, 10, 58, 68, 78, 102, 104, 118, 128], "family": "birds"}
+{"clip_id": "COQHIFNJ", "label_ids": [102], "family": "reptiles"}
+{"clip_id": "COVZWPKK", "label_ids": [38, 46, 67, 68, 84, 90, 102, 104, 133], "family": "birds"}
+{"clip_id": "COWBCQDT", "label_ids": [102], "family": "insects"}
+{"clip_id": "COXFBRGE", "label_ids": [40], "family": "reptiles"}
+{"clip_id": "COZRUNQN", "label_ids": [15], "family": "birds"}
+{"clip_id": "CPBWNVTI", "label_ids": [32, 48], "family": "birds"}
+{"clip_id": "CPJBTPTK", "label_ids": [2, 15, 68], "family": "birds"}
+{"clip_id": "CQCHVIQR", "label_ids": [2], "family": "reptiles"}
+{"clip_id": "CQDZKUDX", "label_ids": [133], "family": "birds"}
+{"clip_id": "CQKSNXYT", "label_ids": [99, 102, 116], "family": "birds"}
+{"clip_id": "CQMZNKOU", "label_ids": [15, 102, 133], "family": "birds"}
+{"clip_id": "CRALXNQN", "label_ids": [102], "family": "birds"}
+{"clip_id": "CRAYMIQR", "label_ids": [68, 102], "family": "reptiles"}
+{"clip_id": "CRJOZVKA", "label_ids": [25, 40], "family": "birds"}
+{"clip_id": "CRJQMQDT", "label_ids": [102], "family": "insects"}
+{"clip_id": "CRWXHEOD", "label_ids": [68], "family": "birds"}
+{"clip_id": "CRWXKMZL", "label_ids": [40], "family": "insects"}
+{"clip_id": "CSTTXXGD", "label_ids": [100], "family": "mammals"}
+{"clip_id": "CSWSWVEI", "label_ids": [32, 90, 104], "family": "birds"}
+{"clip_id": "CSYSIFXO", "label_ids": [15, 102], "family": "birds"}
+{"clip_id": "CTFNLVKA", "label_ids": [68], "family": "birds"}
+{"clip_id": "CTJEGFUP", "label_ids": [2, 68], "family": "reptiles"}
+{"clip_id": "CTXWGFXO", "label_ids": [48, 102, 104, 135], "family": "birds"}
+{"clip_id": "CTYULLHH", "label_ids": [68], "family": "amphibians"}
+{"clip_id": "CUELUEOD", "label_ids": [52], "family": "birds"}
+{"clip_id": "CUIJJXTD", "label_ids": [2], "family": "insects"}
+{"clip_id": "CUKQYVMW", "label_ids": [133], "family": "mammals"}
+{"clip_id": "CUPZWQTX", "label_ids": [2, 48], "family": "birds"}
+{"clip_id": "CUSEROIM", "label_ids": [2, 68, 94], "family": "reptiles"}
+{"clip_id": "CVERTUXS", "label_ids": [68], "family": "reptiles"}
+{"clip_id": "CVLXWZTV", "label_ids": [15, 133], "family": "birds"}
+{"clip_id": "CVSTXHSA", "label_ids": [52, 69, 128], "family": "birds"}
+{"clip_id": "CVZIEMLY", "label_ids": [123], "family": "sea_animals"}
+{"clip_id": "CWJXUVKA", "label_ids": [2, 100, 102, 128, 133], "family": "birds"}
+{"clip_id": "CWTKRLSQ", "label_ids": [2, 40, 68, 102], "family": "birds"}
+{"clip_id": "CWZBFXGD", "label_ids": [52], "family": "birds"}
+{"clip_id": "CWZGUJVY", "label_ids": [40, 48, 69, 102], "family": "birds"}
+{"clip_id": "CXDFRPTK", "label_ids": [2, 15, 104], "family": "birds"}
+{"clip_id": "CXEVMBQT", "label_ids": [58, 59], "family": "mammals"}
+{"clip_id": "CXJYBEUV", "label_ids": [102], "family": "reptiles"}
+{"clip_id": "CXYKJMVW", "label_ids": [102], "family": "birds"}
+{"clip_id": "CYCQSCEI", "label_ids": [8], "family": "insects"}
+{"clip_id": "CYPGOBME", "label_ids": [40, 132], "family": "mammals"}
+{"clip_id": "DAGCSFGA", "label_ids": [123], "family": "birds"}
+{"clip_id": "DAKTONQN", "label_ids": [15], "family": "birds"}
+{"clip_id": "DATOTXGD", "label_ids": [102], "family": "birds"}
+{"clip_id": "DAVHBUHU", "label_ids": [90], "family": "birds"}
+{"clip_id": "DBAHAPKK", "label_ids": [90], "family": "birds"}
+{"clip_id": "DBEYWXGD", "label_ids": [104, 133], "family": "mammals"}
+{"clip_id": "DBNKGBXG", "label_ids": [32, 104], "family": "birds"}
+{"clip_id": "DBNQQPTK", "label_ids": [2, 15, 68], "family": "birds"}
+{"clip_id": "DBOTGFFP", "label_ids": [68], "family": "insects"}
+{"clip_id": "DBVBHEOD", "label_ids": [15, 102], "family": "birds"}
+{"clip_id": "DBVZSVMW", "label_ids": [68], "family": "reptiles"}
+{"clip_id": "DCBTMAMC", "label_ids": [3, 102, 133], "family": "mammals"}
+{"clip_id": "DCMFGKRV", "label_ids": [15, 49], "family": "birds"}
+{"clip_id": "DCRFEPLS", "label_ids": [68, 102, 133], "family": "birds"}
+{"clip_id": "DDKPSZJZ", "label_ids": [2, 52, 69, 78, 102], "family": "birds"}
+{"clip_id": "DDLOSQWI", "label_ids": [15, 30], "family": "birds"}
+{"clip_id": "DDMMSVKA", "label_ids": [102], "family": "birds"}
+{"clip_id": "DDVHWZYO", "label_ids": [45], "family": "birds"}
+{"clip_id": "DDVIYEDF", "label_ids": [13, 47], "family": "reptiles"}
+{"clip_id": "DDXFUPIF", "label_ids": [2, 67, 91], "family": "fish"}
+{"clip_id": "DEFGOLHH", "label_ids": [78], "family": "amphibians"}
+{"clip_id": "DEVJLBQT", "label_ids": [68], "family": "reptiles"}
+{"clip_id": "DFEVRBQT", "label_ids": [68], "family": "reptiles"}
+{"clip_id": "DFPMGPTK", "label_ids": [15, 104], "family": "birds"}
+{"clip_id": "DFWUZEDF", "label_ids": [102], "family": "reptiles"}
+{"clip_id": "DGGEAEUL", "label_ids": [102, 112], "family": "reptiles"}
+{"clip_id": "DHFFFDMX", "label_ids": [15, 102], "family": "birds"}
+{"clip_id": "DHFVJMCW", "label_ids": [40, 133], "family": "birds"}
+{"clip_id": "DHOGNUJL", "label_ids": [10], "family": "sea_animals"}
+{"clip_id": "DHOKLPAB", "label_ids": [58, 68, 78, 102], "family": "reptiles"}
+{"clip_id": "DHYFGXGD", "label_ids": [40, 102], "family": "mammals"}
+{"clip_id": "DHYTHKOU", "label_ids": [15, 110], "family": "birds"}
+{"clip_id": "DHZLEGEG", "label_ids": [68, 73], "family": "reptiles"}
+{"clip_id": "DICXKIQR", "label_ids": [1, 8, 39, 62, 97, 102, 120, 133], "family": "reptiles"}
+{"clip_id": "DIFZZBME", "label_ids": [40, 102], "family": "mammals"}
+{"clip_id": "DIGJTBQT", "label_ids": [40], "family": "reptiles"}
+{"clip_id": "DITWUPTK", "label_ids": [2, 15, 68], "family": "birds"}
+{"clip_id": "DJYDBYMI", "label_ids": [40], "family": "insects"}
+{"clip_id": "DKJXEEQQ", "label_ids": [7, 8, 96, 102], "family": "reptiles"}
+{"clip_id": "DKSSZDMX", "label_ids": [102], "family": "birds"}
+{"clip_id": "DLNWEPKK", "label_ids": [38, 68, 90, 104, 133], "family": "birds"}
+{"clip_id": "DMIHFYTZ", "label_ids": [15, 133], "family": "birds"}
+{"clip_id": "DMQMYQJN", "label_ids": [40], "family": "birds"}
+{"clip_id": "DMTKGVEI", "label_ids": [2, 40, 102, 128, 133], "family": "birds"}
+{"clip_id": "DMUGQRAC", "label_ids": [133], "family": "mammals"}
+{"clip_id": "DNAOTDAL", "label_ids": [1, 8, 104], "family": "birds"}
+{"clip_id": "DNCBYXSF", "label_ids": [40, 105], "family": "birds"}
+{"clip_id": "DNVXEDQX", "label_ids": [41, 44], "family": "birds"}
+{"clip_id": "DNXYSEZZ", "label_ids": [2, 68], "family": "mammals"}
+{"clip_id": "DNZJRTFT", "label_ids": [26, 27, 38, 90, 102, 133], "family": "birds"}
+{"clip_id": "DOBCUDSN", "label_ids": [14, 51], "family": "mammals"}
+{"clip_id": "DODNKPLS", "label_ids": [2, 40, 52, 68, 69, 90, 102, 104, 114, 133], "family": "birds"}
+{"clip_id": "DOOCEFXO", "label_ids": [48, 52, 102, 135], "family": "birds"}
+{"clip_id": "DOOHKNPL", "label_ids": [1, 16], "family": "mammals"}
+{"clip_id": "DOSUNPKL", "label_ids": [69], "family": "sea_animals"}
+{"clip_id": "DOVHOWBC", "label_ids": [1, 26, 96, 102, 133], "family": "reptiles"}
+{"clip_id": "DPDDHFUP", "label_ids": [68, 78], "family": "reptiles"}
+{"clip_id": "DPHFFDSN", "label_ids": [15], "family": "birds"}
+{"clip_id": "DPITTVCV", "label_ids": [68, 75], "family": "amphibians"}
+{"clip_id": "DPIXILVZ", "label_ids": [68], "family": "reptiles"}
+{"clip_id": "DQKWWUPH", "label_ids": [123], "family": "fish"}
+{"clip_id": "DQNCFSBA", "label_ids": [38, 67, 102, 135], "family": "birds"}
+{"clip_id": "DQOJNATH", "label_ids": [68, 102], "family": "insects"}
+{"clip_id": "DQSIAPLS", "label_ids": [2, 68, 102, 133], "family": "birds"}
+{"clip_id": "DQTMSUDI", "label_ids": [2, 15, 68], "family": "birds"}
+{"clip_id": "DQVMLBRS", "label_ids": [69], "family": "insects"}
+{"clip_id": "DRCZQUDI", "label_ids": [2, 68], "family": "birds"}
+{"clip_id": "DRDPGKOU", "label_ids": [15, 69, 102, 110], "family": "birds"}
+{"clip_id": "DRDRCMVW", "label_ids": [10, 58, 68, 78, 102, 104, 118, 128], "family": "birds"}
+{"clip_id": "DRHODGIW", "label_ids": [68], "family": "birds"}
+{"clip_id": "DRIEDCIW", "label_ids": [68, 78], "family": "insects"}
+{"clip_id": "DRYTTXYT", "label_ids": [102, 116], "family": "birds"}
+{"clip_id": "DRZLHQCN", "label_ids": [16], "family": "mammals"}
+{"clip_id": "DSBAVPTK", "label_ids": [2, 15, 68, 102], "family": "birds"}
+{"clip_id": "DSJZMVRU", "label_ids": [7, 40], "family": "insects"}
+{"clip_id": "DSLBWNSU", "label_ids": [68, 133], "family": "mammals"}
+{"clip_id": "DSTUCMVW", "label_ids": [2, 10, 52, 58, 68, 78, 102, 104, 118, 132], "family": "birds"}
+{"clip_id": "DSXMEZQJ", "label_ids": [2, 67], "family": "birds"}
+{"clip_id": "DSYAZKTR", "label_ids": [2, 68], "family": "mammals"}
+{"clip_id": "DTIQXONO", "label_ids": [15], "family": "birds"}
+{"clip_id": "DTKMRONO", "label_ids": [15], "family": "birds"}
+{"clip_id": "DUJSIUPH", "label_ids": [90, 102, 103], "family": "birds"}
+{"clip_id": "DUKEWVEI", "label_ids": [40, 102, 104], "family": "birds"}
+{"clip_id": "DURWDMVW", "label_ids": [2, 15, 68], "family": "birds"}
+{"clip_id": "DVAFGUPH", "label_ids": [123], "family": "fish"}
+{"clip_id": "DVBDXNQN", "label_ids": [15], "family": "birds"}
+{"clip_id": "DVFZDJBD", "label_ids": [2], "family": "birds"}
+{"clip_id": "DVJPGVMW", "label_ids": [78], "family": "reptiles"}
+{"clip_id": "DVKEUPTK", "label_ids": [15, 68, 102], "family": "birds"}
+{"clip_id": "DVXMDNJC", "label_ids": [27, 40], "family": "mammals"}
+{"clip_id": "DWBTXPAB", "label_ids": [68, 69], "family": "reptiles"}
+{"clip_id": "DWJNBVEI", "label_ids": [90], "family": "birds"}
+{"clip_id": "DWPRVFFP", "label_ids": [40, 133], "family": "mammals"}
+{"clip_id": "DWTKCFFP", "label_ids": [40], "family": "mammals"}
+{"clip_id": "DXFTMQCN", "label_ids": [38], "family": "mammals"}
+{"clip_id": "DXNNORSU", "label_ids": [2, 68], "family": "mammals"}
+{"clip_id": "DYDZGFFP", "label_ids": [2], "family": "reptiles"}
+{"clip_id": "DYRNQKLF", "label_ids": [52], "family": "birds"}
+{"clip_id": "DYVUQSBA", "label_ids": [38], "family": "birds"}
+{"clip_id": "DZEZPKOU", "label_ids": [102], "family": "birds"}
+{"clip_id": "DZSRSFFP", "label_ids": [102], "family": "fish"}
+{"clip_id": "EAETUZYO", "label_ids": [40, 48, 68, 117, 133], "family": "birds"}
+{"clip_id": "EAJYVMME", "label_ids": [52, 102, 133], "family": "birds"}
+{"clip_id": "EASQQNQN", "label_ids": [15], "family": "birds"}
+{"clip_id": "EAUNOONO", "label_ids": [15, 102], "family": "birds"}
+{"clip_id": "EBBLZVMP", "label_ids": [28, 37], "family": "birds"}
+{"clip_id": "EBCJSVEI", "label_ids": [40], "family": "birds"}
+{"clip_id": "EBDPMVTI", "label_ids": [2, 32, 48], "family": "birds"}
+{"clip_id": "EBHWMJKU", "label_ids": [48, 67], "family": "birds"}
+{"clip_id": "EBHXPUFF", "label_ids": [47, 48, 114], "family": "birds"}
+{"clip_id": "EBTTQZJZ", "label_ids": [114, 133], "family": "birds"}
+{"clip_id": "EBUIEDAL", "label_ids": [5, 13, 40, 104, 123], "family": "amphibians"}
+{"clip_id": "EBVFBHGA", "label_ids": [78, 97, 102], "family": "reptiles"}
+{"clip_id": "ECGQIFFP", "label_ids": [68, 102], "family": "insects"}
+{"clip_id": "ECIWRTFT", "label_ids": [26, 27, 38, 47, 102], "family": "birds"}
+{"clip_id": "ECYUQAMC", "label_ids": [87, 102, 106, 133], "family": "mammals"}
+{"clip_id": "ECZXBFAU", "label_ids": [78], "family": "insects"}
+{"clip_id": "EDCWPMVW", "label_ids": [15, 102], "family": "birds"}
+{"clip_id": "EDEUKKOU", "label_ids": [15, 67, 102, 114, 128], "family": "birds"}
+{"clip_id": "EDGLWKWA", "label_ids": [78, 133], "family": "reptiles"}
+{"clip_id": "EDYEGFUP", "label_ids": [78], "family": "reptiles"}
+{"clip_id": "EEFBSRLL", "label_ids": [78], "family": "insects"}
+{"clip_id": "EENLCMHZ", "label_ids": [21, 68], "family": "reptiles"}
+{"clip_id": "EEZATUUK", "label_ids": [102], "family": "birds"}
+{"clip_id": "EFEONSMJ", "label_ids": [45, 133], "family": "birds"}
+{"clip_id": "EFQRABXG", "label_ids": [48, 67], "family": "birds"}
+{"clip_id": "EGENIDFC", "label_ids": [40], "family": "insects"}
+{"clip_id": "EGJVKDSN", "label_ids": [45], "family": "mammals"}
+{"clip_id": "EGTGTPKK", "label_ids": [68, 90, 133], "family": "birds"}
+{"clip_id": "EGTODWPM", "label_ids": [45, 78], "family": "insects"}
+{"clip_id": "EGVPDXDO", "label_ids": [2, 14, 51], "family": "mammals"}
+{"clip_id": "EHIFMPDU", "label_ids": [40], "family": "birds"}
+{"clip_id": "EHTIWAMC", "label_ids": [74, 133], "family": "mammals"}
+{"clip_id": "EHYCLBQT", "label_ids": [59], "family": "mammals"}
+{"clip_id": "EHYIXJWU", "label_ids": [25], "family": "sea_animals"}
+{"clip_id": "EICWPPLS", "label_ids": [68, 100, 102, 133], "family": "birds"}
+{"clip_id": "EIRTWLSQ", "label_ids": [40, 48, 68, 69, 78, 102], "family": "birds"}
+{"clip_id": "EIYJTOXJ", "label_ids": [78], "family": "reptiles"}
+{"clip_id": "EIZJQPIF", "label_ids": [123], "family": "fish"}
+{"clip_id": "EJACIFXO", "label_ids": [68], "family": "birds"}
+{"clip_id": "EJFCOJVY", "label_ids": [40], "family": "birds"}
+{"clip_id": "EJQXXFXO", "label_ids": [102, 135], "family": "birds"}
+{"clip_id": "EKBIFBSK", "label_ids": [123], "family": "fish"}
+{"clip_id": "EKDVVGBP", "label_ids": [40, 68], "family": "insects"}
+{"clip_id": "EKEHXXGD", "label_ids": [40], "family": "mammals"}
+{"clip_id": "EKGEHIQR", "label_ids": [8, 39, 97, 102, 133], "family": "reptiles"}
+{"clip_id": "EKQSLIKV", "label_ids": [78], "family": "sea_animals"}
+{"clip_id": "ELGJYWUH", "label_ids": [95], "family": "birds"}
+{"clip_id": "ELHWHYTZ", "label_ids": [90, 104], "family": "birds"}
+{"clip_id": "ELYYMAMC", "label_ids": [133], "family": "mammals"}
+{"clip_id": "ELZWNXTD", "label_ids": [68], "family": "insects"}
+{"clip_id": "EMOUHUOY", "label_ids": [102], "family": "birds"}
+{"clip_id": "EMXFGBME", "label_ids": [40, 133], "family": "mammals"}
+{"clip_id": "EMZDGVMS", "label_ids": [40], "family": "mammals"}
+{"clip_id": "ENFTIHDU", "label_ids": [13], "family": "birds"}
+{"clip_id": "ENKGAXDO", "label_ids": [97], "family": "mammals"}
+{"clip_id": "ENOEXGEG", "label_ids": [68], "family": "reptiles"}
+{"clip_id": "EOSQPHGA", "label_ids": [2, 68, 78, 97, 102, 116, 133], "family": "reptiles"}
+{"clip_id": "EOSTWEUL", "label_ids": [68, 78], "family": "reptiles"}
+{"clip_id": "EOUFTONO", "label_ids": [48, 102], "family": "birds"}
+{"clip_id": "EOUSNUPH", "label_ids": [123], "family": "fish"}
+{"clip_id": "EOVKLMCW", "label_ids": [102], "family": "birds"}
+{"clip_id": "EPFEQFUP", "label_ids": [102, 112], "family": "reptiles"}
+{"clip_id": "EPJYFTLI", "label_ids": [78], "family": "insects"}
+{"clip_id": "EPKFLZQJ", "label_ids": [68], "family": "insects"}
+{"clip_id": "EPXIXMRN", "label_ids": [52, 68, 102], "family": "birds"}
+{"clip_id": "EQEUXVEI", "label_ids": [2, 48, 68], "family": "birds"}
+{"clip_id": "EQRAZXDO", "label_ids": [1, 51, 68, 100], "family": "mammals"}
+{"clip_id": "EQRFCKOU", "label_ids": [15, 102], "family": "birds"}
+{"clip_id": "ERCUIICC", "label_ids": [68], "family": "amphibians"}
+{"clip_id": "ERDHMVEI", "label_ids": [8], "family": "birds"}
+{"clip_id": "ERJBYBQT", "label_ids": [8, 78], "family": "insects"}
+{"clip_id": "ERJFZEUL", "label_ids": [102], "family": "reptiles"}
+{"clip_id": "ERMLFXGD", "label_ids": [102, 133], "family": "mammals"}
+{"clip_id": "ERRLXMVW", "label_ids": [15, 68, 102, 132], "family": "birds"}
+{"clip_id": "ERRYZJYD", "label_ids": [21, 68], "family": "insects"}
+{"clip_id": "ESAASKEW", "label_ids": [13, 67, 100], "family": "mammals"}
+{"clip_id": "ESDJONQN", "label_ids": [15], "family": "birds"}
+{"clip_id": "ESPBHWWK", "label_ids": [37], "family": "sea_animals"}
+{"clip_id": "ESSIVNQN", "label_ids": [15, 102], "family": "birds"}
+{"clip_id": "ESSNTDSN", "label_ids": [67], "family": "mammals"}
+{"clip_id": "ESTBCUXS", "label_ids": [102], "family": "reptiles"}
+{"clip_id": "ESXVCNPO", "label_ids": [102, 128, 133], "family": "mammals"}
+{"clip_id": "EUCCRMVW", "label_ids": [2, 15, 68, 102, 128], "family": "birds"}
+{"clip_id": "EUEAPPTK", "label_ids": [15, 102], "family": "birds"}
+{"clip_id": "EUQANXRE", "label_ids": [2, 38], "family": "birds"}
+{"clip_id": "EUSAOPTK", "label_ids": [2, 15, 68, 102], "family": "birds"}
+{"clip_id": "EUTKFVMP", "label_ids": [40, 133], "family": "birds"}
+{"clip_id": "EVBWSJIR", "label_ids": [52], "family": "birds"}
+{"clip_id": "EVCESFAU", "label_ids": [68], "family": "insects"}
+{"clip_id": "EVHTDSVW", "label_ids": [45, 78], "family": "insects"}
+{"clip_id": "EWBQMLHH", "label_ids": [123], "family": "amphibians"}
+{"clip_id": "EWBYRPIF", "label_ids": [2, 67, 91], "family": "fish"}
+{"clip_id": "EWFASXGD", "label_ids": [40, 68], "family": "mammals"}
+{"clip_id": "EWGAOYUQ", "label_ids": [102], "family": "insects"}
+{"clip_id": "EWGOCZIE", "label_ids": [40, 48, 52, 102], "family": "birds"}
+{"clip_id": "EWGTULKY", "label_ids": [102], "family": "reptiles"}
+{"clip_id": "EWLYEPLS", "label_ids": [2, 68, 69, 90, 102, 104, 133], "family": "birds"}
+{"clip_id": "EWQSVNQN", "label_ids": [15], "family": "birds"}
+{"clip_id": "EXYDPHGW", "label_ids": [15, 102, 116], "family": "birds"}
+{"clip_id": "EYEBDXGD", "label_ids": [2, 102, 104], "family": "mammals"}
+{"clip_id": "EYLMWATH", "label_ids": [68, 128], "family": "insects"}
+{"clip_id": "EYNLBVIQ", "label_ids": [68, 75], "family": "insects"}
+{"clip_id": "EYSVTPDU", "label_ids": [40], "family": "birds"}
+{"clip_id": "EYUFPPTK", "label_ids": [2, 15, 68, 90, 102, 104], "family": "birds"}
+{"clip_id": "EZIARHIS", "label_ids": [45, 78], "family": "insects"}
+{"clip_id": "EZQPPDAL", "label_ids": [2, 68], "family": "birds"}
+{"clip_id": "EZTZTVEI", "label_ids": [33, 40, 90, 102, 133], "family": "birds"}
+{"clip_id": "FABQDLBD", "label_ids": [2, 49, 68], "family": "birds"}
+{"clip_id": "FAFGBDAL", "label_ids": [13, 32, 68, 69, 123, 133], "family": "birds"}
+{"clip_id": "FAISQDUC", "label_ids": [65, 78], "family": "insects"}
+{"clip_id": "FBIMVDFS", "label_ids": [68, 102], "family": "reptiles"}
+{"clip_id": "FBJWAXMC", "label_ids": [80, 102], "family": "birds"}
+{"clip_id": "FBLBFPIF", "label_ids": [102], "family": "birds"}
+{"clip_id": "FBTKMAHW", "label_ids": [52], "family": "insects"}
+{"clip_id": "FBVYNUDX", "label_ids": [16, 45], "family": "mammals"}
+{"clip_id": "FCFQYTFT", "label_ids": [26, 27, 38, 47, 102], "family": "birds"}
+{"clip_id": "FCMLGMZL", "label_ids": [68], "family": "insects"}
+{"clip_id": "FCQTAXEV", "label_ids": [68], "family": "fish"}
+{"clip_id": "FCUSNFUP", "label_ids": [78], "family": "reptiles"}
+{"clip_id": "FDLEPNXN", "label_ids": [37, 69], "family": "birds"}
+{"clip_id": "FDXBXQTX", "label_ids": [5, 40], "family": "amphibians"}
+{"clip_id": "FFYUFVEI", "label_ids": [2, 40, 68, 100], "family": "birds"}
+{"clip_id": "FGBUCPTK", "label_ids": [15, 68, 102], "family": "birds"}
+{"clip_id": "FGETGTEK", "label_ids": [102], "family": "birds"}
+{"clip_id": "FGICAIQR", "label_ids": [8, 39, 97, 102, 120], "family": "reptiles"}
+{"clip_id": "FGNWQPTK", "label_ids": [2, 15, 22, 68], "family": "birds"}
+{"clip_id": "FGQLTMME", "label_ids": [69], "family": "birds"}
+{"clip_id": "FGVPITFT", "label_ids": [26, 27, 38], "family": "birds"}
+{"clip_id": "FHCSMPIF", "label_ids": [102], "family": "sea_animals"}
+{"clip_id": "FHHLMVMW", "label_ids": [68, 78], "family": "reptiles"}
+{"clip_id": "FHIRDDAL", "label_ids": [5, 13], "family": "amphibians"}
+{"clip_id": "FHJVMTEK", "label_ids": [40], "family": "reptiles"}
+{"clip_id": "FHMEPFXO", "label_ids": [15, 68, 90, 102, 104], "family": "birds"}
+{"clip_id": "FHQJEREH", "label_ids": [52, 67], "family": "birds"}
+{"clip_id": "FHQYKPKK", "label_ids": [38, 68, 90, 104, 133], "family": "birds"}
+{"clip_id": "FHVOTFXO", "label_ids": [102, 135], "family": "birds"}
+{"clip_id": "FICOVGCS", "label_ids": [100], "family": "mammals"}
+{"clip_id": "FIHMMCKR", "label_ids": [15, 102], "family": "birds"}
+{"clip_id": "FIHQQXAG", "label_ids": [123], "family": "sea_animals"}
+{"clip_id": "FJAQWLSQ", "label_ids": [40, 48, 102], "family": "birds"}
+{"clip_id": "FJGRDMYV", "label_ids": [62], "family": "reptiles"}
+{"clip_id": "FJIXRPKK", "label_ids": [38, 68, 90, 104, 133], "family": "birds"}
+{"clip_id": "FJLVIGCS", "label_ids": [3, 68, 97], "family": "mammals"}
+{"clip_id": "FJPIXPAB", "label_ids": [5, 8, 78], "family": "reptiles"}
+{"clip_id": "FKVXCXGD", "label_ids": [100], "family": "mammals"}
+{"clip_id": "FLBGMVYU", "label_ids": [133], "family": "mammals"}
+{"clip_id": "FLDPLELW", "label_ids": [68], "family": "insects"}
+{"clip_id": "FLFARPZC", "label_ids": [7, 40], "family": "insects"}
+{"clip_id": "FLHWCVKA", "label_ids": [103], "family": "birds"}
+{"clip_id": "FLNZNJVY", "label_ids": [48, 102], "family": "birds"}
+{"clip_id": "FMBMQZTV", "label_ids": [52], "family": "birds"}
+{"clip_id": "FMFAGKRV", "label_ids": [15, 102], "family": "birds"}
+{"clip_id": "FMJJBSEB", "label_ids": [15], "family": "birds"}
+{"clip_id": "FMQVIKDQ", "label_ids": [52], "family": "birds"}
+{"clip_id": "FMYGCNPL", "label_ids": [15, 49], "family": "birds"}
+{"clip_id": "FNRDNUDX", "label_ids": [51], "family": "mammals"}
+{"clip_id": "FNYKADAL", "label_ids": [68, 104], "family": "birds"}
+{"clip_id": "FODMDNQN", "label_ids": [102], "family": "birds"}
+{"clip_id": "FODOCSOB", "label_ids": [68], "family": "reptiles"}
+{"clip_id": "FOFAMKOU", "label_ids": [15, 102], "family": "birds"}
+{"clip_id": "FOFQVPKK", "label_ids": [68, 133], "family": "birds"}
+{"clip_id": "FOJQWKOU", "label_ids": [15, 40, 67, 69, 102, 105, 110, 133], "family": "birds"}
+{"clip_id": "FOLJVFNJ", "label_ids": [133], "family": "reptiles"}
+{"clip_id": "FONDGHGA", "label_ids": [2, 68, 78, 102], "family": "reptiles"}
+{"clip_id": "FOOCUFYY", "label_ids": [2], "family": "birds"}
+{"clip_id": "FOPVGUPH", "label_ids": [40], "family": "birds"}
+{"clip_id": "FOZUZSOB", "label_ids": [78], "family": "reptiles"}
+{"clip_id": "FPAKEHIS", "label_ids": [78], "family": "insects"}
+{"clip_id": "FPGEFYES", "label_ids": [78], "family": "reptiles"}
+{"clip_id": "FQBHTIQR", "label_ids": [26, 100], "family": "reptiles"}
+{"clip_id": "FQDSLPKK", "label_ids": [27, 52, 68, 102, 133], "family": "birds"}
+{"clip_id": "FQUDOAFG", "label_ids": [78, 122], "family": "insects"}
+{"clip_id": "FQXTKIQR", "label_ids": [2, 100, 102], "family": "reptiles"}
+{"clip_id": "FRAXHKOU", "label_ids": [15, 69, 102, 133], "family": "birds"}
+{"clip_id": "FRBWJMHZ", "label_ids": [68, 102], "family": "reptiles"}
+{"clip_id": "FREHZREH", "label_ids": [40, 133], "family": "birds"}
+{"clip_id": "FRLJXVEI", "label_ids": [102, 133], "family": "birds"}
+{"clip_id": "FRLLRRLL", "label_ids": [58, 100, 128], "family": "mammals"}
+{"clip_id": "FROADVKA", "label_ids": [102], "family": "birds"}
+{"clip_id": "FRQSGKOU", "label_ids": [102, 133], "family": "birds"}
+{"clip_id": "FRXIUZAA", "label_ids": [102], "family": "fish"}
+{"clip_id": "FRZYKREH", "label_ids": [102], "family": "birds"}
+{"clip_id": "FSAMWVEI", "label_ids": [102], "family": "birds"}
+{"clip_id": "FSCFJEQQ", "label_ids": [16, 68], "family": "reptiles"}
+{"clip_id": "FSGILLDC", "label_ids": [68], "family": "reptiles"}
+{"clip_id": "FSYDZBXG", "label_ids": [52, 68, 90, 133], "family": "birds"}
+{"clip_id": "FTTWKATH", "label_ids": [68], "family": "insects"}
+{"clip_id": "FUDOSJYD", "label_ids": [78], "family": "insects"}
+{"clip_id": "FUEPAFGA", "label_ids": [52, 68], "family": "birds"}
+{"clip_id": "FUMFEOQU", "label_ids": [133], "family": "mammals"}
+{"clip_id": "FVAAJXGD", "label_ids": [133], "family": "mammals"}
+{"clip_id": "FVIEXADX", "label_ids": [102], "family": "birds"}
+{"clip_id": "FVIGNPKL", "label_ids": [1, 78], "family": "reptiles"}
+{"clip_id": "FVLZMGJU", "label_ids": [40, 78], "family": "insects"}
+{"clip_id": "FVVCSEOD", "label_ids": [15, 102], "family": "birds"}
+{"clip_id": "FVXUQXRE", "label_ids": [2, 38, 68, 104], "family": "birds"}
+{"clip_id": "FWLVBTFT", "label_ids": [26, 27, 38, 102], "family": "birds"}
+{"clip_id": "FWOJJGCS", "label_ids": [3, 133], "family": "mammals"}
+{"clip_id": "FWYZZIQR", "label_ids": [8, 39, 97, 102, 120], "family": "reptiles"}
+{"clip_id": "FXNMOIYC", "label_ids": [67], "family": "birds"}
+{"clip_id": "FYGPDRAC", "label_ids": [102], "family": "mammals"}
+{"clip_id": "FYJFOFFP", "label_ids": [68], "family": "insects"}
+{"clip_id": "FYZKJVTI", "label_ids": [32, 48], "family": "birds"}
+{"clip_id": "FZIICKEW", "label_ids": [13, 67], "family": "mammals"}
+{"clip_id": "FZNXJEWB", "label_ids": [90], "family": "birds"}
+{"clip_id": "GAFHIBLQ", "label_ids": [58], "family": "insects"}
+{"clip_id": "GAIZLXPO", "label_ids": [68, 133], "family": "reptiles"}
+{"clip_id": "GBGFYDFS", "label_ids": [102], "family": "reptiles"}
+{"clip_id": "GBMQRIKV", "label_ids": [37], "family": "sea_animals"}
+{"clip_id": "GBMXODHC", "label_ids": [78], "family": "insects"}
+{"clip_id": "GBNNHJVR", "label_ids": [68], "family": "birds"}
+{"clip_id": "GBVCLSAA", "label_ids": [52], "family": "birds"}
+{"clip_id": "GCJCWFXO", "label_ids": [15, 102], "family": "birds"}
+{"clip_id": "GCUXNXDB", "label_ids": [52, 69], "family": "insects"}
+{"clip_id": "GCXNMQRD", "label_ids": [68, 103], "family": "insects"}
+{"clip_id": "GDFJTICC", "label_ids": [68], "family": "amphibians"}
+{"clip_id": "GDJOVGHA", "label_ids": [15], "family": "birds"}
+{"clip_id": "GEDXZJVY", "label_ids": [40, 48, 102, 128], "family": "birds"}
+{"clip_id": "GEGRMXMC", "label_ids": [78, 80, 102], "family": "birds"}
+{"clip_id": "GEQRUVTI", "label_ids": [2], "family": "birds"}
+{"clip_id": "GFHBXVOG", "label_ids": [68, 94], "family": "reptiles"}
+{"clip_id": "GFMNWMHZ", "label_ids": [78], "family": "reptiles"}
+{"clip_id": "GFOPKPKK", "label_ids": [38, 68, 133], "family": "birds"}
+{"clip_id": "GFPWBJYD", "label_ids": [55, 102], "family": "insects"}
+{"clip_id": "GGBZNUHU", "label_ids": [2], "family": "birds"}
+{"clip_id": "GHQNTLBD", "label_ids": [2, 133], "family": "birds"}
+{"clip_id": "GHUGJBXG", "label_ids": [2, 67], "family": "birds"}
+{"clip_id": "GHUYYUPH", "label_ids": [1, 123], "family": "fish"}
+{"clip_id": "GHWJIGQD", "label_ids": [133], "family": "amphibians"}
+{"clip_id": "GIDRGVMP", "label_ids": [52, 69], "family": "birds"}
+{"clip_id": "GIWRLKOU", "label_ids": [13, 15, 40, 102, 105, 110, 133], "family": "birds"}
+{"clip_id": "GIXICONO", "label_ids": [48, 102], "family": "birds"}
+{"clip_id": "GJBUEYMI", "label_ids": [68, 78], "family": "insects"}
+{"clip_id": "GJDGCIQR", "label_ids": [100, 102], "family": "reptiles"}
+{"clip_id": "GJDPWLDC", "label_ids": [2, 68], "family": "reptiles"}
+{"clip_id": "GJGHWLHH", "label_ids": [68], "family": "amphibians"}
+{"clip_id": "GJSJCFYY", "label_ids": [104], "family": "reptiles"}
+{"clip_id": "GJUKWPTK", "label_ids": [2, 15, 22, 68], "family": "birds"}
+{"clip_id": "GKBKXYMI", "label_ids": [78], "family": "insects"}
+{"clip_id": "GKEMSPTK", "label_ids": [2, 15, 68, 102], "family": "birds"}
+{"clip_id": "GLBHDNJC", "label_ids": [12, 78], "family": "insects"}
+{"clip_id": "GLHJSKDQ", "label_ids": [68], "family": "birds"}
+{"clip_id": "GLZQKNQN", "label_ids": [102], "family": "birds"}
+{"clip_id": "GMARGEOD", "label_ids": [2, 15, 102], "family": "birds"}
+{"clip_id": "GMEMLCEI", "label_ids": [68], "family": "insects"}
+{"clip_id": "GMJADVEI", "label_ids": [40, 102, 133], "family": "birds"}
+{"clip_id": "GMNRKUPH", "label_ids": [78], "family": "insects"}
+{"clip_id": "GMNXHFXO", "label_ids": [48, 52, 102, 104, 135], "family": "birds"}
+{"clip_id": "GMPIRTFT", "label_ids": [26, 27, 38, 47, 102], "family": "birds"}
+{"clip_id": "GMTPIFJO", "label_ids": [133], "family": "amphibians"}
+{"clip_id": "GMXNKFXO", "label_ids": [48, 102, 104, 135], "family": "birds"}
+{"clip_id": "GNRASTFT", "label_ids": [26, 27, 38, 102], "family": "birds"}
+{"clip_id": "GNZFGRAC", "label_ids": [102, 133], "family": "mammals"}
+{"clip_id": "GONEEKTH", "label_ids": [15], "family": "birds"}
+{"clip_id": "GOOKYUDX", "label_ids": [100, 133], "family": "mammals"}
+{"clip_id": "GOWJLJKU", "label_ids": [68, 69], "family": "birds"}
+{"clip_id": "GPCPCUBE", "label_ids": [102], "family": "insects"}
+{"clip_id": "GPDPJFXO", "label_ids": [102], "family": "birds"}
+{"clip_id": "GPUHSUDI", "label_ids": [2, 15, 68], "family": "birds"}
+{"clip_id": "GPULVADX", "label_ids": [16, 99, 102], "family": "birds"}
+{"clip_id": "GPYNBRLL", "label_ids": [25], "family": "mammals"}
+{"clip_id": "GQHTMFUP", "label_ids": [102], "family": "reptiles"}
+{"clip_id": "GQJHIYES", "label_ids": [68], "family": "reptiles"}
+{"clip_id": "GQKBJUIV", "label_ids": [30, 33, 102, 123], "family": "birds"}
+{"clip_id": "GRKBZKGZ", "label_ids": [49, 68, 102], "family": "fish"}
+{"clip_id": "GRROIZQJ", "label_ids": [102], "family": "birds"}
+{"clip_id": "GSBYHLHH", "label_ids": [133], "family": "amphibians"}
+{"clip_id": "GSDTTVIQ", "label_ids": [52, 68, 69], "family": "insects"}
+{"clip_id": "GSEBEYSZ", "label_ids": [78], "family": "insects"}
+{"clip_id": "GSKOZQRD", "label_ids": [68, 103], "family": "insects"}
+{"clip_id": "GSNLMQJN", "label_ids": [68], "family": "insects"}
+{"clip_id": "GSNYAPKK", "label_ids": [38, 68, 90, 104, 133], "family": "birds"}
+{"clip_id": "GTCZZFXO", "label_ids": [102], "family": "birds"}
+{"clip_id": "GTFWVVTI", "label_ids": [32, 48], "family": "birds"}
+{"clip_id": "GTTVHDMX", "label_ids": [15], "family": "birds"}
+{"clip_id": "GUCKCXGD", "label_ids": [114, 133], "family": "birds"}
+{"clip_id": "GUDEAEUL", "label_ids": [102, 112], "family": "reptiles"}
+{"clip_id": "GUKERLSQ", "label_ids": [40, 68, 102], "family": "birds"}
+{"clip_id": "GUKOLXGD", "label_ids": [123], "family": "mammals"}
+{"clip_id": "GURWQVRU", "label_ids": [7, 40], "family": "insects"}
+{"clip_id": "GVSZBUNV", "label_ids": [40, 78], "family": "insects"}
+{"clip_id": "GVXGGVTI", "label_ids": [48], "family": "birds"}
+{"clip_id": "GVZMQXER", "label_ids": [78], "family": "insects"}
+{"clip_id": "GWRDSQTX", "label_ids": [68], "family": "birds"}
+{"clip_id": "GWSHYIQR", "label_ids": [8, 39, 97, 102, 120], "family": "reptiles"}
+{"clip_id": "GXFBEHVR", "label_ids": [68], "family": "reptiles"}
+{"clip_id": "GXOOXBXG", "label_ids": [52], "family": "birds"}
+{"clip_id": "GYNBPLZD", "label_ids": [40], "family": "insects"}
+{"clip_id": "GZOHHWUH", "label_ids": [40, 102], "family": "birds"}
+{"clip_id": "GZXRGNPL", "label_ids": [15, 49], "family": "birds"}
+{"clip_id": "GZZNBFXO", "label_ids": [102, 104], "family": "birds"}
+{"clip_id": "HAFDIFXO", "label_ids": [2, 15, 102], "family": "birds"}
+{"clip_id": "HANUATFT", "label_ids": [26, 27, 38, 90, 102, 133], "family": "birds"}
+{"clip_id": "HAPYQEQQ", "label_ids": [2], "family": "reptiles"}
+{"clip_id": "HBDGEYMI", "label_ids": [52, 69], "family": "insects"}
+{"clip_id": "HBDGHNQN", "label_ids": [2, 15, 49, 68, 102], "family": "birds"}
+{"clip_id": "HBDZRHGA", "label_ids": [2, 68, 133], "family": "mammals"}
+{"clip_id": "HDQWKYTZ", "label_ids": [15, 104, 133], "family": "birds"}
+{"clip_id": "HELRRVTI", "label_ids": [68], "family": "birds"}
+{"clip_id": "HFIQJIWV", "label_ids": [38, 90], "family": "birds"}
+{"clip_id": "HFUZRNCR", "label_ids": [102], "family": "birds"}
+{"clip_id": "HGBKHBSK", "label_ids": [123], "family": "fish"}
+{"clip_id": "HGCASVEI", "label_ids": [2, 133], "family": "birds"}
+{"clip_id": "HGQXWNQN", "label_ids": [68], "family": "birds"}
+{"clip_id": "HGTIUVEI", "label_ids": [2, 15, 40, 68, 102, 104, 133], "family": "birds"}
+{"clip_id": "HHDLXDPR", "label_ids": [102], "family": "mammals"}
+{"clip_id": "HHLUIJVY", "label_ids": [40, 69], "family": "birds"}
+{"clip_id": "HIACQFYS", "label_ids": [40, 52, 68], "family": "birds"}
+{"clip_id": "HIKWUNSU", "label_ids": [15], "family": "birds"}
+{"clip_id": "HIPKLJVY", "label_ids": [40, 102], "family": "birds"}
+{"clip_id": "HIZABADX", "label_ids": [16, 40], "family": "birds"}
+{"clip_id": "HIZZPPKK", "label_ids": [38, 68, 102, 133], "family": "birds"}
+{"clip_id": "HJKAPQXC", "label_ids": [67, 133], "family": "birds"}
+{"clip_id": "HJMWHXGD", "label_ids": [68, 133], "family": "mammals"}
+{"clip_id": "HJSXAIQR", "label_ids": [1, 78, 97, 100, 102], "family": "reptiles"}
+{"clip_id": "HJTZHBQT", "label_ids": [68], "family": "reptiles"}
+{"clip_id": "HJVRJVEI", "label_ids": [2, 33, 40, 100, 104], "family": "birds"}
+{"clip_id": "HJYGFCIW", "label_ids": [7, 8], "family": "insects"}
+{"clip_id": "HJZTAMHZ", "label_ids": [5, 8, 13, 102, 120], "family": "reptiles"}
+{"clip_id": "HLHPVDCD", "label_ids": [11, 76], "family": "insects"}
+{"clip_id": "HLINMIQR", "label_ids": [1, 62, 96, 97], "family": "reptiles"}
+{"clip_id": "HLJFHHGA", "label_ids": [45, 87, 117], "family": "mammals"}
+{"clip_id": "HLRQUFFP", "label_ids": [68], "family": "reptiles"}
+{"clip_id": "HLYEFLHH", "label_ids": [78], "family": "amphibians"}
+{"clip_id": "HLZJNXEC", "label_ids": [19, 68, 81], "family": "insects"}
+{"clip_id": "HMCPWUJL", "label_ids": [102], "family": "sea_animals"}
+{"clip_id": "HMNECYSZ", "label_ids": [47, 78, 84], "family": "insects"}
+{"clip_id": "HMOCIFXO", "label_ids": [102, 135], "family": "birds"}
+{"clip_id": "HMRCPFYS", "label_ids": [123], "family": "reptiles"}
+{"clip_id": "HMVOVOIM", "label_ids": [78], "family": "reptiles"}
+{"clip_id": "HMZILVKA", "label_ids": [40, 78, 80], "family": "birds"}
+{"clip_id": "HNBTRPTK", "label_ids": [15, 68, 102, 104], "family": "birds"}
+{"clip_id": "HNJDOTHG", "label_ids": [133], "family": "mammals"}
+{"clip_id": "HOGEEBQT", "label_ids": [68, 133], "family": "mammals"}
+{"clip_id": "HOYSZWMK", "label_ids": [68], "family": "reptiles"}
+{"clip_id": "HPGORKBS", "label_ids": [40, 78, 100], "family": "reptiles"}
+{"clip_id": "HPJVGWUH", "label_ids": [114, 116], "family": "birds"}
+{"clip_id": "HPTAIQTX", "label_ids": [68, 102], "family": "birds"}
+{"clip_id": "HQBBPEUL", "label_ids": [78], "family": "reptiles"}
+{"clip_id": "HQITNPKL", "label_ids": [1, 96], "family": "sea_animals"}
+{"clip_id": "HQMIPKDQ", "label_ids": [1, 40, 48, 102, 104], "family": "birds"}
+{"clip_id": "HQSGNMZL", "label_ids": [68], "family": "insects"}
+{"clip_id": "HRBOUFPE", "label_ids": [78], "family": "insects"}
+{"clip_id": "HSHHOHPH", "label_ids": [52], "family": "insects"}
+{"clip_id": "HTKABXGD", "label_ids": [40], "family": "mammals"}
+{"clip_id": "HTXBXXFE", "label_ids": [52, 121], "family": "birds"}
+{"clip_id": "HUBKXNQN", "label_ids": [15], "family": "birds"}
+{"clip_id": "HUHHHHAQ", "label_ids": [90, 102], "family": "birds"}
+{"clip_id": "HUJVTFUP", "label_ids": [102, 112], "family": "reptiles"}
+{"clip_id": "HUQYSSBA", "label_ids": [100], "family": "birds"}
+{"clip_id": "HVPONAHW", "label_ids": [78], "family": "insects"}
+{"clip_id": "HVSHVLKY", "label_ids": [67], "family": "reptiles"}
+{"clip_id": "HWBOQGIW", "label_ids": [2, 68], "family": "birds"}
+{"clip_id": "HWDUNZJZ", "label_ids": [102], "family": "birds"}
+{"clip_id": "HWFRWNPL", "label_ids": [123], "family": "fish"}
+{"clip_id": "HWLSMSQK", "label_ids": [7, 40], "family": "insects"}
+{"clip_id": "HWSBBNQN", "label_ids": [15, 68], "family": "birds"}
+{"clip_id": "HXEZVPTK", "label_ids": [15, 68, 102], "family": "birds"}
+{"clip_id": "HXLEZXGD", "label_ids": [52, 67], "family": "birds"}
+{"clip_id": "HXMJQKEW", "label_ids": [1, 51, 68], "family": "sea_animals"}
+{"clip_id": "HYFPWPKK", "label_ids": [38, 68, 102, 133], "family": "birds"}
+{"clip_id": "HYHEFPTK", "label_ids": [2, 15, 68, 102], "family": "birds"}
+{"clip_id": "HYYDQUDI", "label_ids": [2], "family": "birds"}
+{"clip_id": "HZCAOVEI", "label_ids": [68], "family": "birds"}
+{"clip_id": "HZEPRBGG", "label_ids": [2], "family": "birds"}
+{"clip_id": "HZFIXLOI", "label_ids": [40, 133], "family": "birds"}
+{"clip_id": "HZFOOKJZ", "label_ids": [102], "family": "insects"}
+{"clip_id": "HZQBUPDI", "label_ids": [123], "family": "fish"}
+{"clip_id": "IAAECXGD", "label_ids": [40, 128], "family": "mammals"}
+{"clip_id": "IAFIGKZB", "label_ids": [78], "family": "insects"}
+{"clip_id": "IBHFQLHH", "label_ids": [65, 68], "family": "amphibians"}
+{"clip_id": "IBHSWEQQ", "label_ids": [68, 69], "family": "reptiles"}
+{"clip_id": "IBIRNXIF", "label_ids": [68, 123], "family": "reptiles"}
+{"clip_id": "IBSGAMZL", "label_ids": [48], "family": "insects"}
+{"clip_id": "IBTBNXGD", "label_ids": [40], "family": "mammals"}
+{"clip_id": "ICAERPKK", "label_ids": [38, 68, 90, 102, 133], "family": "birds"}
+{"clip_id": "ICBEGRAM", "label_ids": [47], "family": "insects"}
+{"clip_id": "ICJWMKBS", "label_ids": [2, 102], "family": "birds"}
+{"clip_id": "ICPFTUDX", "label_ids": [133], "family": "mammals"}
+{"clip_id": "IDCFPLHH", "label_ids": [68, 92], "family": "amphibians"}
+{"clip_id": "IDQWOSEB", "label_ids": [15, 102], "family": "birds"}
+{"clip_id": "IECOHFFP", "label_ids": [52], "family": "birds"}
+{"clip_id": "IEFTRXGD", "label_ids": [52], "family": "birds"}
+{"clip_id": "IEMRJVMP", "label_ids": [32], "family": "birds"}
+{"clip_id": "IFFPEFNJ", "label_ids": [100], "family": "reptiles"}
+{"clip_id": "IFIGSFNJ", "label_ids": [44, 68], "family": "reptiles"}
+{"clip_id": "IFURAHGW", "label_ids": [68, 102], "family": "birds"}
+{"clip_id": "IFWGYXMC", "label_ids": [68, 80, 102], "family": "birds"}
+{"clip_id": "IGDXCPTK", "label_ids": [2, 15, 90, 104], "family": "birds"}
+{"clip_id": "IGUAETFT", "label_ids": [38, 47, 102], "family": "birds"}
+{"clip_id": "IGYLAIFB", "label_ids": [68], "family": "amphibians"}
+{"clip_id": "IHDLOWWK", "label_ids": [123], "family": "sea_animals"}
+{"clip_id": "IHJIPQTX", "label_ids": [102], "family": "birds"}
+{"clip_id": "IHJZQUPH", "label_ids": [123], "family": "fish"}
+{"clip_id": "IHOJDUPH", "label_ids": [1], "family": "fish"}
+{"clip_id": "IHSWHPTK", "label_ids": [2, 15, 68, 90, 102], "family": "birds"}
+{"clip_id": "IHTMCPTK", "label_ids": [2, 15, 22, 68, 102], "family": "birds"}
+{"clip_id": "IICZMPLS", "label_ids": [102], "family": "birds"}
+{"clip_id": "IIJDNBQT", "label_ids": [102], "family": "reptiles"}
+{"clip_id": "IIWVELHH", "label_ids": [68], "family": "amphibians"}
+{"clip_id": "IIXYHYTZ", "label_ids": [102], "family": "birds"}
+{"clip_id": "IJHGAMCW", "label_ids": [13, 40, 102, 133], "family": "birds"}
+{"clip_id": "IJJSZPTK", "label_ids": [68], "family": "birds"}
+{"clip_id": "IJLJPFXO", "label_ids": [102, 135], "family": "birds"}
+{"clip_id": "IJNGEJVY", "label_ids": [40, 69, 102], "family": "birds"}
+{"clip_id": "IJVDTXDO", "label_ids": [27, 47, 102], "family": "mammals"}
+{"clip_id": "IKEXUKRF", "label_ids": [78], "family": "reptiles"}
+{"clip_id": "IKFOUMYV", "label_ids": [102], "family": "reptiles"}
+{"clip_id": "IKGBOUPH", "label_ids": [68], "family": "amphibians"}
+{"clip_id": "IKHJFKGZ", "label_ids": [68], "family": "sea_animals"}
+{"clip_id": "IKPSLQCN", "label_ids": [16, 68, 102], "family": "mammals"}
+{"clip_id": "ILAEWFXO", "label_ids": [48, 52, 102, 104, 135], "family": "birds"}
+{"clip_id": "ILBJWKTH", "label_ids": [15], "family": "birds"}
+{"clip_id": "ILGAXBOE", "label_ids": [15], "family": "birds"}
+{"clip_id": "ILKINFNJ", "label_ids": [46], "family": "reptiles"}
+{"clip_id": "ILLTFSDT", "label_ids": [102], "family": "birds"}
+{"clip_id": "ILNCRFJY", "label_ids": [68], "family": "insects"}
+{"clip_id": "ILQFTVEI", "label_ids": [2, 40, 49, 90, 103, 104, 133], "family": "birds"}
+{"clip_id": "ILWLPDFC", "label_ids": [58], "family": "insects"}
+{"clip_id": "IMDSGEUL", "label_ids": [68, 102], "family": "reptiles"}
+{"clip_id": "IMQDQRHB", "label_ids": [15], "family": "birds"}
+{"clip_id": "INFNLNHV", "label_ids": [68], "family": "birds"}
+{"clip_id": "INIHKVTI", "label_ids": [48], "family": "birds"}
+{"clip_id": "INIIEDCD", "label_ids": [11, 76], "family": "insects"}
+{"clip_id": "INNSBPHK", "label_ids": [133], "family": "birds"}
+{"clip_id": "IOAHSUUK", "label_ids": [105], "family": "birds"}
+{"clip_id": "IOAOWYSZ", "label_ids": [78], "family": "insects"}
+{"clip_id": "IOVYTEBY", "label_ids": [8, 133], "family": "mammals"}
+{"clip_id": "IPWZNDAL", "label_ids": [68, 133], "family": "birds"}
+{"clip_id": "IQCRUMCW", "label_ids": [40, 45, 102], "family": "birds"}
+{"clip_id": "IQJFJFGA", "label_ids": [68], "family": "amphibians"}
+{"clip_id": "IQSVOLHH", "label_ids": [68], "family": "amphibians"}
+{"clip_id": "IQYSMLDC", "label_ids": [78], "family": "reptiles"}
+{"clip_id": "IRBIGIQR", "label_ids": [1, 96], "family": "reptiles"}
+{"clip_id": "IRCZIKOU", "label_ids": [15, 68, 102], "family": "birds"}
+{"clip_id": "ISEQHPTK", "label_ids": [15, 52, 68, 102, 104], "family": "birds"}
+{"clip_id": "ISIVEXEC", "label_ids": [68], "family": "insects"}
+{"clip_id": "ISNZBQTX", "label_ids": [2], "family": "birds"}
+{"clip_id": "ISXJIJVY", "label_ids": [40, 90, 103], "family": "birds"}
+{"clip_id": "ISYXFMME", "label_ids": [31, 123], "family": "birds"}
+{"clip_id": "ITBLOVKA", "label_ids": [15, 102, 133], "family": "birds"}
+{"clip_id": "ITJWMNQN", "label_ids": [15], "family": "birds"}
+{"clip_id": "ITRFHXGD", "label_ids": [52], "family": "birds"}
+{"clip_id": "ITWJDUIV", "label_ids": [52], "family": "birds"}
+{"clip_id": "IVAAELSQ", "label_ids": [78], "family": "birds"}
+{"clip_id": "IWQOCNSU", "label_ids": [102], "family": "mammals"}
+{"clip_id": "IWSNQPIF", "label_ids": [133], "family": "birds"}
+{"clip_id": "IWTUHEUL", "label_ids": [112], "family": "reptiles"}
+{"clip_id": "IXUEPHGA", "label_ids": [68], "family": "mammals"}
+{"clip_id": "IXVHXVEI", "label_ids": [32, 104], "family": "birds"}
+{"clip_id": "IYEGHTEK", "label_ids": [139], "family": "mammals"}
+{"clip_id": "IYQVVHVR", "label_ids": [68, 78, 139], "family": "reptiles"}
+{"clip_id": "IZBCZXYT", "label_ids": [67], "family": "birds"}
+{"clip_id": "IZYCDEUL", "label_ids": [112], "family": "reptiles"}
+{"clip_id": "JAEGQADM", "label_ids": [27, 78], "family": "reptiles"}
+{"clip_id": "JAMCMPDU", "label_ids": [40], "family": "birds"}
+{"clip_id": "JAOZGKOU", "label_ids": [15, 68, 102], "family": "birds"}
+{"clip_id": "JBBVADAL", "label_ids": [2, 32, 40, 52, 67, 68, 69, 102, 104, 123], "family": "birds"}
+{"clip_id": "JBSLCKDQ", "label_ids": [57], "family": "birds"}
+{"clip_id": "JBYBHXDO", "label_ids": [67, 100, 102], "family": "mammals"}
+{"clip_id": "JCAETPIF", "label_ids": [48, 100, 102], "family": "birds"}
+{"clip_id": "JCIAIUXV", "label_ids": [102], "family": "birds"}
+{"clip_id": "JCSYJRAH", "label_ids": [2, 15, 68], "family": "birds"}
+{"clip_id": "JDBBBZJZ", "label_ids": [15], "family": "birds"}
+{"clip_id": "JDJRBHGA", "label_ids": [2, 68], "family": "mammals"}
+{"clip_id": "JDKQAKRV", "label_ids": [49], "family": "birds"}
+{"clip_id": "JDKSRUPH", "label_ids": [123], "family": "fish"}
+{"clip_id": "JDMVFUHU", "label_ids": [2], "family": "birds"}
+{"clip_id": "JDPSCEWB", "label_ids": [40, 133], "family": "birds"}
+{"clip_id": "JDQHUZIE", "label_ids": [15, 102], "family": "birds"}
+{"clip_id": "JECQINXN", "label_ids": [40, 123], "family": "fish"}
+{"clip_id": "JEGAMNQN", "label_ids": [2, 68], "family": "birds"}
+{"clip_id": "JEUHYPTK", "label_ids": [2, 15, 68, 102], "family": "birds"}
+{"clip_id": "JEUTEONO", "label_ids": [15, 102], "family": "birds"}
+{"clip_id": "JEVFWHSA", "label_ids": [69, 128], "family": "birds"}
+{"clip_id": "JFBVYDQX", "label_ids": [52, 69], "family": "birds"}
+{"clip_id": "JFJLQBXG", "label_ids": [32, 104], "family": "birds"}
+{"clip_id": "JFXFUXGD", "label_ids": [2, 40], "family": "mammals"}
+{"clip_id": "JGEVORDX", "label_ids": [68], "family": "birds"}
+{"clip_id": "JGFOMSMJ", "label_ids": [133], "family": "mammals"}
+{"clip_id": "JGWAQWBO", "label_ids": [2, 13, 40, 52], "family": "birds"}
+{"clip_id": "JIAPGPKK", "label_ids": [38, 133], "family": "birds"}
+{"clip_id": "JIPICYMI", "label_ids": [68], "family": "insects"}
+{"clip_id": "JITMDKOU", "label_ids": [15, 67], "family": "birds"}
+{"clip_id": "JIZMSFAU", "label_ids": [25], "family": "insects"}
+{"clip_id": "JIZUOUOY", "label_ids": [104, 123], "family": "birds"}
+{"clip_id": "JJTHWFGA", "label_ids": [102, 128], "family": "birds"}
+{"clip_id": "JKHVPHAQ", "label_ids": [108], "family": "birds"}
+{"clip_id": "JKTSNPKK", "label_ids": [27, 52, 68, 69, 102, 133], "family": "birds"}
+{"clip_id": "JKVPXBME", "label_ids": [40, 133], "family": "mammals"}
+{"clip_id": "JKYOFBQT", "label_ids": [68, 73, 104, 116], "family": "mammals"}
+{"clip_id": "JLJGAIWV", "label_ids": [90], "family": "birds"}
+{"clip_id": "JLWFAXGD", "label_ids": [108], "family": "mammals"}
+{"clip_id": "JLZSFIKV", "label_ids": [123], "family": "fish"}
+{"clip_id": "JMFUQUDI", "label_ids": [15], "family": "birds"}
+{"clip_id": "JMFYGLSQ", "label_ids": [2, 40], "family": "birds"}
+{"clip_id": "JMWWBWBC", "label_ids": [1, 96], "family": "reptiles"}
+{"clip_id": "JNCCRZYO", "label_ids": [40, 68, 102, 133], "family": "birds"}
+{"clip_id": "JNNJFPTK", "label_ids": [2, 15, 68], "family": "birds"}
+{"clip_id": "JNNNSFJY", "label_ids": [68], "family": "insects"}
+{"clip_id": "JNUFLACP", "label_ids": [138], "family": "insects"}
+{"clip_id": "JOFNHHAQ", "label_ids": [15, 48, 133], "family": "birds"}
+{"clip_id": "JOOHNBGG", "label_ids": [90], "family": "birds"}
+{"clip_id": "JOOVCPKK", "label_ids": [27, 52, 68, 69, 102, 133], "family": "birds"}
+{"clip_id": "JOPOMFXO", "label_ids": [15, 102], "family": "birds"}
+{"clip_id": "JOQNTPTK", "label_ids": [2, 15, 68], "family": "birds"}
+{"clip_id": "JOZXQVOG", "label_ids": [68], "family": "reptiles"}
+{"clip_id": "JOZZHKWA", "label_ids": [78, 100], "family": "reptiles"}
+{"clip_id": "JPCBNPKK", "label_ids": [46, 67, 68, 84, 102], "family": "birds"}
+{"clip_id": "JPYTUTFT", "label_ids": [26, 27, 38, 47, 102], "family": "birds"}
+{"clip_id": "JQKFQDAL", "label_ids": [5, 104], "family": "amphibians"}
+{"clip_id": "JQLWXVMP", "label_ids": [40], "family": "birds"}
+{"clip_id": "JQMJIYES", "label_ids": [78], "family": "reptiles"}
+{"clip_id": "JQRKRZIE", "label_ids": [52, 102], "family": "birds"}
+{"clip_id": "JQWKBIWV", "label_ids": [15, 123], "family": "birds"}
+{"clip_id": "JQZIZSEB", "label_ids": [102], "family": "birds"}
+{"clip_id": "JRGXSFFP", "label_ids": [11, 78], "family": "sea_animals"}
+{"clip_id": "JRIEWKOU", "label_ids": [15, 68, 102], "family": "birds"}
+{"clip_id": "JRNTZEOD", "label_ids": [68, 102], "family": "birds"}
+{"clip_id": "JSEUFONO", "label_ids": [15, 102, 128], "family": "birds"}
+{"clip_id": "JSUAZFXO", "label_ids": [15, 102], "family": "birds"}
+{"clip_id": "JSZNJFFP", "label_ids": [40], "family": "sea_animals"}
+{"clip_id": "JTFXCNJC", "label_ids": [46], "family": "insects"}
+{"clip_id": "JTGOLPKK", "label_ids": [68, 102, 133], "family": "birds"}
+{"clip_id": "JTGXWDAL", "label_ids": [90, 133], "family": "birds"}
+{"clip_id": "JTPSUQTX", "label_ids": [7, 40], "family": "amphibians"}
+{"clip_id": "JTTOJLSQ", "label_ids": [40], "family": "birds"}
+{"clip_id": "JUFBZFGA", "label_ids": [27, 96], "family": "birds"}
+{"clip_id": "JUJWMTFT", "label_ids": [38, 102], "family": "birds"}
+{"clip_id": "JURQFFXO", "label_ids": [15, 102], "family": "birds"}
+{"clip_id": "JUSCYUJL", "label_ids": [10], "family": "birds"}
+{"clip_id": "JUTTMPTK", "label_ids": [15, 102], "family": "birds"}
+{"clip_id": "JUWNRBGG", "label_ids": [15], "family": "birds"}
+{"clip_id": "JVAROLHH", "label_ids": [65, 68], "family": "amphibians"}
+{"clip_id": "JVFFXMVW", "label_ids": [68, 102, 132], "family": "birds"}
+{"clip_id": "JVHLASDK", "label_ids": [40], "family": "reptiles"}
+{"clip_id": "JVIHRPIF", "label_ids": [68], "family": "birds"}
+{"clip_id": "JVQWSPAB", "label_ids": [45, 53], "family": "reptiles"}
+{"clip_id": "JVTSBUDX", "label_ids": [133], "family": "mammals"}
+{"clip_id": "JWAKZXDO", "label_ids": [100], "family": "mammals"}
+{"clip_id": "JWBDDONO", "label_ids": [15], "family": "birds"}
+{"clip_id": "JWFLCONO", "label_ids": [15, 102], "family": "birds"}
+{"clip_id": "JWTPCUOY", "label_ids": [28], "family": "birds"}
+{"clip_id": "JXGEADMX", "label_ids": [102], "family": "birds"}
+{"clip_id": "JXJHLUDX", "label_ids": [133], "family": "mammals"}
+{"clip_id": "JXQDKTHG", "label_ids": [133], "family": "sea_animals"}
+{"clip_id": "JXXKDTFT", "label_ids": [26, 27, 38, 47, 102], "family": "birds"}
+{"clip_id": "JYUDJUOO", "label_ids": [102], "family": "birds"}
+{"clip_id": "JYVGNPKK", "label_ids": [38, 68, 90, 104, 133], "family": "birds"}
+{"clip_id": "JZBQJTEK", "label_ids": [68], "family": "mammals"}
+{"clip_id": "JZBWKXMC", "label_ids": [68], "family": "birds"}
+{"clip_id": "JZIQDIQR", "label_ids": [1, 97, 102], "family": "reptiles"}
+{"clip_id": "JZPZPJKU", "label_ids": [46, 52, 114], "family": "birds"}
+{"clip_id": "JZZDHXGD", "label_ids": [130], "family": "mammals"}
+{"clip_id": "KAFJUIQR", "label_ids": [1, 26, 51, 78, 100, 102], "family": "reptiles"}
+{"clip_id": "KAWZAKBS", "label_ids": [78], "family": "reptiles"}
+{"clip_id": "KAYDQBQT", "label_ids": [102], "family": "birds"}
+{"clip_id": "KAYPHRAC", "label_ids": [67, 102, 116], "family": "mammals"}
+{"clip_id": "KBCWONQN", "label_ids": [15, 102], "family": "birds"}
+{"clip_id": "KBIZDHGA", "label_ids": [40], "family": "birds"}
+{"clip_id": "KBOPGZTV", "label_ids": [2, 15], "family": "birds"}
+{"clip_id": "KBPTTLSQ", "label_ids": [40, 48, 78, 102], "family": "birds"}
+{"clip_id": "KBSMGAHK", "label_ids": [102], "family": "insects"}
+{"clip_id": "KCCJCXGD", "label_ids": [123], "family": "mammals"}
+{"clip_id": "KDFRHGIW", "label_ids": [102], "family": "birds"}
+{"clip_id": "KDGJTFAG", "label_ids": [123], "family": "insects"}
+{"clip_id": "KDMIXKGZ", "label_ids": [37], "family": "sea_animals"}
+{"clip_id": "KDUWWKDQ", "label_ids": [52, 69, 102], "family": "birds"}
+{"clip_id": "KEDTNLSQ", "label_ids": [40, 48, 69, 78, 102], "family": "birds"}
+{"clip_id": "KFDRRCEI", "label_ids": [47, 68], "family": "insects"}
+{"clip_id": "KFEKUPKK", "label_ids": [68, 90], "family": "birds"}
+{"clip_id": "KFUEHFXO", "label_ids": [15, 102], "family": "birds"}
+{"clip_id": "KGGNRIQR", "label_ids": [1, 26, 51, 78, 100, 102], "family": "reptiles"}
+{"clip_id": "KGPSIWTR", "label_ids": [102], "family": "reptiles"}
+{"clip_id": "KGVXNNSU", "label_ids": [133], "family": "birds"}
+{"clip_id": "KGZHYTFT", "label_ids": [26, 27, 38, 47, 102], "family": "birds"}
+{"clip_id": "KHCIQKOU", "label_ids": [40, 105], "family": "birds"}
+{"clip_id": "KHWOUVEI", "label_ids": [102], "family": "birds"}
+{"clip_id": "KHWZMBQT", "label_ids": [68], "family": "reptiles"}
+{"clip_id": "KIBEBPDI", "label_ids": [41, 102], "family": "fish"}
+{"clip_id": "KIBZRDCC", "label_ids": [102], "family": "birds"}
+{"clip_id": "KIJYWGCS", "label_ids": [2, 3, 68, 97, 102, 104, 118, 133], "family": "mammals"}
+{"clip_id": "KIQMARHW", "label_ids": [40], "family": "insects"}
+{"clip_id": "KIUUUDSN", "label_ids": [52], "family": "birds"}
+{"clip_id": "KIYFXNCR", "label_ids": [15, 104, 123], "family": "birds"}
+{"clip_id": "KJBLZVEI", "label_ids": [40, 68], "family": "birds"}
+{"clip_id": "KJFTPTFT", "label_ids": [26, 27, 38, 47, 90, 102, 133], "family": "birds"}
+{"clip_id": "KJLRLMVW", "label_ids": [15, 68, 102], "family": "birds"}
+{"clip_id": "KKBHSSPG", "label_ids": [102], "family": "birds"}
+{"clip_id": "KKEYGCIW", "label_ids": [68], "family": "insects"}
+{"clip_id": "KKFAWWMK", "label_ids": [68], "family": "reptiles"}
+{"clip_id": "KLFEGRAC", "label_ids": [40, 102, 133], "family": "mammals"}
+{"clip_id": "KLIRQVMP", "label_ids": [68], "family": "birds"}
+{"clip_id": "KLKRPHGA", "label_ids": [2, 68, 133], "family": "mammals"}
+{"clip_id": "KMLQHAHW", "label_ids": [52], "family": "insects"}
+{"clip_id": "KMNOAPIF", "label_ids": [1, 96, 120, 133], "family": "mammals"}
+{"clip_id": "KMSEJXDO", "label_ids": [1, 68], "family": "mammals"}
+{"clip_id": "KMXTSIQR", "label_ids": [1, 26, 51, 78, 100], "family": "reptiles"}
+{"clip_id": "KNDOSWWK", "label_ids": [123], "family": "sea_animals"}
+{"clip_id": "KNLTJWUH", "label_ids": [102, 105], "family": "birds"}
+{"clip_id": "KNLWVXMC", "label_ids": [78, 80, 102], "family": "birds"}
+{"clip_id": "KNRACLKI", "label_ids": [69], "family": "insects"}
+{"clip_id": "KNSQYMZL", "label_ids": [48], "family": "insects"}
+{"clip_id": "KNWMNPTK", "label_ids": [15, 68, 102, 104], "family": "birds"}
+{"clip_id": "KNYRPGQD", "label_ids": [67], "family": "amphibians"}
+{"clip_id": "KOJLEGIW", "label_ids": [2, 40, 68, 90], "family": "birds"}
+{"clip_id": "KONSRDFC", "label_ids": [58], "family": "insects"}
+{"clip_id": "KOQTMFJO", "label_ids": [67, 68], "family": "amphibians"}
+{"clip_id": "KPEHBUUK", "label_ids": [105], "family": "birds"}
+{"clip_id": "KPENBYMI", "label_ids": [40, 120], "family": "insects"}
+{"clip_id": "KPIEFMVW", "label_ids": [10, 58, 68, 78, 102, 104, 118, 128], "family": "birds"}
+{"clip_id": "KPJUAYTZ", "label_ids": [90], "family": "birds"}
+{"clip_id": "KPLGAXER", "label_ids": [16], "family": "insects"}
+{"clip_id": "KPSJINSU", "label_ids": [133], "family": "birds"}
+{"clip_id": "KPTBYKEW", "label_ids": [46, 88, 102], "family": "mammals"}
+{"clip_id": "KPTOWDMX", "label_ids": [15], "family": "birds"}
+{"clip_id": "KQEEYIVA", "label_ids": [58], "family": "mammals"}
+{"clip_id": "KQROWXRE", "label_ids": [52, 68, 102], "family": "birds"}
+{"clip_id": "KQYWHEQQ", "label_ids": [67, 68], "family": "reptiles"}
+{"clip_id": "KRUPXLDC", "label_ids": [68], "family": "reptiles"}
+{"clip_id": "KSGQXVTI", "label_ids": [2, 32, 48], "family": "birds"}
+{"clip_id": "KSPPAHGA", "label_ids": [2, 68, 102, 116, 133], "family": "mammals"}
+{"clip_id": "KSVONEUL", "label_ids": [102], "family": "reptiles"}
+{"clip_id": "KTOHXZQU", "label_ids": [68], "family": "reptiles"}
+{"clip_id": "KUHDJRAC", "label_ids": [133], "family": "mammals"}
+{"clip_id": "KUHNNBLQ", "label_ids": [45, 68], "family": "insects"}
+{"clip_id": "KUNTYVTI", "label_ids": [2, 32, 48, 104], "family": "birds"}
+{"clip_id": "KUSKOKBS", "label_ids": [100], "family": "reptiles"}
+{"clip_id": "KUYQDRAM", "label_ids": [47], "family": "insects"}
+{"clip_id": "KVDQHFAU", "label_ids": [8, 58], "family": "insects"}
+{"clip_id": "KVOLZNQN", "label_ids": [15], "family": "birds"}
+{"clip_id": "KVUCAMVW", "label_ids": [10, 78, 102, 118], "family": "birds"}
+{"clip_id": "KVUEMEDF", "label_ids": [102], "family": "reptiles"}
+{"clip_id": "KVYUAMME", "label_ids": [40, 48, 69, 102, 133], "family": "birds"}
+{"clip_id": "KVYWAQJN", "label_ids": [78], "family": "insects"}
+{"clip_id": "KWHFNVEI", "label_ids": [102], "family": "birds"}
+{"clip_id": "KWHROLKI", "label_ids": [68], "family": "insects"}
+{"clip_id": "KWIXNEWB", "label_ids": [48, 90], "family": "birds"}
+{"clip_id": "KWNNKSEB", "label_ids": [15, 102], "family": "birds"}
+{"clip_id": "KWOQPCND", "label_ids": [7, 40], "family": "reptiles"}
+{"clip_id": "KWQZZYUQ", "label_ids": [45, 78, 102], "family": "insects"}
+{"clip_id": "KWYBBPIF", "label_ids": [28], "family": "fish"}
+{"clip_id": "KXIAIFUP", "label_ids": [38], "family": "reptiles"}
+{"clip_id": "KXQDCLQI", "label_ids": [40, 133], "family": "mammals"}
+{"clip_id": "KXQDEHGA", "label_ids": [25], "family": "mammals"}
+{"clip_id": "KYAZZLSQ", "label_ids": [40, 68], "family": "birds"}
+{"clip_id": "KYCRSFFP", "label_ids": [78], "family": "sea_animals"}
+{"clip_id": "KYFASFUP", "label_ids": [2, 68], "family": "reptiles"}
+{"clip_id": "KYSHCPKK", "label_ids": [46, 68, 84, 102], "family": "birds"}
+{"clip_id": "KZJJFUJL", "label_ids": [10, 102], "family": "birds"}
+{"clip_id": "KZNVNRAC", "label_ids": [13, 133], "family": "mammals"}
+{"clip_id": "KZOBBFXO", "label_ids": [102, 135], "family": "birds"}
+{"clip_id": "KZPPEUOY", "label_ids": [13, 40, 69, 102], "family": "birds"}
+{"clip_id": "LACWXXEC", "label_ids": [19, 68, 81], "family": "insects"}
+{"clip_id": "LAHCUXGD", "label_ids": [100], "family": "mammals"}
+{"clip_id": "LAWHPVKA", "label_ids": [15, 102], "family": "birds"}
+{"clip_id": "LBNYTAMC", "label_ids": [100, 133], "family": "mammals"}
+{"clip_id": "LCIXTNSU", "label_ids": [102], "family": "birds"}
+{"clip_id": "LCJCXLQI", "label_ids": [133], "family": "mammals"}
+{"clip_id": "LCXTKPIF", "label_ids": [123], "family": "fish"}
+{"clip_id": "LDKCYDGW", "label_ids": [52], "family": "birds"}
+{"clip_id": "LDKUYNSU", "label_ids": [133], "family": "birds"}
+{"clip_id": "LDPUABXG", "label_ids": [1, 48, 67, 68, 100, 102, 133], "family": "birds"}
+{"clip_id": "LDQEYTEK", "label_ids": [69, 133], "family": "mammals"}
+{"clip_id": "LDROCVYK", "label_ids": [51, 137], "family": "insects"}
+{"clip_id": "LDUKABQT", "label_ids": [68], "family": "reptiles"}
+{"clip_id": "LDYERDMX", "label_ids": [102], "family": "birds"}
+{"clip_id": "LEAJQAOX", "label_ids": [123], "family": "reptiles"}
+{"clip_id": "LEIKLJIR", "label_ids": [2, 13, 68], "family": "birds"}
+{"clip_id": "LENCTJKU", "label_ids": [102, 114], "family": "birds"}
+{"clip_id": "LEOMPPAB", "label_ids": [78], "family": "reptiles"}
+{"clip_id": "LEVNEHAQ", "label_ids": [13, 15, 48, 133], "family": "birds"}
+{"clip_id": "LEXMWPTK", "label_ids": [2, 15, 68, 102], "family": "birds"}
+{"clip_id": "LFCYRMRN", "label_ids": [68], "family": "birds"}
+{"clip_id": "LFNFKPIF", "label_ids": [123], "family": "fish"}
+{"clip_id": "LFUCGMVW", "label_ids": [2, 10, 58, 68, 78, 102, 104, 118, 128], "family": "birds"}
+{"clip_id": "LFXJAZIE", "label_ids": [15, 40, 69, 78, 102], "family": "birds"}
+{"clip_id": "LFZXAUUK", "label_ids": [15], "family": "birds"}
+{"clip_id": "LGEGGXEC", "label_ids": [2], "family": "insects"}
+{"clip_id": "LGOBKRSU", "label_ids": [14, 51], "family": "mammals"}
+{"clip_id": "LGTQDTEK", "label_ids": [133], "family": "mammals"}
+{"clip_id": "LGVGQFXO", "label_ids": [90], "family": "birds"}
+{"clip_id": "LHGMTHFB", "label_ids": [40], "family": "birds"}
+{"clip_id": "LHOVZBQT", "label_ids": [1, 120], "family": "insects"}
+{"clip_id": "LIAYIYUQ", "label_ids": [102], "family": "insects"}
+{"clip_id": "LIJXLTKX", "label_ids": [40], "family": "birds"}
+{"clip_id": "LJEOREWB", "label_ids": [27, 51, 90, 100, 103], "family": "birds"}
+{"clip_id": "LJFFRNPL", "label_ids": [68, 90, 102], "family": "birds"}
+{"clip_id": "LJGWOLHH", "label_ids": [68, 92], "family": "amphibians"}
+{"clip_id": "LJPFNBRS", "label_ids": [40, 52], "family": "insects"}
+{"clip_id": "LJTNGONO", "label_ids": [2, 15], "family": "birds"}
+{"clip_id": "LKBKIADX", "label_ids": [40, 80, 102], "family": "birds"}
+{"clip_id": "LKBXMQRD", "label_ids": [68, 103], "family": "insects"}
+{"clip_id": "LKDHLMYV", "label_ids": [68], "family": "reptiles"}
+{"clip_id": "LKHISUDX", "label_ids": [100, 133], "family": "mammals"}
+{"clip_id": "LKZRBVRM", "label_ids": [19, 78, 81], "family": "insects"}
+{"clip_id": "LLDYVJVY", "label_ids": [102], "family": "birds"}
+{"clip_id": "LLHKRYMI", "label_ids": [68], "family": "insects"}
+{"clip_id": "LLIWNZIE", "label_ids": [40, 78], "family": "birds"}
+{"clip_id": "LLJZFGJU", "label_ids": [78, 102], "family": "insects"}
+{"clip_id": "LLOQHRHB", "label_ids": [15], "family": "birds"}
+{"clip_id": "LMDEDPLS", "label_ids": [2, 40, 68, 133], "family": "birds"}
+{"clip_id": "LMPWJVEI", "label_ids": [2, 40, 48, 52, 102, 104, 133], "family": "birds"}
+{"clip_id": "LMWADYMI", "label_ids": [7, 40], "family": "insects"}
+{"clip_id": "LMZGXVEI", "label_ids": [2], "family": "birds"}
+{"clip_id": "LNCTHNJC", "label_ids": [100], "family": "mammals"}
+{"clip_id": "LNHXFNQN", "label_ids": [15, 102], "family": "birds"}
+{"clip_id": "LNLMVPKK", "label_ids": [27, 52, 102, 133], "family": "birds"}
+{"clip_id": "LNPTCDAL", "label_ids": [5, 13, 104], "family": "amphibians"}
+{"clip_id": "LNXIKIQR", "label_ids": [1, 26, 97], "family": "reptiles"}
+{"clip_id": "LNZQSEOD", "label_ids": [102], "family": "birds"}
+{"clip_id": "LOCZMWMK", "label_ids": [68], "family": "reptiles"}
+{"clip_id": "LOOMNSVW", "label_ids": [78], "family": "insects"}
+{"clip_id": "LPHPCNPL", "label_ids": [15, 64], "family": "birds"}
+{"clip_id": "LPKFYUDI", "label_ids": [2, 68], "family": "birds"}
+{"clip_id": "LPOVGVMP", "label_ids": [90], "family": "birds"}
+{"clip_id": "LPPAIFJG", "label_ids": [40], "family": "mammals"}
+{"clip_id": "LPQMZBSK", "label_ids": [123], "family": "fish"}
+{"clip_id": "LPWCVVEI", "label_ids": [102], "family": "birds"}
+{"clip_id": "LPZIVADM", "label_ids": [27, 78], "family": "reptiles"}
+{"clip_id": "LQDGXDMX", "label_ids": [15, 102], "family": "birds"}
+{"clip_id": "LQEWEBQT", "label_ids": [72, 102], "family": "mammals"}
+{"clip_id": "LQGXJWUH", "label_ids": [48, 114], "family": "birds"}
+{"clip_id": "LQTRNOIP", "label_ids": [7, 40], "family": "insects"}
+{"clip_id": "LRANJFFP", "label_ids": [68], "family": "insects"}
+{"clip_id": "LRVEGNPL", "label_ids": [123], "family": "fish"}
+{"clip_id": "LSDSGXTD", "label_ids": [78], "family": "insects"}
+{"clip_id": "LSFFJVOG", "label_ids": [78], "family": "reptiles"}
+{"clip_id": "LSMKJIJJ", "label_ids": [7, 8, 98, 120], "family": "reptiles"}
+{"clip_id": "LSNNAPAB", "label_ids": [5, 8, 78], "family": "reptiles"}
+{"clip_id": "LSVJCMME", "label_ids": [40, 90], "family": "birds"}
+{"clip_id": "LSYSLKOU", "label_ids": [102, 114, 133], "family": "birds"}
+{"clip_id": "LTITVKEW", "label_ids": [102, 136], "family": "fish"}
+{"clip_id": "LUGOPZYO", "label_ids": [45, 123], "family": "birds"}
+{"clip_id": "LUJNWBGU", "label_ids": [52], "family": "insects"}
+{"clip_id": "LURHALHH", "label_ids": [123], "family": "amphibians"}
+{"clip_id": "LUTPGMME", "label_ids": [90], "family": "birds"}
+{"clip_id": "LVEFMTFT", "label_ids": [26, 27, 38, 47, 90, 102, 133], "family": "birds"}
+{"clip_id": "LVQSDUPH", "label_ids": [68], "family": "birds"}
+{"clip_id": "LVSQUXGD", "label_ids": [61], "family": "mammals"}
+{"clip_id": "LVTIKUDI", "label_ids": [2, 68], "family": "birds"}
+{"clip_id": "LVXAOBQT", "label_ids": [67], "family": "mammals"}
+{"clip_id": "LWISONCR", "label_ids": [15, 123], "family": "birds"}
+{"clip_id": "LXMGYVMP", "label_ids": [40, 52], "family": "birds"}
+{"clip_id": "LXPVONQN", "label_ids": [2, 15], "family": "birds"}
+{"clip_id": "LXSPDHFB", "label_ids": [40, 102], "family": "birds"}
+{"clip_id": "LXWUWEBY", "label_ids": [67], "family": "mammals"}
+{"clip_id": "LXXTWKBS", "label_ids": [40, 78], "family": "reptiles"}
+{"clip_id": "LXXUQPKK", "label_ids": [52, 68, 102, 133], "family": "birds"}
+{"clip_id": "LYDJTPTK", "label_ids": [15, 102], "family": "birds"}
+{"clip_id": "LYJCKFUP", "label_ids": [2, 68, 78], "family": "reptiles"}
+{"clip_id": "LZHGUPTK", "label_ids": [15, 68, 104], "family": "birds"}
+{"clip_id": "LZLBRPTK", "label_ids": [15, 102], "family": "birds"}
+{"clip_id": "LZQXAUDX", "label_ids": [2, 133], "family": "mammals"}
+{"clip_id": "LZYTMRFV", "label_ids": [40], "family": "amphibians"}
+{"clip_id": "MANOLFAU", "label_ids": [13, 78], "family": "insects"}
+{"clip_id": "MBLPZDFS", "label_ids": [68], "family": "reptiles"}
+{"clip_id": "MBLRDUPH", "label_ids": [15, 133], "family": "birds"}
+{"clip_id": "MBPYUUDI", "label_ids": [102], "family": "birds"}
+{"clip_id": "MBSCQPTK", "label_ids": [15, 68, 90, 102], "family": "birds"}
+{"clip_id": "MBVGZNPO", "label_ids": [2, 133], "family": "mammals"}
+{"clip_id": "MBVUYUDX", "label_ids": [46, 68, 133], "family": "birds"}
+{"clip_id": "MBYVKHGA", "label_ids": [48, 102], "family": "birds"}
+{"clip_id": "MCYPBMRN", "label_ids": [40], "family": "birds"}
+{"clip_id": "MDCSTNQN", "label_ids": [15, 102], "family": "birds"}
+{"clip_id": "MDIRIDUC", "label_ids": [78], "family": "insects"}
+{"clip_id": "MDNQAWUH", "label_ids": [102, 105, 133], "family": "birds"}
+{"clip_id": "MEAOEVKA", "label_ids": [15, 102], "family": "birds"}
+{"clip_id": "MECCRPLS", "label_ids": [2, 8, 40, 90, 102, 104, 133], "family": "birds"}
+{"clip_id": "MEIPEPIF", "label_ids": [121], "family": "fish"}
+{"clip_id": "MEKKQLDC", "label_ids": [68], "family": "reptiles"}
+{"clip_id": "MFJLSQDT", "label_ids": [78], "family": "insects"}
+{"clip_id": "MFJQUPKK", "label_ids": [102, 108, 133], "family": "birds"}
+{"clip_id": "MGBAEQTX", "label_ids": [15], "family": "birds"}
+{"clip_id": "MGJODNQN", "label_ids": [102], "family": "birds"}
+{"clip_id": "MGKAUMHZ", "label_ids": [68], "family": "reptiles"}
+{"clip_id": "MGMJCQRD", "label_ids": [40], "family": "insects"}
+{"clip_id": "MGVUDLSQ", "label_ids": [102], "family": "birds"}
+{"clip_id": "MHGRYPTK", "label_ids": [2, 15, 68, 102], "family": "birds"}
+{"clip_id": "MIKVZJBD", "label_ids": [48, 102, 128], "family": "birds"}
+{"clip_id": "MIPVMPTK", "label_ids": [2, 15, 68, 102], "family": "birds"}
+{"clip_id": "MIUBMBXG", "label_ids": [2, 40, 67, 133], "family": "birds"}
+{"clip_id": "MJARRNPL", "label_ids": [2, 64], "family": "birds"}
+{"clip_id": "MJAUKNQN", "label_ids": [15], "family": "birds"}
+{"clip_id": "MJBLFUFF", "label_ids": [2, 69, 114, 118], "family": "birds"}
+{"clip_id": "MJODSUPH", "label_ids": [123], "family": "fish"}
+{"clip_id": "MJQNLFFP", "label_ids": [101, 123], "family": "mammals"}
+{"clip_id": "MJRXAXTD", "label_ids": [58, 68], "family": "insects"}
+{"clip_id": "MKIJQKEW", "label_ids": [102], "family": "reptiles"}
+{"clip_id": "MKPNOTFT", "label_ids": [26, 27, 38, 102], "family": "birds"}
+{"clip_id": "MLFERONO", "label_ids": [128], "family": "birds"}
+{"clip_id": "MLKRQDUC", "label_ids": [65, 96], "family": "insects"}
+{"clip_id": "MLTTVJYD", "label_ids": [45, 68], "family": "insects"}
+{"clip_id": "MLXLZBQT", "label_ids": [2, 78, 102, 108], "family": "mammals"}
+{"clip_id": "MMXOMCKR", "label_ids": [15], "family": "birds"}
+{"clip_id": "MNBPBVEI", "label_ids": [2, 15, 40, 68, 102, 104, 128, 133, 135], "family": "birds"}
+{"clip_id": "MNDKSIFB", "label_ids": [68], "family": "amphibians"}
+{"clip_id": "MNIDVFUP", "label_ids": [68], "family": "reptiles"}
+{"clip_id": "MNMRIXMC", "label_ids": [40, 102], "family": "birds"}
+{"clip_id": "MNPGMUDI", "label_ids": [2], "family": "birds"}
+{"clip_id": "MODDZXDO", "label_ids": [1, 47], "family": "mammals"}
+{"clip_id": "MONLFRAC", "label_ids": [67, 133], "family": "birds"}
+{"clip_id": "MOWXQAEM", "label_ids": [2], "family": "birds"}
+{"clip_id": "MPGYHQRD", "label_ids": [78], "family": "insects"}
+{"clip_id": "MPMQIJKU", "label_ids": [68, 69, 102, 133], "family": "birds"}
+{"clip_id": "MPZZUPKK", "label_ids": [38, 133], "family": "birds"}
+{"clip_id": "MQCBZDAL", "label_ids": [68], "family": "birds"}
+{"clip_id": "MQGJUIQQ", "label_ids": [78], "family": "insects"}
+{"clip_id": "MQWKZLHH", "label_ids": [68], "family": "amphibians"}
+{"clip_id": "MQYCQKPH", "label_ids": [102], "family": "birds"}
+{"clip_id": "MRAPPIJJ", "label_ids": [68], "family": "reptiles"}
+{"clip_id": "MRFODVMW", "label_ids": [68], "family": "reptiles"}
+{"clip_id": "MRJADPKK", "label_ids": [38, 68, 90, 104, 133], "family": "birds"}
+{"clip_id": "MRLNRNPL", "label_ids": [68, 128], "family": "birds"}
+{"clip_id": "MRSUAXGD", "label_ids": [40, 68], "family": "mammals"}
+{"clip_id": "MSCSZZYO", "label_ids": [68, 90], "family": "birds"}
+{"clip_id": "MTBBMXMC", "label_ids": [102], "family": "birds"}
+{"clip_id": "MTEZEADX", "label_ids": [102], "family": "birds"}
+{"clip_id": "MTIJNSDK", "label_ids": [68], "family": "insects"}
+{"clip_id": "MTKNBDEV", "label_ids": [68], "family": "reptiles"}
+{"clip_id": "MTMPUHGA", "label_ids": [2], "family": "mammals"}
+{"clip_id": "MTTTQYUQ", "label_ids": [13, 78], "family": "insects"}
+{"clip_id": "MTUXTKEW", "label_ids": [13, 100], "family": "mammals"}
+{"clip_id": "MUGIGLVZ", "label_ids": [68, 102], "family": "reptiles"}
+{"clip_id": "MUGVQQJN", "label_ids": [40, 133], "family": "birds"}
+{"clip_id": "MUWLPGCS", "label_ids": [1, 3, 68, 96, 97], "family": "mammals"}
+{"clip_id": "MUZNRHVR", "label_ids": [78], "family": "reptiles"}
+{"clip_id": "MVDTKUNV", "label_ids": [78], "family": "insects"}
+{"clip_id": "MVRYIJVR", "label_ids": [90, 102], "family": "birds"}
+{"clip_id": "MVSXYWUH", "label_ids": [102], "family": "birds"}
+{"clip_id": "MVVDXRAC", "label_ids": [102, 116], "family": "mammals"}
+{"clip_id": "MVVYDFXO", "label_ids": [15, 102], "family": "birds"}
+{"clip_id": "MWAYNPTK", "label_ids": [2, 15, 22, 68, 102], "family": "birds"}
+{"clip_id": "MWHPIFXO", "label_ids": [15, 68, 90, 102, 104], "family": "birds"}
+{"clip_id": "MWJVQLHH", "label_ids": [78], "family": "reptiles"}
+{"clip_id": "MWZAYIQQ", "label_ids": [78], "family": "insects"}
+{"clip_id": "MXLEBRAC", "label_ids": [40, 68, 78, 133], "family": "mammals"}
+{"clip_id": "MXNEBZQJ", "label_ids": [75, 78], "family": "sea_animals"}
+{"clip_id": "MXZCLYSZ", "label_ids": [40, 78], "family": "insects"}
+{"clip_id": "MYVSDBQT", "label_ids": [68], "family": "mammals"}
+{"clip_id": "MZGSOFXO", "label_ids": [15, 68, 90, 102, 104], "family": "birds"}
+{"clip_id": "MZWVJPDI", "label_ids": [102, 123], "family": "fish"}
+{"clip_id": "MZXFEFFP", "label_ids": [68, 123], "family": "reptiles"}
+{"clip_id": "NATJFJVY", "label_ids": [40, 48, 67, 69, 102, 128], "family": "birds"}
+{"clip_id": "NAZKXTFT", "label_ids": [26, 27, 38, 102], "family": "birds"}
+{"clip_id": "NBADHUDX", "label_ids": [15, 133], "family": "birds"}
+{"clip_id": "NBRFXQRD", "label_ids": [47], "family": "insects"}
+{"clip_id": "NBZPAVEI", "label_ids": [68, 102], "family": "birds"}
+{"clip_id": "NCCFSUDX", "label_ids": [2], "family": "mammals"}
+{"clip_id": "NCNBUXGD", "label_ids": [2], "family": "birds"}
+{"clip_id": "NDGQQEDF", "label_ids": [2, 68, 123], "family": "reptiles"}
+{"clip_id": "NDHNKFYS", "label_ids": [40, 52, 68], "family": "birds"}
+{"clip_id": "NDIEKMCW", "label_ids": [102], "family": "birds"}
+{"clip_id": "NDSQJFFP", "label_ids": [26, 47, 68, 133], "family": "mammals"}
+{"clip_id": "NDSVUNQN", "label_ids": [90], "family": "birds"}
+{"clip_id": "NEJTXXYT", "label_ids": [104], "family": "birds"}
+{"clip_id": "NELPLSBA", "label_ids": [102], "family": "birds"}
+{"clip_id": "NEQNZBQT", "label_ids": [102], "family": "insects"}
+{"clip_id": "NEUUKFPE", "label_ids": [68], "family": "insects"}
+{"clip_id": "NEZIJNQN", "label_ids": [15], "family": "birds"}
+{"clip_id": "NFSYCUIV", "label_ids": [52], "family": "birds"}
+{"clip_id": "NFVMZXDO", "label_ids": [1, 42], "family": "mammals"}
+{"clip_id": "NFXTAVEI", "label_ids": [2, 40, 68, 100], "family": "birds"}
+{"clip_id": "NFYPEHPH", "label_ids": [40, 69], "family": "insects"}
+{"clip_id": "NFZVFXGD", "label_ids": [102], "family": "mammals"}
+{"clip_id": "NGEQLRAC", "label_ids": [102, 133], "family": "mammals"}
+{"clip_id": "NGGOPVEI", "label_ids": [2, 32, 102, 133], "family": "birds"}
+{"clip_id": "NGIGDBQT", "label_ids": [102], "family": "mammals"}
+{"clip_id": "NGNGNIFB", "label_ids": [68], "family": "amphibians"}
+{"clip_id": "NGNRIUPH", "label_ids": [7, 40], "family": "amphibians"}
+{"clip_id": "NGZZEVIQ", "label_ids": [68], "family": "insects"}
+{"clip_id": "NHCQQNPL", "label_ids": [2, 45, 76, 102, 133], "family": "mammals"}
+{"clip_id": "NHHDDGQD", "label_ids": [68], "family": "amphibians"}
+{"clip_id": "NHKDTHSA", "label_ids": [2, 15, 52], "family": "birds"}
+{"clip_id": "NHMNOWUH", "label_ids": [102], "family": "birds"}
+{"clip_id": "NHNRKYSZ", "label_ids": [78, 84], "family": "insects"}
+{"clip_id": "NHSIMRAH", "label_ids": [15, 102], "family": "birds"}
+{"clip_id": "NHXMOKOU", "label_ids": [15, 40, 69, 102, 110], "family": "birds"}
+{"clip_id": "NHZLQELW", "label_ids": [68], "family": "insects"}
+{"clip_id": "NIEBXPKL", "label_ids": [1, 16, 51], "family": "fish"}
+{"clip_id": "NIFOXHGA", "label_ids": [68], "family": "mammals"}
+{"clip_id": "NIFQLMHZ", "label_ids": [78], "family": "reptiles"}
+{"clip_id": "NIWBFUPH", "label_ids": [133], "family": "birds"}
+{"clip_id": "NJFVARAC", "label_ids": [45, 100], "family": "mammals"}
+{"clip_id": "NJLNYQXC", "label_ids": [40, 67, 133], "family": "birds"}
+{"clip_id": "NJPUJVTI", "label_ids": [104], "family": "birds"}
+{"clip_id": "NJSVXLBD", "label_ids": [2, 68], "family": "birds"}
+{"clip_id": "NKENROOZ", "label_ids": [68, 78], "family": "insects"}
+{"clip_id": "NKFBPXYT", "label_ids": [48, 116], "family": "birds"}
+{"clip_id": "NKTDPMME", "label_ids": [52], "family": "birds"}
+{"clip_id": "NKWFTQWI", "label_ids": [90, 102], "family": "birds"}
+{"clip_id": "NLFQXCNX", "label_ids": [133], "family": "mammals"}
+{"clip_id": "NLHHCJIR", "label_ids": [133], "family": "birds"}
+{"clip_id": "NLORLPTK", "label_ids": [15, 102], "family": "birds"}
+{"clip_id": "NLRMTPTK", "label_ids": [15, 104], "family": "birds"}
+{"clip_id": "NLSLJNBD", "label_ids": [133], "family": "mammals"}
+{"clip_id": "NMCUVEOD", "label_ids": [2], "family": "birds"}
+{"clip_id": "NMGFSVYU", "label_ids": [2, 45, 116, 133], "family": "mammals"}
+{"clip_id": "NNUZMHGA", "label_ids": [78, 97, 102, 116, 133], "family": "reptiles"}
+{"clip_id": "NOTSRKBS", "label_ids": [2, 68, 102, 104], "family": "birds"}
+{"clip_id": "NOVYLBME", "label_ids": [29, 100], "family": "mammals"}
+{"clip_id": "NPDDRSBA", "label_ids": [48, 102, 133], "family": "birds"}
+{"clip_id": "NPJHUPKK", "label_ids": [38, 68, 104, 133], "family": "birds"}
+{"clip_id": "NPSKHPIK", "label_ids": [123], "family": "fish"}
+{"clip_id": "NPSKLDCC", "label_ids": [133], "family": "birds"}
+{"clip_id": "NPVKNDAL", "label_ids": [1, 38, 40, 104], "family": "birds"}
+{"clip_id": "NPZVQADX", "label_ids": [16, 99, 102], "family": "birds"}
+{"clip_id": "NQCAUSEK", "label_ids": [38, 68, 104, 133], "family": "birds"}
+{"clip_id": "NQCDOTLI", "label_ids": [68], "family": "insects"}
+{"clip_id": "NQIEPAMC", "label_ids": [133], "family": "mammals"}
+{"clip_id": "NQIJBPTK", "label_ids": [2, 104], "family": "birds"}
+{"clip_id": "NQKEVBME", "label_ids": [40, 102, 132, 133], "family": "mammals"}
+{"clip_id": "NQXMPLVZ", "label_ids": [102], "family": "reptiles"}
+{"clip_id": "NRSQEMCW", "label_ids": [102], "family": "birds"}
+{"clip_id": "NRTEEPTK", "label_ids": [2, 15, 68, 90, 102, 104], "family": "birds"}
+{"clip_id": "NSDWLLSK", "label_ids": [68, 139], "family": "reptiles"}
+{"clip_id": "NSHAIPIF", "label_ids": [38], "family": "birds"}
+{"clip_id": "NSIPAHSA", "label_ids": [52], "family": "birds"}
+{"clip_id": "NSKFMUDI", "label_ids": [15, 68], "family": "birds"}
+{"clip_id": "NSMFFYES", "label_ids": [68], "family": "reptiles"}
+{"clip_id": "NSMNTBQT", "label_ids": [52], "family": "birds"}
+{"clip_id": "NSQHLBXG", "label_ids": [2, 15, 40, 48, 67, 102, 133], "family": "birds"}
+{"clip_id": "NSTMAEUL", "label_ids": [102, 112], "family": "reptiles"}
+{"clip_id": "NTJFIUDI", "label_ids": [2, 68], "family": "birds"}
+{"clip_id": "NTPWEVDY", "label_ids": [52], "family": "birds"}
+{"clip_id": "NTPYJVEI", "label_ids": [2, 40, 49, 90, 103, 104, 133], "family": "birds"}
+{"clip_id": "NTQMXAOX", "label_ids": [123], "family": "reptiles"}
+{"clip_id": "NTUTOQFB", "label_ids": [68], "family": "amphibians"}
+{"clip_id": "NUKWVMWW", "label_ids": [90], "family": "birds"}
+{"clip_id": "NULOKMRN", "label_ids": [40], "family": "birds"}
+{"clip_id": "NUXNUHFB", "label_ids": [2, 68], "family": "birds"}
+{"clip_id": "NVAZQJVY", "label_ids": [40], "family": "birds"}
+{"clip_id": "NVLPJZQU", "label_ids": [100], "family": "reptiles"}
+{"clip_id": "NVPWKPJK", "label_ids": [123], "family": "sea_animals"}
+{"clip_id": "NVRQFDFS", "label_ids": [68, 102], "family": "reptiles"}
+{"clip_id": "NVTTWNQN", "label_ids": [2], "family": "birds"}
+{"clip_id": "NWEOFPHK", "label_ids": [2], "family": "birds"}
+{"clip_id": "NWNYNTEK", "label_ids": [40], "family": "mammals"}
+{"clip_id": "NWYLGMRN", "label_ids": [2, 32, 40, 90, 100, 102, 103], "family": "birds"}
+{"clip_id": "NXMSYPKK", "label_ids": [27, 52, 68, 69, 102, 133], "family": "birds"}
+{"clip_id": "NYURMQFB", "label_ids": [65, 68, 78], "family": "amphibians"}
+{"clip_id": "NYWRRNPL", "label_ids": [123], "family": "fish"}
+{"clip_id": "NYXTTZLK", "label_ids": [38, 102], "family": "birds"}
+{"clip_id": "NZKRNPLS", "label_ids": [7, 40, 68], "family": "birds"}
+{"clip_id": "NZZEWPLS", "label_ids": [2, 68, 133], "family": "birds"}
+{"clip_id": "OALMWUPH", "label_ids": [40], "family": "fish"}
+{"clip_id": "OBXCMMHZ", "label_ids": [68], "family": "reptiles"}
+{"clip_id": "OCKFQDAL", "label_ids": [133], "family": "birds"}
+{"clip_id": "OCQMODKB", "label_ids": [15, 102], "family": "birds"}
+{"clip_id": "ODAVTPDU", "label_ids": [40], "family": "birds"}
+{"clip_id": "OEJZVFAU", "label_ids": [78], "family": "insects"}
+{"clip_id": "OELPPKRF", "label_ids": [78, 102], "family": "reptiles"}
+{"clip_id": "OEQSSGQD", "label_ids": [67], "family": "amphibians"}
+{"clip_id": "OFCSAWZS", "label_ids": [102, 123, 128], "family": "birds"}
+{"clip_id": "OFGPGVKA", "label_ids": [15], "family": "birds"}
+{"clip_id": "OFGTCFXO", "label_ids": [15, 102], "family": "birds"}
+{"clip_id": "OFKBSDMX", "label_ids": [15, 102], "family": "birds"}
+{"clip_id": "OFLHYVEI", "label_ids": [2, 133], "family": "birds"}
+{"clip_id": "OGEPBYMI", "label_ids": [48], "family": "birds"}
+{"clip_id": "OGHJHSOB", "label_ids": [78], "family": "reptiles"}
+{"clip_id": "OGVXAAMC", "label_ids": [3, 87], "family": "mammals"}
+{"clip_id": "OGWWRBQT", "label_ids": [40], "family": "mammals"}
+{"clip_id": "OHEWYNQN", "label_ids": [68], "family": "birds"}
+{"clip_id": "OHYYDPIF", "label_ids": [123], "family": "fish"}
+{"clip_id": "OIBLMEUL", "label_ids": [68, 112], "family": "reptiles"}
+{"clip_id": "OIFWUAEM", "label_ids": [102], "family": "birds"}
+{"clip_id": "OIGNTEWB", "label_ids": [90, 102], "family": "birds"}
+{"clip_id": "OIGWMNPL", "label_ids": [76], "family": "mammals"}
+{"clip_id": "OISRKNQN", "label_ids": [15], "family": "birds"}
+{"clip_id": "OIXAZZYO", "label_ids": [45, 68, 90], "family": "birds"}
+{"clip_id": "OIYUSXGD", "label_ids": [100], "family": "mammals"}
+{"clip_id": "OJIWUVKA", "label_ids": [15, 68, 102, 133], "family": "birds"}
+{"clip_id": "OJJFUVMP", "label_ids": [133], "family": "mammals"}
+{"clip_id": "OJLZXXGD", "label_ids": [100], "family": "mammals"}
+{"clip_id": "OJOVIQJN", "label_ids": [67, 78], "family": "insects"}
+{"clip_id": "OJUZFSOB", "label_ids": [78], "family": "reptiles"}
+{"clip_id": "OKDJHDXI", "label_ids": [102], "family": "sea_animals"}
+{"clip_id": "OKGITMHZ", "label_ids": [123], "family": "fish"}
+{"clip_id": "OKYVNGCS", "label_ids": [97, 102], "family": "mammals"}
+{"clip_id": "OLBUKQTX", "label_ids": [40], "family": "birds"}
+{"clip_id": "OLHDMKBS", "label_ids": [102], "family": "reptiles"}
+{"clip_id": "OLHJOADX", "label_ids": [16, 40, 102], "family": "birds"}
+{"clip_id": "OLKZYOQU", "label_ids": [68], "family": "reptiles"}
+{"clip_id": "OLMXDEOD", "label_ids": [52], "family": "birds"}
+{"clip_id": "OLPLPWUH", "label_ids": [40, 105], "family": "birds"}
+{"clip_id": "OLSEQBME", "label_ids": [133], "family": "mammals"}
+{"clip_id": "OLTFAWUH", "label_ids": [15], "family": "birds"}
+{"clip_id": "OLUNEGIW", "label_ids": [2, 68], "family": "birds"}
+{"clip_id": "OLUVHTHG", "label_ids": [2, 102], "family": "mammals"}
+{"clip_id": "OMEUMPKL", "label_ids": [67, 78], "family": "sea_animals"}
+{"clip_id": "OMHFOLSQ", "label_ids": [40, 48, 68, 69, 78], "family": "birds"}
+{"clip_id": "OMIWWBXG", "label_ids": [32, 104], "family": "birds"}
+{"clip_id": "OMJLFNQN", "label_ids": [15], "family": "birds"}
+{"clip_id": "OMTCNSBA", "label_ids": [1, 26, 38, 67, 102, 135], "family": "birds"}
+{"clip_id": "ONAFCWZS", "label_ids": [49, 123], "family": "birds"}
+{"clip_id": "ONJEZLHH", "label_ids": [7, 40], "family": "amphibians"}
+{"clip_id": "ONUWLMYV", "label_ids": [78], "family": "reptiles"}
+{"clip_id": "ONWQNCCR", "label_ids": [102], "family": "birds"}
+{"clip_id": "ONYFKVKA", "label_ids": [2, 100], "family": "birds"}
+{"clip_id": "ONZOGLKY", "label_ids": [35], "family": "reptiles"}
+{"clip_id": "OOIOARTZ", "label_ids": [78], "family": "reptiles"}
+{"clip_id": "OONJNJBD", "label_ids": [102, 128], "family": "birds"}
+{"clip_id": "OOPLGSOB", "label_ids": [78], "family": "reptiles"}
+{"clip_id": "OOVBPCGB", "label_ids": [133], "family": "amphibians"}
+{"clip_id": "OOWIJLDC", "label_ids": [102], "family": "reptiles"}
+{"clip_id": "OPDLAHDU", "label_ids": [13, 102], "family": "birds"}
+{"clip_id": "OPGKYXMC", "label_ids": [80, 102], "family": "birds"}
+{"clip_id": "OPNAPPAB", "label_ids": [78], "family": "reptiles"}
+{"clip_id": "OPUQHRGE", "label_ids": [123], "family": "reptiles"}
+{"clip_id": "OPVBINPO", "label_ids": [128, 133], "family": "mammals"}
+{"clip_id": "OQNOKPIK", "label_ids": [102], "family": "birds"}
+{"clip_id": "OQVDIEOD", "label_ids": [15, 52, 102], "family": "birds"}
+{"clip_id": "ORIABPAB", "label_ids": [5, 8, 78], "family": "reptiles"}
+{"clip_id": "ORTUJPJK", "label_ids": [123], "family": "sea_animals"}
+{"clip_id": "OSGQEUDI", "label_ids": [2, 15, 68, 102], "family": "birds"}
+{"clip_id": "OSPJIKJZ", "label_ids": [68], "family": "insects"}
+{"clip_id": "OTHYMKOU", "label_ids": [102], "family": "birds"}
+{"clip_id": "OUAGGMYV", "label_ids": [62, 68], "family": "reptiles"}
+{"clip_id": "OUDFZTFT", "label_ids": [26, 27, 38, 47, 90, 102, 133], "family": "birds"}
+{"clip_id": "OUISIXGD", "label_ids": [133], "family": "mammals"}
+{"clip_id": "OUTNQHXM", "label_ids": [78], "family": "reptiles"}
+{"clip_id": "OUVXKFXO", "label_ids": [102, 104, 135], "family": "birds"}
+{"clip_id": "OVCEEVEI", "label_ids": [40, 52, 90, 133], "family": "birds"}
+{"clip_id": "OVHYLKOU", "label_ids": [15, 102], "family": "birds"}
+{"clip_id": "OVKOBKGZ", "label_ids": [123], "family": "sea_animals"}
+{"clip_id": "OVMUVUJL", "label_ids": [67, 68, 100], "family": "birds"}
+{"clip_id": "OVOGYWMK", "label_ids": [68, 78], "family": "reptiles"}
+{"clip_id": "OVUNCPIF", "label_ids": [1], "family": "birds"}
+{"clip_id": "OWJOHCIW", "label_ids": [67], "family": "insects"}
+{"clip_id": "OWVMYHGA", "label_ids": [2, 102, 133], "family": "reptiles"}
+{"clip_id": "OYGKBOXJ", "label_ids": [133], "family": "reptiles"}
+{"clip_id": "OYSDPNQN", "label_ids": [102], "family": "birds"}
+{"clip_id": "OZAKYZYO", "label_ids": [13], "family": "birds"}
+{"clip_id": "OZFVJVEI", "label_ids": [49, 103, 133], "family": "birds"}
+{"clip_id": "OZKKIADX", "label_ids": [80], "family": "birds"}
+{"clip_id": "PAOHHBQT", "label_ids": [68], "family": "mammals"}
+{"clip_id": "PATTIHGW", "label_ids": [68, 102, 116], "family": "birds"}
+{"clip_id": "PAXJQXEV", "label_ids": [68, 123], "family": "fish"}
+{"clip_id": "PBJFGTKX", "label_ids": [2, 102, 104], "family": "birds"}
+{"clip_id": "PCHFOPHK", "label_ids": [2, 102, 128, 133], "family": "birds"}
+{"clip_id": "PCJNVFGA", "label_ids": [40], "family": "insects"}
+{"clip_id": "PCOJVDAL", "label_ids": [68, 90, 102], "family": "birds"}
+{"clip_id": "PCQLLLDC", "label_ids": [78], "family": "reptiles"}
+{"clip_id": "PCXALNQN", "label_ids": [15, 102], "family": "birds"}
+{"clip_id": "PCZYGNSU", "label_ids": [40, 102], "family": "birds"}
+{"clip_id": "PDGBFUXS", "label_ids": [2, 68, 78], "family": "reptiles"}
+{"clip_id": "PDSEDEDF", "label_ids": [123], "family": "reptiles"}
+{"clip_id": "PDTZYXRE", "label_ids": [2, 68], "family": "birds"}
+{"clip_id": "PDUAUPIF", "label_ids": [46, 102, 114, 133], "family": "birds"}
+{"clip_id": "PDXHXXSF", "label_ids": [15, 67, 102], "family": "birds"}
+{"clip_id": "PEGUPSBA", "label_ids": [2, 67], "family": "birds"}
+{"clip_id": "PEOXGKOU", "label_ids": [102, 114, 133], "family": "birds"}
+{"clip_id": "PESDTNQN", "label_ids": [68], "family": "birds"}
+{"clip_id": "PFABFSEK", "label_ids": [38], "family": "birds"}
+{"clip_id": "PFEKWJBD", "label_ids": [102, 128], "family": "birds"}
+{"clip_id": "PFFKFNSU", "label_ids": [100], "family": "mammals"}
+{"clip_id": "PFOIUVTI", "label_ids": [28], "family": "birds"}
+{"clip_id": "PFTJZBQT", "label_ids": [27, 78], "family": "insects"}
+{"clip_id": "PGAYPXYT", "label_ids": [48, 74, 99, 104, 116], "family": "birds"}
+{"clip_id": "PGHBLWZS", "label_ids": [104, 123], "family": "birds"}
+{"clip_id": "PGOMJPKK", "label_ids": [38, 46, 67, 68, 84, 90, 102, 104, 133], "family": "birds"}
+{"clip_id": "PGTQUHSA", "label_ids": [2, 15, 52], "family": "birds"}
+{"clip_id": "PGVCNFFP", "label_ids": [40], "family": "mammals"}
+{"clip_id": "PGZHLBQT", "label_ids": [78], "family": "insects"}
+{"clip_id": "PHCETWUH", "label_ids": [52, 90], "family": "birds"}
+{"clip_id": "PHEICRAC", "label_ids": [16, 67, 102, 116], "family": "mammals"}
+{"clip_id": "PHKBUXGD", "label_ids": [100], "family": "reptiles"}
+{"clip_id": "PINNBXYT", "label_ids": [74], "family": "birds"}
+{"clip_id": "PISAFCND", "label_ids": [7, 40], "family": "reptiles"}
+{"clip_id": "PITFATKX", "label_ids": [2, 8, 40, 48, 104], "family": "birds"}
+{"clip_id": "PJGBBBXG", "label_ids": [133], "family": "birds"}
+{"clip_id": "PJYYMWUH", "label_ids": [68], "family": "birds"}
+{"clip_id": "PKEPKPKK", "label_ids": [38, 68, 90, 104], "family": "birds"}
+{"clip_id": "PKFAUEWB", "label_ids": [90, 133], "family": "birds"}
+{"clip_id": "PKFGDXER", "label_ids": [78], "family": "insects"}
+{"clip_id": "PKSIICIN", "label_ids": [40], "family": "mammals"}
+{"clip_id": "PKXHSMHZ", "label_ids": [68, 78], "family": "reptiles"}
+{"clip_id": "PLTHOUDI", "label_ids": [68], "family": "birds"}
+{"clip_id": "PMGJWIQR", "label_ids": [1, 26, 51, 97, 100, 102], "family": "reptiles"}
+{"clip_id": "PMGXDBQT", "label_ids": [68, 102], "family": "insects"}
+{"clip_id": "PMIMKMVW", "label_ids": [2, 10, 68, 78, 102, 104, 118, 128], "family": "birds"}
+{"clip_id": "PMJPDRDX", "label_ids": [38, 102], "family": "birds"}
+{"clip_id": "PNODWFFP", "label_ids": [123], "family": "fish"}
+{"clip_id": "PNZMIMYV", "label_ids": [68], "family": "reptiles"}
+{"clip_id": "POKMBRAC", "label_ids": [40], "family": "mammals"}
+{"clip_id": "PPAAQADX", "label_ids": [16, 40, 52, 69, 102], "family": "birds"}
+{"clip_id": "PPBXAVEI", "label_ids": [8, 15, 102], "family": "birds"}
+{"clip_id": "PPYNXDCC", "label_ids": [102, 133], "family": "birds"}
+{"clip_id": "PQETSZIE", "label_ids": [102], "family": "birds"}
+{"clip_id": "PQIINVKA", "label_ids": [15, 102], "family": "birds"}
+{"clip_id": "PQRXAPKK", "label_ids": [2, 68], "family": "birds"}
+{"clip_id": "PQWODVOG", "label_ids": [68, 94], "family": "reptiles"}
+{"clip_id": "PQYYCJKU", "label_ids": [2], "family": "birds"}
+{"clip_id": "PQZIIDGW", "label_ids": [52], "family": "birds"}
+{"clip_id": "PRHPNVMP", "label_ids": [40, 52, 69, 102], "family": "birds"}
+{"clip_id": "PROZLDPR", "label_ids": [82, 102], "family": "mammals"}
+{"clip_id": "PRQAOADX", "label_ids": [102, 133], "family": "birds"}
+{"clip_id": "PRTPKEQQ", "label_ids": [40, 52, 68], "family": "reptiles"}
+{"clip_id": "PRWQXGCS", "label_ids": [1, 2, 3, 68, 96, 97, 102, 104, 108, 116, 118, 133], "family": "mammals"}
+{"clip_id": "PSBWUONO", "label_ids": [48, 102], "family": "birds"}
+{"clip_id": "PSELJNPL", "label_ids": [14, 51], "family": "mammals"}
+{"clip_id": "PSLGYVTI", "label_ids": [2, 32, 48], "family": "birds"}
+{"clip_id": "PSNZHUHU", "label_ids": [40], "family": "birds"}
+{"clip_id": "PSZFJEDF", "label_ids": [65, 123], "family": "reptiles"}
+{"clip_id": "PTASHBQT", "label_ids": [40], "family": "mammals"}
+{"clip_id": "PTJWOMHZ", "label_ids": [40], "family": "mammals"}
+{"clip_id": "PUADGDPO", "label_ids": [68], "family": "reptiles"}
+{"clip_id": "PUBUMHXM", "label_ids": [68], "family": "reptiles"}
+{"clip_id": "PUFIFUPH", "label_ids": [123], "family": "fish"}
+{"clip_id": "PUYBBBXG", "label_ids": [2, 40, 67], "family": "birds"}
+{"clip_id": "PVJKWVKA", "label_ids": [15, 102], "family": "birds"}
+{"clip_id": "PVOMARLL", "label_ids": [58, 100, 104, 128], "family": "mammals"}
+{"clip_id": "PVUEZZLK", "label_ids": [102, 128], "family": "birds"}
+{"clip_id": "PWJMHDCC", "label_ids": [90], "family": "birds"}
+{"clip_id": "PXCPTPIF", "label_ids": [133], "family": "sea_animals"}
+{"clip_id": "PXJCBHAQ", "label_ids": [2, 13, 68, 69, 102, 114], "family": "birds"}
+{"clip_id": "PXNGERGE", "label_ids": [40], "family": "reptiles"}
+{"clip_id": "PYJOVRAC", "label_ids": [102], "family": "mammals"}
+{"clip_id": "PYQLBONO", "label_ids": [15, 102], "family": "birds"}
+{"clip_id": "PYVVEMHZ", "label_ids": [78], "family": "reptiles"}
+{"clip_id": "PZLBOEUL", "label_ids": [68, 112], "family": "reptiles"}
+{"clip_id": "PZNOHXGD", "label_ids": [100], "family": "mammals"}
+{"clip_id": "PZSDPDGW", "label_ids": [52], "family": "birds"}
+{"clip_id": "QAHEVUDI", "label_ids": [2, 15, 68, 103, 104], "family": "birds"}
+{"clip_id": "QAIPUZYO", "label_ids": [45], "family": "birds"}
+{"clip_id": "QAIXOSEB", "label_ids": [15], "family": "birds"}
+{"clip_id": "QAQUUXGD", "label_ids": [100], "family": "mammals"}
+{"clip_id": "QBDFPLHH", "label_ids": [40, 47], "family": "amphibians"}
+{"clip_id": "QBPMULSQ", "label_ids": [40, 48, 102], "family": "birds"}
+{"clip_id": "QCCASIQR", "label_ids": [1, 8, 39, 62, 97, 102, 120], "family": "reptiles"}
+{"clip_id": "QCEPDKDQ", "label_ids": [48, 52], "family": "birds"}
+{"clip_id": "QCMBZKWA", "label_ids": [68, 78], "family": "reptiles"}
+{"clip_id": "QCMKNTFT", "label_ids": [26, 27, 38, 47, 90, 102, 133], "family": "birds"}
+{"clip_id": "QCMUFLSQ", "label_ids": [40, 68, 102], "family": "birds"}
+{"clip_id": "QCSAMPLS", "label_ids": [68], "family": "birds"}
+{"clip_id": "QCTNOJWU", "label_ids": [2, 133], "family": "birds"}
+{"clip_id": "QCUJABGU", "label_ids": [43], "family": "insects"}
+{"clip_id": "QCZOLPTK", "label_ids": [2, 22], "family": "birds"}
+{"clip_id": "QDEDVPIF", "label_ids": [121], "family": "fish"}
+{"clip_id": "QDNJOHSA", "label_ids": [52], "family": "birds"}
+{"clip_id": "QDSHDSBA", "label_ids": [38, 102], "family": "birds"}
+{"clip_id": "QEBFIVEI", "label_ids": [103, 104, 135], "family": "birds"}
+{"clip_id": "QEKTQQTX", "label_ids": [7, 40], "family": "amphibians"}
+{"clip_id": "QEQLYLKI", "label_ids": [78], "family": "insects"}
+{"clip_id": "QEXWXPAB", "label_ids": [5, 8, 78], "family": "reptiles"}
+{"clip_id": "QFOCJWMK", "label_ids": [78], "family": "reptiles"}
+{"clip_id": "QFQQBBQT", "label_ids": [68], "family": "insects"}
+{"clip_id": "QFTPBKEW", "label_ids": [133], "family": "mammals"}
+{"clip_id": "QFXYXRSU", "label_ids": [68], "family": "mammals"}
+{"clip_id": "QGFNKVEI", "label_ids": [2, 15, 68, 102], "family": "birds"}
+{"clip_id": "QGKPHYUQ", "label_ids": [13], "family": "insects"}
+{"clip_id": "QGPJHDAL", "label_ids": [2, 68, 69, 102], "family": "birds"}
+{"clip_id": "QGSFABQT", "label_ids": [52], "family": "birds"}
+{"clip_id": "QGVEZRDX", "label_ids": [38, 102], "family": "birds"}
+{"clip_id": "QHDTNWMK", "label_ids": [78], "family": "reptiles"}
+{"clip_id": "QHGFJZLK", "label_ids": [104], "family": "birds"}
+{"clip_id": "QHKCCLHH", "label_ids": [7, 40], "family": "amphibians"}
+{"clip_id": "QHUZVIQR", "label_ids": [1, 100, 102], "family": "reptiles"}
+{"clip_id": "QIGYBZJZ", "label_ids": [133], "family": "birds"}
+{"clip_id": "QIIGKTLI", "label_ids": [67], "family": "insects"}
+{"clip_id": "QIJRDLWC", "label_ids": [133], "family": "reptiles"}
+{"clip_id": "QIPEAFXO", "label_ids": [48, 52, 102, 104, 135], "family": "birds"}
+{"clip_id": "QIUBKPTK", "label_ids": [2, 15, 102], "family": "birds"}
+{"clip_id": "QIULIGCS", "label_ids": [3, 97, 102, 118], "family": "mammals"}
+{"clip_id": "QJUDADAL", "label_ids": [5, 13, 32, 67, 68, 104, 123, 128], "family": "amphibians"}
+{"clip_id": "QJVVAHFB", "label_ids": [15, 68, 102], "family": "birds"}
+{"clip_id": "QJYCAFJY", "label_ids": [68], "family": "insects"}
+{"clip_id": "QKBCRHSA", "label_ids": [2, 68], "family": "birds"}
+{"clip_id": "QKFOJICC", "label_ids": [2], "family": "amphibians"}
+{"clip_id": "QKMBFYSZ", "label_ids": [47], "family": "insects"}
+{"clip_id": "QKMRVNCR", "label_ids": [15, 123], "family": "birds"}
+{"clip_id": "QKOYENQN", "label_ids": [15], "family": "birds"}
+{"clip_id": "QKRMKCGB", "label_ids": [133], "family": "amphibians"}
+{"clip_id": "QLBVVDKB", "label_ids": [15, 133], "family": "birds"}
+{"clip_id": "QLQZDQTX", "label_ids": [2, 48], "family": "birds"}
+{"clip_id": "QLUJJJKU", "label_ids": [102], "family": "birds"}
+{"clip_id": "QLWHJKOU", "label_ids": [15, 68, 102], "family": "birds"}
+{"clip_id": "QMCXHSBA", "label_ids": [2, 52], "family": "birds"}
+{"clip_id": "QMEFWPTK", "label_ids": [2, 15, 68, 90, 102, 104], "family": "birds"}
+{"clip_id": "QMKBQAMC", "label_ids": [102, 133], "family": "mammals"}
+{"clip_id": "QMMOGDAL", "label_ids": [69], "family": "birds"}
+{"clip_id": "QMTHCNQN", "label_ids": [15, 102], "family": "birds"}
+{"clip_id": "QMWGPTHG", "label_ids": [45, 133], "family": "reptiles"}
+{"clip_id": "QMZECGIW", "label_ids": [2], "family": "birds"}
+{"clip_id": "QNKFSVIQ", "label_ids": [52, 68], "family": "insects"}
+{"clip_id": "QNQSZMVW", "label_ids": [15, 102], "family": "birds"}
+{"clip_id": "QNXQSCKR", "label_ids": [15, 102], "family": "birds"}
+{"clip_id": "QOJTRUXV", "label_ids": [15, 104], "family": "birds"}
+{"clip_id": "QOMMMVEI", "label_ids": [2, 32, 69, 102, 133], "family": "birds"}
+{"clip_id": "QPBMMDMX", "label_ids": [15, 102], "family": "birds"}
+{"clip_id": "QPGOZJVY", "label_ids": [40, 48, 90, 103], "family": "birds"}
+{"clip_id": "QPKTJFUG", "label_ids": [102], "family": "birds"}
+{"clip_id": "QPSTBFPE", "label_ids": [68], "family": "insects"}
+{"clip_id": "QPTBCWZS", "label_ids": [49, 68, 123], "family": "birds"}
+{"clip_id": "QPWBMWUH", "label_ids": [52, 102], "family": "birds"}
+{"clip_id": "QQBZLMME", "label_ids": [52], "family": "birds"}
+{"clip_id": "QQCUBQTX", "label_ids": [15], "family": "birds"}
+{"clip_id": "QQFGZYMI", "label_ids": [52], "family": "insects"}
+{"clip_id": "QQFSFMZL", "label_ids": [48], "family": "insects"}
+{"clip_id": "QQKYPKGZ", "label_ids": [68, 123], "family": "sea_animals"}
+{"clip_id": "QQZQVVYU", "label_ids": [2], "family": "mammals"}
+{"clip_id": "QRDHIPZC", "label_ids": [68], "family": "insects"}
+{"clip_id": "QRDVKTFT", "label_ids": [26, 27, 38, 47, 102], "family": "birds"}
+{"clip_id": "QRKWVBBY", "label_ids": [40], "family": "insects"}
+{"clip_id": "QRLUFVTI", "label_ids": [28, 32, 38], "family": "birds"}
+{"clip_id": "QRNXQHAQ", "label_ids": [40, 102, 105], "family": "birds"}
+{"clip_id": "QRQOZFFP", "label_ids": [133], "family": "mammals"}
+{"clip_id": "QRYIWJYD", "label_ids": [52, 78, 102], "family": "insects"}
+{"clip_id": "QSEYSMVW", "label_ids": [2, 10, 58, 68, 78, 102, 104, 118, 128, 132], "family": "birds"}
+{"clip_id": "QTDIIFXO", "label_ids": [48, 52, 102, 104, 135], "family": "birds"}
+{"clip_id": "QTJZHYUQ", "label_ids": [13], "family": "insects"}
+{"clip_id": "QTLDVVYU", "label_ids": [38, 133], "family": "mammals"}
+{"clip_id": "QTOXQYSZ", "label_ids": [58], "family": "insects"}
+{"clip_id": "QTVATNPL", "label_ids": [5, 8, 123], "family": "fish"}
+{"clip_id": "QTWHFJBD", "label_ids": [15], "family": "birds"}
+{"clip_id": "QUZLTXGD", "label_ids": [68], "family": "amphibians"}
+{"clip_id": "QVHLZDAL", "label_ids": [2, 133], "family": "birds"}
+{"clip_id": "QVJMXHGA", "label_ids": [2, 51, 68, 78, 97, 102, 116, 118, 133], "family": "reptiles"}
+{"clip_id": "QVLZRWTR", "label_ids": [139], "family": "reptiles"}
+{"clip_id": "QVOPOXDO", "label_ids": [1, 29], "family": "mammals"}
+{"clip_id": "QVVYVJKU", "label_ids": [67, 133], "family": "birds"}
+{"clip_id": "QWMQHEOD", "label_ids": [102], "family": "birds"}
+{"clip_id": "QWNKIDAL", "label_ids": [5, 7, 13, 32, 40, 67, 104, 123, 128], "family": "amphibians"}
+{"clip_id": "QWPLSDFS", "label_ids": [2], "family": "reptiles"}
+{"clip_id": "QWZCGUOY", "label_ids": [40], "family": "birds"}
+{"clip_id": "QXCOQKOU", "label_ids": [48, 67, 69], "family": "birds"}
+{"clip_id": "QXVMVUDX", "label_ids": [133], "family": "mammals"}
+{"clip_id": "QZPYBEOD", "label_ids": [15, 102, 133], "family": "birds"}
+{"clip_id": "QZWMTKOU", "label_ids": [13, 15, 40, 102, 105, 133], "family": "birds"}
+{"clip_id": "RADGMVEI", "label_ids": [40, 90, 104, 114], "family": "birds"}
+{"clip_id": "RALCEPTK", "label_ids": [15, 68, 102], "family": "birds"}
+{"clip_id": "RAQZMEOD", "label_ids": [52], "family": "birds"}
+{"clip_id": "RBEAQVEI", "label_ids": [40], "family": "birds"}
+{"clip_id": "RBIZVPDI", "label_ids": [123], "family": "fish"}
+{"clip_id": "RBJGHBQT", "label_ids": [40, 102], "family": "birds"}
+{"clip_id": "RBKJFKRF", "label_ids": [68, 102], "family": "reptiles"}
+{"clip_id": "RBPSCHSA", "label_ids": [68], "family": "birds"}
+{"clip_id": "RBVIRIFB", "label_ids": [68], "family": "amphibians"}
+{"clip_id": "RCAMFTFT", "label_ids": [26, 27, 38, 102], "family": "birds"}
+{"clip_id": "RCIARPTK", "label_ids": [2, 15, 68], "family": "birds"}
+{"clip_id": "RCRSDVEI", "label_ids": [102], "family": "birds"}
+{"clip_id": "RCUIFEUL", "label_ids": [68, 78], "family": "reptiles"}
+{"clip_id": "RDNKHNPL", "label_ids": [15, 67, 68, 69], "family": "birds"}
+{"clip_id": "RDOUNNQN", "label_ids": [102], "family": "birds"}
+{"clip_id": "RDPTHCCR", "label_ids": [15], "family": "birds"}
+{"clip_id": "RDQTCFXO", "label_ids": [135], "family": "birds"}
+{"clip_id": "RDYKWVKA", "label_ids": [133], "family": "birds"}
+{"clip_id": "RFISFXER", "label_ids": [78], "family": "insects"}
+{"clip_id": "RFWRZSBA", "label_ids": [49, 52, 69], "family": "birds"}
+{"clip_id": "RGBWUTUB", "label_ids": [78], "family": "insects"}
+{"clip_id": "RGDGODUC", "label_ids": [13, 78], "family": "insects"}
+{"clip_id": "RGVWANPL", "label_ids": [45, 102], "family": "mammals"}
+{"clip_id": "RHJSFSOM", "label_ids": [52], "family": "birds"}
+{"clip_id": "RHLEQUPH", "label_ids": [102], "family": "birds"}
+{"clip_id": "RIBKEKRV", "label_ids": [2, 15], "family": "birds"}
+{"clip_id": "RIUBLZTV", "label_ids": [40, 133], "family": "birds"}
+{"clip_id": "RIVLUFFP", "label_ids": [26, 27], "family": "mammals"}
+{"clip_id": "RIVNIHSA", "label_ids": [2, 52], "family": "birds"}
+{"clip_id": "RJALNXGD", "label_ids": [100], "family": "mammals"}
+{"clip_id": "RJDYIXMC", "label_ids": [78, 80, 102], "family": "birds"}
+{"clip_id": "RJFYGVTI", "label_ids": [2, 68], "family": "birds"}
+{"clip_id": "RJTDAXYT", "label_ids": [99, 104, 116], "family": "birds"}
+{"clip_id": "RKEWIFFP", "label_ids": [68], "family": "sea_animals"}
+{"clip_id": "RKFNCDHC", "label_ids": [52], "family": "insects"}
+{"clip_id": "RLUVUPIF", "label_ids": [123], "family": "fish"}
+{"clip_id": "RMYZCXGD", "label_ids": [68, 102], "family": "mammals"}
+{"clip_id": "RNMIEPIF", "label_ids": [68, 102], "family": "mammals"}
+{"clip_id": "RNVNGXYT", "label_ids": [74, 90, 116], "family": "birds"}
+{"clip_id": "ROABULSQ", "label_ids": [15, 48, 68], "family": "birds"}
+{"clip_id": "ROAQJESP", "label_ids": [40, 114], "family": "birds"}
+{"clip_id": "ROLQDEOD", "label_ids": [2, 52, 102, 115], "family": "birds"}
+{"clip_id": "ROLRUSUS", "label_ids": [15, 102], "family": "birds"}
+{"clip_id": "RPCYKKOU", "label_ids": [13, 40, 69, 105, 133], "family": "birds"}
+{"clip_id": "RPHSPFGA", "label_ids": [15], "family": "birds"}
+{"clip_id": "RPMXRPIF", "label_ids": [102], "family": "birds"}
+{"clip_id": "RQLSIEUL", "label_ids": [68, 102, 112], "family": "reptiles"}
+{"clip_id": "RQRKVNJC", "label_ids": [7, 68], "family": "insects"}
+{"clip_id": "RQSHEDFS", "label_ids": [68], "family": "reptiles"}
+{"clip_id": "RRBEYPHK", "label_ids": [40], "family": "birds"}
+{"clip_id": "RRIVEEUL", "label_ids": [102], "family": "reptiles"}
+{"clip_id": "RRMNMXGD", "label_ids": [40], "family": "mammals"}
+{"clip_id": "RRRDWIFB", "label_ids": [2, 68], "family": "amphibians"}
+{"clip_id": "RSAHUBME", "label_ids": [133], "family": "mammals"}
+{"clip_id": "RSJAMLZD", "label_ids": [68, 69], "family": "insects"}
+{"clip_id": "RSSWCUPH", "label_ids": [2, 90], "family": "birds"}
+{"clip_id": "RSTDSEUL", "label_ids": [68], "family": "reptiles"}
+{"clip_id": "RSVSZRAC", "label_ids": [67, 100], "family": "birds"}
+{"clip_id": "RSXMYMYV", "label_ids": [68, 102], "family": "reptiles"}
+{"clip_id": "RTWLEKOU", "label_ids": [15, 40, 102, 105, 133], "family": "birds"}
+{"clip_id": "RTXFDNJC", "label_ids": [121], "family": "fish"}
+{"clip_id": "RUEAXUXV", "label_ids": [15], "family": "birds"}
+{"clip_id": "RUSJQHAQ", "label_ids": [68, 102, 133], "family": "birds"}
+{"clip_id": "RUTOJKJZ", "label_ids": [52], "family": "insects"}
+{"clip_id": "RUWFKFKM", "label_ids": [1, 7, 102], "family": "insects"}
+{"clip_id": "RUWZIFJO", "label_ids": [40], "family": "amphibians"}
+{"clip_id": "RVPOPXDO", "label_ids": [27, 102, 133], "family": "mammals"}
+{"clip_id": "RWDMDXGD", "label_ids": [133], "family": "amphibians"}
+{"clip_id": "RWERXADX", "label_ids": [80, 102], "family": "birds"}
+{"clip_id": "RWRJQPKK", "label_ids": [68, 90, 133], "family": "birds"}
+{"clip_id": "RWSUIONO", "label_ids": [103], "family": "birds"}
+{"clip_id": "RXDICMYV", "label_ids": [68], "family": "reptiles"}
+{"clip_id": "RXFSRFFP", "label_ids": [44, 78], "family": "sea_animals"}
+{"clip_id": "RXIYDMHZ", "label_ids": [133], "family": "mammals"}
+{"clip_id": "RXLGZPHK", "label_ids": [128], "family": "birds"}
+{"clip_id": "RXNUPVEI", "label_ids": [2, 33, 40, 68, 90, 100, 104], "family": "birds"}
+{"clip_id": "RYFQMNQN", "label_ids": [49, 102], "family": "birds"}
+{"clip_id": "RYNWQMHZ", "label_ids": [68], "family": "reptiles"}
+{"clip_id": "RYPCEMME", "label_ids": [102, 133], "family": "birds"}
+{"clip_id": "SABUJLSQ", "label_ids": [52, 78], "family": "birds"}
+{"clip_id": "SAOWTFXO", "label_ids": [104], "family": "birds"}
+{"clip_id": "SASMQUDX", "label_ids": [15], "family": "birds"}
+{"clip_id": "SBCLPVKA", "label_ids": [15, 102], "family": "birds"}
+{"clip_id": "SBEZABQT", "label_ids": [102], "family": "mammals"}
+{"clip_id": "SBFPVEOD", "label_ids": [15, 133], "family": "birds"}
+{"clip_id": "SBGJWNJC", "label_ids": [133], "family": "mammals"}
+{"clip_id": "SBPIBXHP", "label_ids": [102, 133], "family": "birds"}
+{"clip_id": "SBSATFGA", "label_ids": [52, 69, 133], "family": "birds"}
+{"clip_id": "SCCLTDAL", "label_ids": [32, 40, 52, 67, 68, 102, 123], "family": "birds"}
+{"clip_id": "SCKERYES", "label_ids": [68], "family": "reptiles"}
+{"clip_id": "SCNTQPIF", "label_ids": [2, 46, 68], "family": "birds"}
+{"clip_id": "SDHZAPAB", "label_ids": [5, 8, 78], "family": "reptiles"}
+{"clip_id": "SDIAEAMC", "label_ids": [38, 133], "family": "mammals"}
+{"clip_id": "SDNKEEWT", "label_ids": [123], "family": "sea_animals"}
+{"clip_id": "SDVGAJYD", "label_ids": [52, 78, 102], "family": "insects"}
+{"clip_id": "SDXSOAEM", "label_ids": [40], "family": "birds"}
+{"clip_id": "SDXWRBXG", "label_ids": [15, 48, 67, 102, 133], "family": "birds"}
+{"clip_id": "SEBGKXGD", "label_ids": [78], "family": "reptiles"}
+{"clip_id": "SEBPFADX", "label_ids": [40, 80, 102], "family": "birds"}
+{"clip_id": "SEMIQMVW", "label_ids": [2, 10, 58, 68, 78, 102, 104, 118, 128, 132], "family": "birds"}
+{"clip_id": "SFHUHFPE", "label_ids": [68], "family": "insects"}
+{"clip_id": "SFJQGTEK", "label_ids": [2], "family": "birds"}
+{"clip_id": "SFMDTFXO", "label_ids": [102], "family": "birds"}
+{"clip_id": "SFTZIUIV", "label_ids": [48], "family": "birds"}
+{"clip_id": "SFUIRFAU", "label_ids": [78], "family": "insects"}
+{"clip_id": "SGDNVXGD", "label_ids": [45, 68, 104, 133], "family": "mammals"}
+{"clip_id": "SGELWDAL", "label_ids": [2, 5, 13, 40, 52, 68, 102, 104, 123], "family": "amphibians"}
+{"clip_id": "SGNQHZXQ", "label_ids": [15, 102], "family": "birds"}
+{"clip_id": "SGNTGHSA", "label_ids": [2, 15, 52, 102], "family": "birds"}
+{"clip_id": "SHCVCRHW", "label_ids": [40], "family": "insects"}
+{"clip_id": "SHKRSEOD", "label_ids": [15, 68, 102, 133], "family": "birds"}
+{"clip_id": "SHMFFBRS", "label_ids": [52], "family": "insects"}
+{"clip_id": "SHZBOGHA", "label_ids": [15], "family": "birds"}
+{"clip_id": "SIAZMKDQ", "label_ids": [68, 102], "family": "birds"}
+{"clip_id": "SJNPWHSA", "label_ids": [2, 15, 52, 68, 102], "family": "birds"}
+{"clip_id": "SJPZKKOU", "label_ids": [15, 102], "family": "birds"}
+{"clip_id": "SJREIVEI", "label_ids": [2, 40, 49, 104, 133], "family": "birds"}
+{"clip_id": "SKOTLTKX", "label_ids": [48, 102], "family": "birds"}
+{"clip_id": "SKTHYDCC", "label_ids": [102], "family": "birds"}
+{"clip_id": "SLBGTLSQ", "label_ids": [40, 48, 102], "family": "birds"}
+{"clip_id": "SLCQGIQR", "label_ids": [8, 39, 97, 102, 120, 133], "family": "reptiles"}
+{"clip_id": "SLMSAHGA", "label_ids": [78, 97, 117, 118], "family": "reptiles"}
+{"clip_id": "SLPLNWPM", "label_ids": [45], "family": "insects"}
+{"clip_id": "SMHPFJVY", "label_ids": [40], "family": "birds"}
+{"clip_id": "SMSOGXDO", "label_ids": [2, 51, 133], "family": "mammals"}
+{"clip_id": "SNBFCBQT", "label_ids": [13, 67, 76], "family": "mammals"}
+{"clip_id": "SNEXVVEI", "label_ids": [32, 90, 104, 135], "family": "birds"}
+{"clip_id": "SNGQPUPH", "label_ids": [123], "family": "fish"}
+{"clip_id": "SOFRCKTR", "label_ids": [68], "family": "reptiles"}
+{"clip_id": "SPCWMYUQ", "label_ids": [45, 68], "family": "insects"}
+{"clip_id": "SQBYHPDU", "label_ids": [40], "family": "birds"}
+{"clip_id": "SQFBDMVW", "label_ids": [2], "family": "birds"}
+{"clip_id": "SQJIIEWB", "label_ids": [32, 48, 90, 135], "family": "birds"}
+{"clip_id": "SQNLWSEB", "label_ids": [15, 102], "family": "birds"}
+{"clip_id": "SQNUMVEI", "label_ids": [123], "family": "birds"}
+{"clip_id": "SQOTMOIM", "label_ids": [78], "family": "reptiles"}
+{"clip_id": "SQQXOXTD", "label_ids": [7, 40], "family": "insects"}
+{"clip_id": "SQSEGMWW", "label_ids": [2, 68], "family": "birds"}
+{"clip_id": "SQUDPXGD", "label_ids": [100], "family": "mammals"}
+{"clip_id": "SRGPZBSK", "label_ids": [123], "family": "fish"}
+{"clip_id": "SRGZIXEV", "label_ids": [123], "family": "fish"}
+{"clip_id": "SRKXRKDQ", "label_ids": [52, 69, 102], "family": "birds"}
+{"clip_id": "SRRILXMC", "label_ids": [40, 80, 102], "family": "birds"}
+{"clip_id": "SRRKXKOU", "label_ids": [15, 40, 69, 102, 105], "family": "birds"}
+{"clip_id": "SRWTMNPL", "label_ids": [68], "family": "mammals"}
+{"clip_id": "SRZLCSBA", "label_ids": [15], "family": "birds"}
+{"clip_id": "SSFOVOIP", "label_ids": [102], "family": "birds"}
+{"clip_id": "SSIJONQN", "label_ids": [2, 49], "family": "birds"}
+{"clip_id": "SSRMGIWV", "label_ids": [38, 90], "family": "birds"}
+{"clip_id": "SSUZGBQT", "label_ids": [103], "family": "mammals"}
+{"clip_id": "SSWPJCND", "label_ids": [7, 40], "family": "amphibians"}
+{"clip_id": "SSZCWDAL", "label_ids": [5, 13], "family": "amphibians"}
+{"clip_id": "SSZDRNPL", "label_ids": [102, 133], "family": "mammals"}
+{"clip_id": "STNOWPLS", "label_ids": [40], "family": "birds"}
+{"clip_id": "SUAWDTUB", "label_ids": [68], "family": "reptiles"}
+{"clip_id": "SUCIVTCN", "label_ids": [103, 133], "family": "mammals"}
+{"clip_id": "SUIYENQN", "label_ids": [15, 68], "family": "birds"}
+{"clip_id": "SUJMYBOE", "label_ids": [102], "family": "birds"}
+{"clip_id": "SUPFVTHG", "label_ids": [68, 133], "family": "mammals"}
+{"clip_id": "SUWIMXGD", "label_ids": [68], "family": "reptiles"}
+{"clip_id": "SVBZULSQ", "label_ids": [40, 48, 102], "family": "birds"}
+{"clip_id": "SVDXSVTI", "label_ids": [2, 48], "family": "birds"}
+{"clip_id": "SVNLOGHA", "label_ids": [2, 15], "family": "birds"}
+{"clip_id": "SVUQHRAC", "label_ids": [40, 68, 78], "family": "mammals"}
+{"clip_id": "SVVLSGIW", "label_ids": [2, 40, 68, 90], "family": "birds"}
+{"clip_id": "SVZQVPTK", "label_ids": [68], "family": "birds"}
+{"clip_id": "SWHSVRLL", "label_ids": [78, 102], "family": "insects"}
+{"clip_id": "SWMPUPTK", "label_ids": [2, 15, 22, 68, 102], "family": "birds"}
+{"clip_id": "SWNMEEUL", "label_ids": [68], "family": "mammals"}
+{"clip_id": "SWZDBGCS", "label_ids": [2, 3, 68, 97, 102, 104, 108, 116, 118, 133], "family": "mammals"}
+{"clip_id": "SXIRUDAL", "label_ids": [32, 102, 123, 133], "family": "birds"}
+{"clip_id": "SXLTTQXC", "label_ids": [40, 133], "family": "birds"}
+{"clip_id": "SXXMOGHA", "label_ids": [15, 128], "family": "birds"}
+{"clip_id": "SYBZQLHH", "label_ids": [67], "family": "amphibians"}
+{"clip_id": "SYFRBPKK", "label_ids": [38, 68, 90, 104, 133], "family": "birds"}
+{"clip_id": "SYJKEBQT", "label_ids": [2], "family": "mammals"}
+{"clip_id": "SYOPNPAB", "label_ids": [7, 40], "family": "reptiles"}
+{"clip_id": "SYSGSVDY", "label_ids": [90], "family": "birds"}
+{"clip_id": "SYTIJVEI", "label_ids": [52], "family": "birds"}
+{"clip_id": "SYULNBQT", "label_ids": [78], "family": "reptiles"}
+{"clip_id": "SYYFEDQX", "label_ids": [9], "family": "birds"}
+{"clip_id": "SZFNUPKK", "label_ids": [68, 90, 104], "family": "birds"}
+{"clip_id": "SZGDCFFP", "label_ids": [13, 102, 123], "family": "mammals"}
+{"clip_id": "SZXBFQXC", "label_ids": [40, 67, 133], "family": "birds"}
+{"clip_id": "SZYUTVMP", "label_ids": [52, 69, 102], "family": "birds"}
+{"clip_id": "TADKBFNJ", "label_ids": [133], "family": "reptiles"}
+{"clip_id": "TBUXUYUQ", "label_ids": [58], "family": "insects"}
+{"clip_id": "TDXCAHCQ", "label_ids": [48], "family": "insects"}
+{"clip_id": "TDZXWXGD", "label_ids": [67, 68], "family": "mammals"}
+{"clip_id": "TECPFEDF", "label_ids": [68], "family": "reptiles"}
+{"clip_id": "TEHDGKOU", "label_ids": [102, 133], "family": "birds"}
+{"clip_id": "TEHNXLSQ", "label_ids": [2, 15, 40, 48, 68, 102], "family": "birds"}
+{"clip_id": "TEMLCVMP", "label_ids": [75, 102], "family": "birds"}
+{"clip_id": "TENUQFXO", "label_ids": [102, 135], "family": "birds"}
+{"clip_id": "TFATSLHH", "label_ids": [48, 65, 78], "family": "amphibians"}
+{"clip_id": "TFHXWNCR", "label_ids": [15, 68, 102], "family": "birds"}
+{"clip_id": "TFOIUEOD", "label_ids": [2, 52, 115], "family": "birds"}
+{"clip_id": "TFUHZDHC", "label_ids": [68, 78], "family": "insects"}
+{"clip_id": "TFUTWEUL", "label_ids": [68], "family": "reptiles"}
+{"clip_id": "TGDYMPJK", "label_ids": [123], "family": "fish"}
+{"clip_id": "TGOOAVKA", "label_ids": [15, 68, 102, 133], "family": "birds"}
+{"clip_id": "TGRIYQTX", "label_ids": [15], "family": "birds"}
+{"clip_id": "TGRTUIBW", "label_ids": [49], "family": "birds"}
+{"clip_id": "TGUUJUUK", "label_ids": [2], "family": "birds"}
+{"clip_id": "TGWULPKT", "label_ids": [102, 123], "family": "birds"}
+{"clip_id": "THHLOIQR", "label_ids": [1, 97, 133], "family": "mammals"}
+{"clip_id": "THMSJXMC", "label_ids": [80, 102], "family": "birds"}
+{"clip_id": "THOFHNPL", "label_ids": [2, 15, 49], "family": "birds"}
+{"clip_id": "TJHBAVMP", "label_ids": [47, 133], "family": "mammals"}
+{"clip_id": "TJKPZWPM", "label_ids": [68], "family": "insects"}
+{"clip_id": "TJVFGSOB", "label_ids": [78], "family": "reptiles"}
+{"clip_id": "TKCCRTKX", "label_ids": [40, 48, 102, 104], "family": "birds"}
+{"clip_id": "TLCTMMVW", "label_ids": [2, 10, 58, 68, 78, 102, 104, 118], "family": "birds"}
+{"clip_id": "TLUDCFXO", "label_ids": [15, 102], "family": "birds"}
+{"clip_id": "TMJSDUNV", "label_ids": [78], "family": "insects"}
+{"clip_id": "TMRMUONO", "label_ids": [15, 102], "family": "birds"}
+{"clip_id": "TNLLNEOD", "label_ids": [15, 49, 102], "family": "birds"}
+{"clip_id": "TNNHRVTI", "label_ids": [2, 32, 48, 104], "family": "birds"}
+{"clip_id": "TNRJTUJL", "label_ids": [10, 107], "family": "sea_animals"}
+{"clip_id": "TNVQVLSQ", "label_ids": [15, 68], "family": "birds"}
+{"clip_id": "TNZIAXEV", "label_ids": [68], "family": "sea_animals"}
+{"clip_id": "TOGFMHGA", "label_ids": [26, 68, 102, 133], "family": "reptiles"}
+{"clip_id": "TOIIKPKL", "label_ids": [67], "family": "sea_animals"}
+{"clip_id": "TOPKBDGW", "label_ids": [52, 68, 90, 102], "family": "birds"}
+{"clip_id": "TOZSLJVY", "label_ids": [40], "family": "birds"}
+{"clip_id": "TPCGJEOD", "label_ids": [68, 102], "family": "birds"}
+{"clip_id": "TPGCOVKA", "label_ids": [15], "family": "birds"}
+{"clip_id": "TPIFIJYD", "label_ids": [68], "family": "insects"}
+{"clip_id": "TPJHSNPL", "label_ids": [76, 133], "family": "mammals"}
+{"clip_id": "TQAFIJBD", "label_ids": [48, 128], "family": "birds"}
+{"clip_id": "TQCINWWK", "label_ids": [68], "family": "sea_animals"}
+{"clip_id": "TQKURUPH", "label_ids": [13, 67], "family": "birds"}
+{"clip_id": "TQNFTAMC", "label_ids": [102, 133, 139], "family": "mammals"}
+{"clip_id": "TQPGHFFP", "label_ids": [10], "family": "mammals"}
+{"clip_id": "TQZNIJIR", "label_ids": [52], "family": "birds"}
+{"clip_id": "TRCJKGIW", "label_ids": [133], "family": "birds"}
+{"clip_id": "TRFWABXG", "label_ids": [32, 104], "family": "birds"}
+{"clip_id": "TRZCIZIE", "label_ids": [15, 40, 69, 78, 102], "family": "birds"}
+{"clip_id": "TSCXZEOD", "label_ids": [102], "family": "birds"}
+{"clip_id": "TSEIUDAL", "label_ids": [13, 32, 52, 68, 69, 123, 133], "family": "birds"}
+{"clip_id": "TSLXHVEI", "label_ids": [90, 102, 133], "family": "birds"}
+{"clip_id": "TSRNNPTK", "label_ids": [2, 15, 22, 68, 102], "family": "birds"}
+{"clip_id": "TSXCTIKV", "label_ids": [37], "family": "sea_animals"}
+{"clip_id": "TTQDQFGA", "label_ids": [123], "family": "fish"}
+{"clip_id": "TTRBNMVW", "label_ids": [2, 15, 68], "family": "birds"}
+{"clip_id": "TTXLXRDX", "label_ids": [38, 52, 102], "family": "birds"}
+{"clip_id": "TUONRMVW", "label_ids": [2, 10, 58, 68, 78, 102, 104, 118, 128], "family": "birds"}
+{"clip_id": "TUSWGVEI", "label_ids": [2, 48], "family": "birds"}
+{"clip_id": "TVGJOVEI", "label_ids": [90, 102, 133], "family": "birds"}
+{"clip_id": "TVOBIFUP", "label_ids": [2], "family": "reptiles"}
+{"clip_id": "TWARCMRN", "label_ids": [40, 90, 102], "family": "birds"}
+{"clip_id": "TWJQZFGA", "label_ids": [46], "family": "insects"}
+{"clip_id": "TWXOBWBO", "label_ids": [2, 13, 40, 52, 67, 102, 133], "family": "birds"}
+{"clip_id": "TXBDTFFP", "label_ids": [87], "family": "mammals"}
+{"clip_id": "TXMDTNQN", "label_ids": [15, 102], "family": "birds"}
+{"clip_id": "TXOLRDAL", "label_ids": [68], "family": "birds"}
+{"clip_id": "TXTCQJVR", "label_ids": [40, 133], "family": "birds"}
+{"clip_id": "TXVRRCIW", "label_ids": [40], "family": "insects"}
+{"clip_id": "TYAXSBME", "label_ids": [102, 118], "family": "mammals"}
+{"clip_id": "TYNYCPKK", "label_ids": [38, 46, 67, 68, 84, 90, 102, 104, 133], "family": "birds"}
+{"clip_id": "TZBDHPHK", "label_ids": [52, 99, 102], "family": "birds"}
+{"clip_id": "TZPGPLHH", "label_ids": [68, 81], "family": "amphibians"}
+{"clip_id": "UADTPMVW", "label_ids": [2], "family": "birds"}
+{"clip_id": "UAEWERHB", "label_ids": [15], "family": "birds"}
+{"clip_id": "UAPUAKOU", "label_ids": [15, 102], "family": "birds"}
+{"clip_id": "UATAXMHZ", "label_ids": [78], "family": "reptiles"}
+{"clip_id": "UBIIHZQJ", "label_ids": [76], "family": "sea_animals"}
+{"clip_id": "UBIYGGBP", "label_ids": [68, 78], "family": "insects"}
+{"clip_id": "UBQARHFB", "label_ids": [15, 68], "family": "birds"}
+{"clip_id": "UBUXLLHH", "label_ids": [7, 40], "family": "amphibians"}
+{"clip_id": "UBWGUANS", "label_ids": [40, 66], "family": "insects"}
+{"clip_id": "UBWOETHG", "label_ids": [102, 133], "family": "mammals"}
+{"clip_id": "UCFTQUUK", "label_ids": [15], "family": "birds"}
+{"clip_id": "UCNZCHGW", "label_ids": [40, 102], "family": "birds"}
+{"clip_id": "UCSZSNQN", "label_ids": [68], "family": "birds"}
+{"clip_id": "UCWPDVMP", "label_ids": [13, 102], "family": "birds"}
+{"clip_id": "UDHJWEUL", "label_ids": [68, 112], "family": "reptiles"}
+{"clip_id": "UDNYHVEI", "label_ids": [32, 90, 104], "family": "birds"}
+{"clip_id": "UDQONIQR", "label_ids": [100, 102], "family": "reptiles"}
+{"clip_id": "UDUCSLKI", "label_ids": [78], "family": "insects"}
+{"clip_id": "UDYBSEOD", "label_ids": [102], "family": "birds"}
+{"clip_id": "UEAPGXGD", "label_ids": [22], "family": "mammals"}
+{"clip_id": "UEBYEBLQ", "label_ids": [78], "family": "insects"}
+{"clip_id": "UEQKUDQX", "label_ids": [9], "family": "birds"}
+{"clip_id": "UERHVFXO", "label_ids": [15, 102], "family": "birds"}
+{"clip_id": "UETNNLHH", "label_ids": [68], "family": "amphibians"}
+{"clip_id": "UEYKEHSA", "label_ids": [2, 49, 52, 102], "family": "birds"}
+{"clip_id": "UFBGGDAL", "label_ids": [2, 68, 69, 133], "family": "birds"}
+{"clip_id": "UFHOEKGZ", "label_ids": [123], "family": "sea_animals"}
+{"clip_id": "UFUPMDMX", "label_ids": [15, 102], "family": "birds"}
+{"clip_id": "UGBVBFFP", "label_ids": [40, 67, 68], "family": "fish"}
+{"clip_id": "UGDUOXYT", "label_ids": [74, 99, 102, 104], "family": "birds"}
+{"clip_id": "UGECHKLF", "label_ids": [52], "family": "birds"}
+{"clip_id": "UGGPGPKK", "label_ids": [84, 102], "family": "birds"}
+{"clip_id": "UGKPRVEI", "label_ids": [40, 133], "family": "birds"}
+{"clip_id": "UGKQNBQT", "label_ids": [16], "family": "reptiles"}
+{"clip_id": "UGUZEMCW", "label_ids": [40], "family": "birds"}
+{"clip_id": "UGXBUZLK", "label_ids": [133], "family": "birds"}
+{"clip_id": "UGYAGCIW", "label_ids": [58], "family": "insects"}
+{"clip_id": "UHDCHUXR", "label_ids": [40, 78], "family": "sea_animals"}
+{"clip_id": "UHDNWBQT", "label_ids": [59, 65, 82], "family": "mammals"}
+{"clip_id": "UHGOMKDQ", "label_ids": [52, 68, 102, 133], "family": "birds"}
+{"clip_id": "UHIJHHGA", "label_ids": [2, 68, 78, 97, 102, 116, 133], "family": "reptiles"}
+{"clip_id": "UHIYZVEI", "label_ids": [32, 90, 104, 135], "family": "birds"}
+{"clip_id": "UIXKNTEK", "label_ids": [133], "family": "mammals"}
+{"clip_id": "UJKVXRAC", "label_ids": [100], "family": "mammals"}
+{"clip_id": "UKAKINPL", "label_ids": [2, 45, 76, 102, 133], "family": "mammals"}
+{"clip_id": "UKEAMDCC", "label_ids": [52, 67, 102, 133], "family": "birds"}
+{"clip_id": "UKNUWRAC", "label_ids": [100], "family": "mammals"}
+{"clip_id": "ULDVLLSQ", "label_ids": [48], "family": "birds"}
+{"clip_id": "ULNFGPLS", "label_ids": [2, 8, 40, 102, 133], "family": "birds"}
+{"clip_id": "ULUAYIQR", "label_ids": [8, 39], "family": "reptiles"}
+{"clip_id": "ULUYTBBY", "label_ids": [102], "family": "insects"}
+{"clip_id": "UMBULFUP", "label_ids": [112, 122], "family": "reptiles"}
+{"clip_id": "UMMXVSEB", "label_ids": [90], "family": "birds"}
+{"clip_id": "UNCZLXGD", "label_ids": [40], "family": "mammals"}
+{"clip_id": "UNHVCVMW", "label_ids": [68, 78], "family": "reptiles"}
+{"clip_id": "UNIIZVMP", "label_ids": [32, 48], "family": "birds"}
+{"clip_id": "UNRJYFXO", "label_ids": [48, 52, 102, 135], "family": "birds"}
+{"clip_id": "UOHHLDFS", "label_ids": [2, 68], "family": "reptiles"}
+{"clip_id": "UOUAKEBY", "label_ids": [68], "family": "mammals"}
+{"clip_id": "UPCDUWBC", "label_ids": [26, 102, 133], "family": "reptiles"}
+{"clip_id": "UPKLKVEI", "label_ids": [2, 15, 40, 68, 102, 133, 135], "family": "birds"}
+{"clip_id": "UPMVCPLS", "label_ids": [2, 68, 102, 133], "family": "birds"}
+{"clip_id": "UPVAYSOB", "label_ids": [78], "family": "reptiles"}
+{"clip_id": "UQNCBCND", "label_ids": [7, 40], "family": "amphibians"}
+{"clip_id": "URISKPAB", "label_ids": [52, 68, 78, 102], "family": "reptiles"}
+{"clip_id": "URVIFKGZ", "label_ids": [68], "family": "fish"}
+{"clip_id": "USDQTEUL", "label_ids": [68, 112], "family": "reptiles"}
+{"clip_id": "USDZEZJZ", "label_ids": [2, 68, 102], "family": "birds"}
+{"clip_id": "USFYCHGA", "label_ids": [2, 68], "family": "birds"}
+{"clip_id": "USHCKKOU", "label_ids": [2, 15, 102], "family": "birds"}
+{"clip_id": "USHQPNSU", "label_ids": [102], "family": "birds"}
+{"clip_id": "USTPFVTI", "label_ids": [2, 48, 104], "family": "birds"}
+{"clip_id": "USVYLTEK", "label_ids": [2, 133], "family": "mammals"}
+{"clip_id": "UTEOFQTX", "label_ids": [6, 8], "family": "amphibians"}
+{"clip_id": "UUCPMEWB", "label_ids": [90], "family": "birds"}
+{"clip_id": "UUDNZPTK", "label_ids": [2], "family": "birds"}
+{"clip_id": "UUDQEPKK", "label_ids": [68, 133], "family": "birds"}
+{"clip_id": "UUSJCSVW", "label_ids": [40], "family": "insects"}
+{"clip_id": "UUYCOSOB", "label_ids": [68], "family": "reptiles"}
+{"clip_id": "UVAQCRGE", "label_ids": [8, 123], "family": "reptiles"}
+{"clip_id": "UVBBDHGA", "label_ids": [40, 78, 133], "family": "reptiles"}
+{"clip_id": "UVCFXVEI", "label_ids": [2, 48, 49, 103, 133], "family": "birds"}
+{"clip_id": "UVMCYVTI", "label_ids": [2], "family": "birds"}
+{"clip_id": "UVMFDQJN", "label_ids": [102], "family": "insects"}
+{"clip_id": "UVPSGPKK", "label_ids": [38, 68, 90, 102, 133], "family": "birds"}
+{"clip_id": "UVQVARGE", "label_ids": [8, 42, 123], "family": "reptiles"}
+{"clip_id": "UWSFWPLS", "label_ids": [40, 52, 68, 90, 133], "family": "birds"}
+{"clip_id": "UWVFVNJC", "label_ids": [78], "family": "amphibians"}
+{"clip_id": "UWZRNZQJ", "label_ids": [104], "family": "birds"}
+{"clip_id": "UXASBAHK", "label_ids": [21], "family": "insects"}
+{"clip_id": "UXRARLOI", "label_ids": [15], "family": "birds"}
+{"clip_id": "UXYVBUXR", "label_ids": [40, 47, 67], "family": "sea_animals"}
+{"clip_id": "UYTSHUPH", "label_ids": [68, 102], "family": "fish"}
+{"clip_id": "UYVPGKOU", "label_ids": [15, 40, 67, 69, 102, 105, 133], "family": "birds"}
+{"clip_id": "UZBYHMHZ", "label_ids": [78, 102], "family": "reptiles"}
+{"clip_id": "UZKCVPDI", "label_ids": [123], "family": "fish"}
+{"clip_id": "UZPZVPIF", "label_ids": [123], "family": "fish"}
+{"clip_id": "UZZOKMVW", "label_ids": [58, 78, 102, 104, 118], "family": "birds"}
+{"clip_id": "VAAHFPTK", "label_ids": [2, 15, 68], "family": "birds"}
+{"clip_id": "VAIWQVEI", "label_ids": [15, 40, 49, 102], "family": "birds"}
+{"clip_id": "VAKXKDFS", "label_ids": [78], "family": "reptiles"}
+{"clip_id": "VATBDVEI", "label_ids": [32, 52, 68, 90, 100, 102, 133], "family": "birds"}
+{"clip_id": "VAYXNMVW", "label_ids": [102, 128], "family": "birds"}
+{"clip_id": "VBAPLFFP", "label_ids": [16], "family": "mammals"}
+{"clip_id": "VBDWGFUP", "label_ids": [68, 102, 112], "family": "reptiles"}
+{"clip_id": "VBEVQADX", "label_ids": [52, 69, 102], "family": "birds"}
+{"clip_id": "VCBYEPIF", "label_ids": [102], "family": "birds"}
+{"clip_id": "VCHCKUUK", "label_ids": [105], "family": "birds"}
+{"clip_id": "VCIRESBA", "label_ids": [102], "family": "birds"}
+{"clip_id": "VCSZMNQN", "label_ids": [15], "family": "birds"}
+{"clip_id": "VCZGXWPM", "label_ids": [45], "family": "insects"}
+{"clip_id": "VDMLJKPH", "label_ids": [15, 48], "family": "birds"}
+{"clip_id": "VDVKCIQR", "label_ids": [1, 8, 39, 62, 96, 97, 102, 120, 133], "family": "reptiles"}
+{"clip_id": "VDYUIDAL", "label_ids": [2, 68], "family": "birds"}
+{"clip_id": "VEAHIIVA", "label_ids": [2, 123], "family": "mammals"}
+{"clip_id": "VEIEXXEV", "label_ids": [68, 78], "family": "sea_animals"}
+{"clip_id": "VEPLRVMP", "label_ids": [32, 123], "family": "birds"}
+{"clip_id": "VEZQSPIF", "label_ids": [1, 51, 123], "family": "fish"}
+{"clip_id": "VFCGFTFT", "label_ids": [26, 27, 38, 47, 90, 102, 133], "family": "birds"}
+{"clip_id": "VFCVGFNJ", "label_ids": [52], "family": "birds"}
+{"clip_id": "VFDWOXXP", "label_ids": [1], "family": "insects"}
+{"clip_id": "VFORVHAQ", "label_ids": [90, 102], "family": "birds"}
+{"clip_id": "VFOSSGIW", "label_ids": [90], "family": "birds"}
+{"clip_id": "VFRMRYUQ", "label_ids": [78], "family": "insects"}
+{"clip_id": "VFUTJBBY", "label_ids": [46, 47, 69], "family": "insects"}
+{"clip_id": "VFUWSGHE", "label_ids": [68], "family": "reptiles"}
+{"clip_id": "VFUYAFXO", "label_ids": [15], "family": "birds"}
+{"clip_id": "VGILMXGD", "label_ids": [133], "family": "mammals"}
+{"clip_id": "VGJFBIFB", "label_ids": [68], "family": "amphibians"}
+{"clip_id": "VGNGQZIE", "label_ids": [40, 48, 102], "family": "birds"}
+{"clip_id": "VGQDWYUQ", "label_ids": [45], "family": "insects"}
+{"clip_id": "VGUFKLOI", "label_ids": [45], "family": "birds"}
+{"clip_id": "VGYHBSPG", "label_ids": [15, 128], "family": "birds"}
+{"clip_id": "VHCVAKOU", "label_ids": [102, 133], "family": "birds"}
+{"clip_id": "VHFHZRAC", "label_ids": [2, 68, 78, 133], "family": "mammals"}
+{"clip_id": "VHKZJPKK", "label_ids": [68, 90, 102, 133], "family": "birds"}
+{"clip_id": "VHWNUYTZ", "label_ids": [15, 104], "family": "birds"}
+{"clip_id": "VIBLSVMP", "label_ids": [68], "family": "mammals"}
+{"clip_id": "VIDMMPTK", "label_ids": [15, 68, 102], "family": "birds"}
+{"clip_id": "VIEICUUK", "label_ids": [15, 102], "family": "birds"}
+{"clip_id": "VIFCMUXV", "label_ids": [15, 102], "family": "birds"}
+{"clip_id": "VISBAIMN", "label_ids": [133], "family": "mammals"}
+{"clip_id": "VIYSGDQX", "label_ids": [102], "family": "birds"}
+{"clip_id": "VIZMQNMW", "label_ids": [119], "family": "insects"}
+{"clip_id": "VKFEYLSQ", "label_ids": [48, 68], "family": "birds"}
+{"clip_id": "VKZPSSEB", "label_ids": [15, 102], "family": "birds"}
+{"clip_id": "VLBZOHSA", "label_ids": [2], "family": "birds"}
+{"clip_id": "VLGLZJIR", "label_ids": [52, 57], "family": "birds"}
+{"clip_id": "VLNEHFFP", "label_ids": [76, 100, 133], "family": "mammals"}
+{"clip_id": "VLWTRIQR", "label_ids": [8, 39, 97, 102, 133], "family": "reptiles"}
+{"clip_id": "VMAAAFUG", "label_ids": [103], "family": "birds"}
+{"clip_id": "VMTPLBQT", "label_ids": [78], "family": "reptiles"}
+{"clip_id": "VMYJPHGA", "label_ids": [2, 26, 51, 68, 78, 97, 102, 116, 118, 133], "family": "reptiles"}
+{"clip_id": "VNQWMKRF", "label_ids": [68], "family": "reptiles"}
+{"clip_id": "VNRVMWZS", "label_ids": [104, 123], "family": "birds"}
+{"clip_id": "VNVJRBQT", "label_ids": [102], "family": "mammals"}
+{"clip_id": "VNXHXFGA", "label_ids": [100, 133], "family": "mammals"}
+{"clip_id": "VOCTEPTK", "label_ids": [15], "family": "birds"}
+{"clip_id": "VOPETWBO", "label_ids": [40], "family": "birds"}
+{"clip_id": "VOYATBQT", "label_ids": [67], "family": "mammals"}
+{"clip_id": "VPQBPHGA", "label_ids": [25], "family": "insects"}
+{"clip_id": "VPZGGPKK", "label_ids": [38, 68, 104], "family": "birds"}
+{"clip_id": "VQPAQUDI", "label_ids": [2], "family": "birds"}
+{"clip_id": "VQSDPEOD", "label_ids": [15, 68, 102, 133], "family": "birds"}
+{"clip_id": "VRBQNVKA", "label_ids": [2, 15, 100, 102, 115], "family": "birds"}
+{"clip_id": "VRDSJXDB", "label_ids": [52, 68], "family": "insects"}
+{"clip_id": "VREHHPIF", "label_ids": [123], "family": "fish"}
+{"clip_id": "VRIEKMHZ", "label_ids": [68, 78, 102], "family": "reptiles"}
+{"clip_id": "VRNOOUXS", "label_ids": [62], "family": "reptiles"}
+{"clip_id": "VROONZLK", "label_ids": [40], "family": "birds"}
+{"clip_id": "VSGIOWUH", "label_ids": [90], "family": "birds"}
+{"clip_id": "VSMYFUDX", "label_ids": [133], "family": "mammals"}
+{"clip_id": "VSRIPFPE", "label_ids": [68], "family": "insects"}
+{"clip_id": "VSRQAFAU", "label_ids": [45, 78], "family": "insects"}
+{"clip_id": "VSRSKVTI", "label_ids": [2, 123], "family": "birds"}
+{"clip_id": "VTLJOPKL", "label_ids": [40], "family": "sea_animals"}
+{"clip_id": "VTSHDHFB", "label_ids": [15, 68], "family": "birds"}
+{"clip_id": "VUIGSBGU", "label_ids": [9], "family": "insects"}
+{"clip_id": "VUIQGVEI", "label_ids": [2, 48, 67, 102, 133], "family": "birds"}
+{"clip_id": "VUJMTPKK", "label_ids": [27, 40, 52, 68, 69, 102, 133], "family": "birds"}
+{"clip_id": "VUMNMVCR", "label_ids": [68, 133], "family": "reptiles"}
+{"clip_id": "VUVQEADX", "label_ids": [40, 102], "family": "birds"}
+{"clip_id": "VVESKXGD", "label_ids": [68], "family": "mammals"}
+{"clip_id": "VVSAVPAB", "label_ids": [123], "family": "reptiles"}
+{"clip_id": "VVXIENPO", "label_ids": [102, 108, 128, 133], "family": "mammals"}
+{"clip_id": "VWEATPTK", "label_ids": [15, 68, 104], "family": "birds"}
+{"clip_id": "VWRFDPKK", "label_ids": [38, 68, 90, 102, 104, 133], "family": "birds"}
+{"clip_id": "VXBAPEQQ", "label_ids": [133], "family": "reptiles"}
+{"clip_id": "VXPGDGQD", "label_ids": [123], "family": "amphibians"}
+{"clip_id": "VXTCXRLL", "label_ids": [1, 96], "family": "insects"}
+{"clip_id": "VYBQGHGA", "label_ids": [25, 102], "family": "mammals"}
+{"clip_id": "VYGZFQTX", "label_ids": [15], "family": "birds"}
+{"clip_id": "VZFFOZJZ", "label_ids": [2, 52], "family": "birds"}
+{"clip_id": "VZPLMPAB", "label_ids": [5, 8, 78], "family": "reptiles"}
+{"clip_id": "VZPTWUDX", "label_ids": [38], "family": "mammals"}
+{"clip_id": "WABPBVEI", "label_ids": [48, 133], "family": "birds"}
+{"clip_id": "WADYLXGD", "label_ids": [47], "family": "mammals"}
+{"clip_id": "WAIWLIFB", "label_ids": [40, 68], "family": "amphibians"}
+{"clip_id": "WAVQANPL", "label_ids": [68, 133], "family": "mammals"}
+{"clip_id": "WBBTNGQD", "label_ids": [67], "family": "amphibians"}
+{"clip_id": "WBIKPLHH", "label_ids": [67], "family": "amphibians"}
+{"clip_id": "WBUSTPDU", "label_ids": [40], "family": "birds"}
+{"clip_id": "WCRNMFXO", "label_ids": [48, 102, 135], "family": "birds"}
+{"clip_id": "WDLWKUDI", "label_ids": [2, 15, 68], "family": "birds"}
+{"clip_id": "WDYZZSEB", "label_ids": [2, 15, 102], "family": "birds"}
+{"clip_id": "WEAMBXGD", "label_ids": [108], "family": "mammals"}
+{"clip_id": "WELFJQCN", "label_ids": [38], "family": "mammals"}
+{"clip_id": "WEQUCJVY", "label_ids": [40, 102], "family": "birds"}
+{"clip_id": "WFGAWLZD", "label_ids": [52, 68], "family": "insects"}
+{"clip_id": "WFXFNLHH", "label_ids": [68, 78], "family": "amphibians"}
+{"clip_id": "WGSZKTEK", "label_ids": [133], "family": "birds"}
+{"clip_id": "WHAMJFJG", "label_ids": [102, 133], "family": "mammals"}
+{"clip_id": "WHDTEVEI", "label_ids": [2, 40, 48, 49, 103, 104, 133], "family": "birds"}
+{"clip_id": "WHLWIHAQ", "label_ids": [15, 95, 102, 108, 110, 116], "family": "birds"}
+{"clip_id": "WHWOVFXO", "label_ids": [15, 68, 102], "family": "birds"}
+{"clip_id": "WHWTCCEI", "label_ids": [13, 78], "family": "insects"}
+{"clip_id": "WIGCGNQN", "label_ids": [2], "family": "birds"}
+{"clip_id": "WIRFIUDX", "label_ids": [52, 133], "family": "birds"}
+{"clip_id": "WITXHAMC", "label_ids": [65, 106, 108], "family": "mammals"}
+{"clip_id": "WIXUSXMC", "label_ids": [68, 102], "family": "birds"}
+{"clip_id": "WJPFLGCS", "label_ids": [2, 68, 97, 102, 104, 108, 133], "family": "mammals"}
+{"clip_id": "WJVFOJBD", "label_ids": [15, 103], "family": "birds"}
+{"clip_id": "WKCHVCIW", "label_ids": [127], "family": "insects"}
+{"clip_id": "WKRXEGIW", "label_ids": [7, 8], "family": "birds"}
+{"clip_id": "WKVQKLHH", "label_ids": [68], "family": "amphibians"}
+{"clip_id": "WKVUZEOD", "label_ids": [102], "family": "birds"}
+{"clip_id": "WLBKVMVW", "label_ids": [2, 10, 58, 68, 78, 102, 104, 118], "family": "birds"}
+{"clip_id": "WLCVOUDI", "label_ids": [2], "family": "birds"}
+{"clip_id": "WLEODUDI", "label_ids": [2, 15, 68], "family": "birds"}
+{"clip_id": "WLPZQKEW", "label_ids": [36, 67], "family": "mammals"}
+{"clip_id": "WLVQTVYK", "label_ids": [78], "family": "insects"}
+{"clip_id": "WMASQTCN", "label_ids": [133], "family": "mammals"}
+{"clip_id": "WMIIJPDU", "label_ids": [40], "family": "birds"}
+{"clip_id": "WNGUXGQD", "label_ids": [21], "family": "amphibians"}
+{"clip_id": "WNKUGONO", "label_ids": [15, 102], "family": "birds"}
+{"clip_id": "WNMVDLKY", "label_ids": [68], "family": "reptiles"}
+{"clip_id": "WNRLYBME", "label_ids": [100], "family": "mammals"}
+{"clip_id": "WNZBEPAB", "label_ids": [7, 8, 120], "family": "reptiles"}
+{"clip_id": "WOIRPWPM", "label_ids": [45], "family": "insects"}
+{"clip_id": "WOVFKWMK", "label_ids": [68], "family": "reptiles"}
+{"clip_id": "WOVWTEWB", "label_ids": [83, 102], "family": "birds"}
+{"clip_id": "WPIATLSQ", "label_ids": [40, 68], "family": "birds"}
+{"clip_id": "WPPENKGZ", "label_ids": [123], "family": "fish"}
+{"clip_id": "WPRLENQN", "label_ids": [2, 15], "family": "birds"}
+{"clip_id": "WPSNTMYV", "label_ids": [1, 68], "family": "reptiles"}
+{"clip_id": "WPUITJKU", "label_ids": [67], "family": "birds"}
+{"clip_id": "WPYTYADM", "label_ids": [27, 78], "family": "reptiles"}
+{"clip_id": "WQIPMTFT", "label_ids": [38, 47], "family": "birds"}
+{"clip_id": "WQUGIVTI", "label_ids": [123], "family": "birds"}
+{"clip_id": "WRFMPJKU", "label_ids": [102], "family": "birds"}
+{"clip_id": "WRKIYCKR", "label_ids": [68], "family": "birds"}
+{"clip_id": "WSKWBSBA", "label_ids": [133], "family": "birds"}
+{"clip_id": "WSZJGPKK", "label_ids": [40, 102, 133], "family": "birds"}
+{"clip_id": "WTJQVJIR", "label_ids": [102], "family": "birds"}
+{"clip_id": "WTRWJHPH", "label_ids": [40], "family": "insects"}
+{"clip_id": "WUJHMEOD", "label_ids": [15], "family": "birds"}
+{"clip_id": "WUJNPACP", "label_ids": [9, 78], "family": "insects"}
+{"clip_id": "WUXVGNSU", "label_ids": [133], "family": "mammals"}
+{"clip_id": "WVEUOQTX", "label_ids": [2, 49, 68], "family": "birds"}
+{"clip_id": "WVFBUSOM", "label_ids": [52], "family": "birds"}
+{"clip_id": "WVLOLGDO", "label_ids": [78], "family": "insects"}
+{"clip_id": "WVOELTHG", "label_ids": [2, 68, 133], "family": "sea_animals"}
+{"clip_id": "WVZHSRAC", "label_ids": [67, 133], "family": "birds"}
+{"clip_id": "WVZLBVTI", "label_ids": [2], "family": "birds"}
+{"clip_id": "WWTMZFGA", "label_ids": [69, 133], "family": "birds"}
+{"clip_id": "WWUGJDFS", "label_ids": [78], "family": "reptiles"}
+{"clip_id": "WYBXJEWB", "label_ids": [102, 114, 133], "family": "birds"}
+{"clip_id": "WYKRUUDI", "label_ids": [68, 102], "family": "birds"}
+{"clip_id": "WYOXTDQX", "label_ids": [102], "family": "birds"}
+{"clip_id": "WYROMDQX", "label_ids": [2, 9], "family": "birds"}
+{"clip_id": "WYUKXPKK", "label_ids": [27, 52, 68, 69, 102, 133], "family": "birds"}
+{"clip_id": "WZHYLLHH", "label_ids": [65, 133], "family": "amphibians"}
+{"clip_id": "WZIWCPTK", "label_ids": [15], "family": "birds"}
+{"clip_id": "WZPNQVMP", "label_ids": [47, 97], "family": "birds"}
+{"clip_id": "WZUWCJKU", "label_ids": [48, 67, 114, 133], "family": "birds"}
+{"clip_id": "WZWXEPTK", "label_ids": [68], "family": "birds"}
+{"clip_id": "XAAZFJVR", "label_ids": [102, 133], "family": "birds"}
+{"clip_id": "XABCSVEI", "label_ids": [48, 103, 135], "family": "birds"}
+{"clip_id": "XAEGOVRM", "label_ids": [78], "family": "insects"}
+{"clip_id": "XAERRVEI", "label_ids": [2, 40, 48, 49, 90, 103, 133], "family": "birds"}
+{"clip_id": "XAPPUFAU", "label_ids": [78], "family": "insects"}
+{"clip_id": "XAYUBHVR", "label_ids": [68], "family": "reptiles"}
+{"clip_id": "XBIBRTUB", "label_ids": [16, 68], "family": "reptiles"}
+{"clip_id": "XBZVTVKA", "label_ids": [100], "family": "birds"}
+{"clip_id": "XCHNIFFP", "label_ids": [100, 133], "family": "mammals"}
+{"clip_id": "XCKOBFAU", "label_ids": [68], "family": "insects"}
+{"clip_id": "XCNOJADX", "label_ids": [40, 102], "family": "birds"}
+{"clip_id": "XCQEYBQT", "label_ids": [2], "family": "mammals"}
+{"clip_id": "XCROJGHE", "label_ids": [25], "family": "reptiles"}
+{"clip_id": "XCTEEPTK", "label_ids": [2, 15, 22, 68, 102], "family": "birds"}
+{"clip_id": "XCXTJDUC", "label_ids": [78], "family": "insects"}
+{"clip_id": "XDMKGIQR", "label_ids": [8, 39, 97, 102, 120], "family": "reptiles"}
+{"clip_id": "XDZNGKGZ", "label_ids": [68], "family": "fish"}
+{"clip_id": "XEAPCPJK", "label_ids": [123], "family": "sea_animals"}
+{"clip_id": "XECJDVEI", "label_ids": [49, 52, 68, 90, 103, 123], "family": "birds"}
+{"clip_id": "XEKBRPTK", "label_ids": [2, 15, 68], "family": "birds"}
+{"clip_id": "XEMLQTFT", "label_ids": [38, 102], "family": "birds"}
+{"clip_id": "XEPENRDX", "label_ids": [2, 52, 68, 102], "family": "birds"}
+{"clip_id": "XEQNUYTZ", "label_ids": [49, 104, 123, 133], "family": "birds"}
+{"clip_id": "XFXRNEBY", "label_ids": [8, 40, 104, 133], "family": "mammals"}
+{"clip_id": "XGFEPWZS", "label_ids": [102, 123, 128], "family": "birds"}
+{"clip_id": "XGHWSPTK", "label_ids": [2, 15, 68, 102], "family": "birds"}
+{"clip_id": "XGYPKZIE", "label_ids": [40, 52], "family": "birds"}
+{"clip_id": "XHJVQUDI", "label_ids": [2, 15, 68, 104], "family": "birds"}
+{"clip_id": "XINHFKRV", "label_ids": [2], "family": "birds"}
+{"clip_id": "XIOEYRME", "label_ids": [78], "family": "reptiles"}
+{"clip_id": "XISJPIFB", "label_ids": [68], "family": "amphibians"}
+{"clip_id": "XITSDFXO", "label_ids": [48, 52, 102, 135], "family": "birds"}
+{"clip_id": "XJDCDXRE", "label_ids": [2, 38, 68, 104], "family": "birds"}
+{"clip_id": "XJNHSHGA", "label_ids": [68, 78, 97, 102, 117, 118], "family": "reptiles"}
+{"clip_id": "XJNOINXN", "label_ids": [78, 102, 109], "family": "sea_animals"}
+{"clip_id": "XJNQEMVW", "label_ids": [2, 15, 68], "family": "birds"}
+{"clip_id": "XKAPAPTK", "label_ids": [2, 15, 68, 102], "family": "birds"}
+{"clip_id": "XKNPQVMW", "label_ids": [68], "family": "reptiles"}
+{"clip_id": "XKOCAHVR", "label_ids": [7, 8, 78], "family": "reptiles"}
+{"clip_id": "XKQHRSOM", "label_ids": [48, 52, 101], "family": "birds"}
+{"clip_id": "XKWSEUPH", "label_ids": [123], "family": "fish"}
+{"clip_id": "XLBEEZYO", "label_ids": [40, 52, 68, 133], "family": "birds"}
+{"clip_id": "XMLEHFAG", "label_ids": [68], "family": "insects"}
+{"clip_id": "XMNFEVEI", "label_ids": [2, 90, 102], "family": "birds"}
+{"clip_id": "XMTKZUDI", "label_ids": [2, 15, 68, 103, 104], "family": "birds"}
+{"clip_id": "XMVWRBGU", "label_ids": [40, 52, 69], "family": "insects"}
+{"clip_id": "XNGJHAFG", "label_ids": [68, 102], "family": "insects"}
+{"clip_id": "XOEKFUXS", "label_ids": [102], "family": "reptiles"}
+{"clip_id": "XOFNDPKK", "label_ids": [102], "family": "birds"}
+{"clip_id": "XPMWJFXO", "label_ids": [102], "family": "birds"}
+{"clip_id": "XPNVBNPL", "label_ids": [2, 68, 76, 133], "family": "mammals"}
+{"clip_id": "XPOQMZAA", "label_ids": [25], "family": "sea_animals"}
+{"clip_id": "XPWLLXGD", "label_ids": [8, 120], "family": "reptiles"}
+{"clip_id": "XPZAEMHZ", "label_ids": [68, 78], "family": "reptiles"}
+{"clip_id": "XQATZVMW", "label_ids": [78], "family": "reptiles"}
+{"clip_id": "XQCQGHXM", "label_ids": [68], "family": "reptiles"}
+{"clip_id": "XQDWJGDO", "label_ids": [69], "family": "insects"}
+{"clip_id": "XQDZXZLK", "label_ids": [102], "family": "birds"}
+{"clip_id": "XQVIMXYT", "label_ids": [74, 90, 116], "family": "birds"}
+{"clip_id": "XRAAWQTX", "label_ids": [2, 68], "family": "birds"}
+{"clip_id": "XRCUDMZL", "label_ids": [40], "family": "insects"}
+{"clip_id": "XRJEELSQ", "label_ids": [102], "family": "birds"}
+{"clip_id": "XRTARZIE", "label_ids": [52, 69, 102], "family": "birds"}
+{"clip_id": "XSIGQVEI", "label_ids": [2, 15, 40, 68, 90, 102, 104, 128, 133, 135], "family": "birds"}
+{"clip_id": "XSKJLMVW", "label_ids": [58, 78, 104], "family": "birds"}
+{"clip_id": "XTDMIUDI", "label_ids": [2, 15, 68, 103, 104], "family": "birds"}
+{"clip_id": "XTJPHHGA", "label_ids": [2, 102, 133], "family": "reptiles"}
+{"clip_id": "XTJXQKJZ", "label_ids": [41, 78], "family": "insects"}
+{"clip_id": "XTNNWDSN", "label_ids": [14, 26, 51, 100], "family": "mammals"}
+{"clip_id": "XTTXSHAQ", "label_ids": [13, 78], "family": "birds"}
+{"clip_id": "XUBTFEUL", "label_ids": [68, 102, 112], "family": "reptiles"}
+{"clip_id": "XUJEENQN", "label_ids": [2, 68], "family": "birds"}
+{"clip_id": "XUQBYVEI", "label_ids": [15, 68, 102, 104], "family": "birds"}
+{"clip_id": "XUSSRNCR", "label_ids": [102], "family": "birds"}
+{"clip_id": "XUSXFIQR", "label_ids": [8, 39, 97, 102, 120, 133], "family": "reptiles"}
+{"clip_id": "XUUCYRGE", "label_ids": [28], "family": "reptiles"}
+{"clip_id": "XVJRENPL", "label_ids": [14, 51], "family": "mammals"}
+{"clip_id": "XVXMZNQN", "label_ids": [68], "family": "birds"}
+{"clip_id": "XWZDMADX", "label_ids": [102], "family": "birds"}
+{"clip_id": "XXTSCWUH", "label_ids": [52], "family": "birds"}
+{"clip_id": "XYCIKXGD", "label_ids": [52], "family": "birds"}
+{"clip_id": "XYPEEBQT", "label_ids": [133], "family": "reptiles"}
+{"clip_id": "XYPWJVKA", "label_ids": [133], "family": "birds"}
+{"clip_id": "XYXRRGDO", "label_ids": [78], "family": "insects"}
+{"clip_id": "XZPJHEUL", "label_ids": [112], "family": "reptiles"}
+{"clip_id": "XZQZKYSZ", "label_ids": [47, 78, 84], "family": "insects"}
+{"clip_id": "XZYUBVKA", "label_ids": [90, 102], "family": "birds"}
+{"clip_id": "XZZSSXYT", "label_ids": [48, 74, 99, 104], "family": "birds"}
+{"clip_id": "YADPYKEW", "label_ids": [13, 69], "family": "mammals"}
+{"clip_id": "YAFAJXMC", "label_ids": [78, 80, 102], "family": "birds"}
+{"clip_id": "YAGHUDSN", "label_ids": [68], "family": "reptiles"}
+{"clip_id": "YAQNHHEB", "label_ids": [71, 120], "family": "insects"}
+{"clip_id": "YATMDEWB", "label_ids": [32, 48, 90, 135], "family": "birds"}
+{"clip_id": "YBMVERFV", "label_ids": [78], "family": "insects"}
+{"clip_id": "YBNCSXSF", "label_ids": [21, 67, 128], "family": "birds"}
+{"clip_id": "YBSATFGA", "label_ids": [100], "family": "mammals"}
+{"clip_id": "YBTUGMWW", "label_ids": [68], "family": "birds"}
+{"clip_id": "YBXQALZD", "label_ids": [40], "family": "insects"}
+{"clip_id": "YCKKRUPH", "label_ids": [1, 123], "family": "fish"}
+{"clip_id": "YCTVISBA", "label_ids": [102], "family": "birds"}
+{"clip_id": "YDAAYYSZ", "label_ids": [68, 102], "family": "insects"}
+{"clip_id": "YDFTDNHV", "label_ids": [133], "family": "birds"}
+{"clip_id": "YDKVRWZS", "label_ids": [102, 123, 128], "family": "birds"}
+{"clip_id": "YDLJBIMN", "label_ids": [133], "family": "mammals"}
+{"clip_id": "YDXKSRTZ", "label_ids": [68], "family": "reptiles"}
+{"clip_id": "YEDLFDAL", "label_ids": [2, 40, 68, 69, 102, 104, 123], "family": "birds"}
+{"clip_id": "YEESHVKA", "label_ids": [40, 80, 103], "family": "birds"}
+{"clip_id": "YESZNXXP", "label_ids": [5, 41], "family": "insects"}
+{"clip_id": "YEVXEFUG", "label_ids": [15], "family": "birds"}
+{"clip_id": "YFKUSIYC", "label_ids": [133], "family": "birds"}
+{"clip_id": "YFNQVYSZ", "label_ids": [78], "family": "insects"}
+{"clip_id": "YGGQEJIR", "label_ids": [15], "family": "birds"}
+{"clip_id": "YHQCLWUH", "label_ids": [40, 105], "family": "birds"}
+{"clip_id": "YHRMIGCS", "label_ids": [2, 3, 68, 97, 102, 104, 108, 116, 118, 133], "family": "mammals"}
+{"clip_id": "YIKVDPTK", "label_ids": [2, 15, 68, 102], "family": "birds"}
+{"clip_id": "YINSGANS", "label_ids": [68, 75], "family": "insects"}
+{"clip_id": "YIQKHLDC", "label_ids": [78], "family": "reptiles"}
+{"clip_id": "YJTGHUDI", "label_ids": [2, 15, 52, 68], "family": "birds"}
+{"clip_id": "YJUQRTKX", "label_ids": [40, 48, 102, 104], "family": "birds"}
+{"clip_id": "YJXAAKJZ", "label_ids": [78], "family": "insects"}
+{"clip_id": "YKHIMEUL", "label_ids": [112], "family": "reptiles"}
+{"clip_id": "YKRLEVEI", "label_ids": [2, 90, 133], "family": "birds"}
+{"clip_id": "YKTHSGIW", "label_ids": [13, 40, 52, 68, 133], "family": "birds"}
+{"clip_id": "YKVQVBQT", "label_ids": [68], "family": "reptiles"}
+{"clip_id": "YLGHUFJO", "label_ids": [68], "family": "amphibians"}
+{"clip_id": "YLNOEVEI", "label_ids": [2, 15, 40, 68, 90, 102, 104, 135], "family": "birds"}
+{"clip_id": "YLPDXVKA", "label_ids": [2, 133], "family": "birds"}
+{"clip_id": "YLUXMXYT", "label_ids": [99], "family": "birds"}
+{"clip_id": "YMDHHTFT", "label_ids": [26, 27, 38, 47, 90, 102, 133], "family": "birds"}
+{"clip_id": "YMPPLFNJ", "label_ids": [67, 68], "family": "reptiles"}
+{"clip_id": "YMWZHFUG", "label_ids": [15], "family": "birds"}
+{"clip_id": "YNCMMCEI", "label_ids": [102], "family": "insects"}
+{"clip_id": "YNHOBTHG", "label_ids": [68, 133], "family": "mammals"}
+{"clip_id": "YNTAOEWB", "label_ids": [68, 133], "family": "birds"}
+{"clip_id": "YOFSIFYY", "label_ids": [78], "family": "reptiles"}
+{"clip_id": "YOMSAOYV", "label_ids": [78], "family": "insects"}
+{"clip_id": "YOSHAGDO", "label_ids": [68], "family": "insects"}
+{"clip_id": "YOVEDVEI", "label_ids": [2], "family": "birds"}
+{"clip_id": "YPIZTEWB", "label_ids": [32, 90], "family": "birds"}
+{"clip_id": "YQRWNONO", "label_ids": [15, 102], "family": "birds"}
+{"clip_id": "YQSUGEOD", "label_ids": [15, 52, 68, 102, 133], "family": "birds"}
+{"clip_id": "YQTPJCND", "label_ids": [68, 78], "family": "amphibians"}
+{"clip_id": "YRGMBHVR", "label_ids": [7, 40], "family": "reptiles"}
+{"clip_id": "YSDHJFUP", "label_ids": [2, 68], "family": "reptiles"}
+{"clip_id": "YSRHQNSU", "label_ids": [100, 133], "family": "mammals"}
+{"clip_id": "YTBLXHGA", "label_ids": [133], "family": "birds"}
+{"clip_id": "YTJWEUJL", "label_ids": [121], "family": "sea_animals"}
+{"clip_id": "YTPHKKOU", "label_ids": [15, 102], "family": "birds"}
+{"clip_id": "YTYSBFAU", "label_ids": [68, 78, 102], "family": "insects"}
+{"clip_id": "YUGSLJVY", "label_ids": [40, 48, 102], "family": "birds"}
+{"clip_id": "YUHDXYUQ", "label_ids": [45, 58], "family": "insects"}
+{"clip_id": "YUIUNMRN", "label_ids": [40, 133], "family": "birds"}
+{"clip_id": "YULUZVMP", "label_ids": [68], "family": "birds"}
+{"clip_id": "YUNKBUPH", "label_ids": [15, 40, 52, 69, 105], "family": "birds"}
+{"clip_id": "YUPOAVEI", "label_ids": [40, 90, 102, 104, 114, 133], "family": "birds"}
+{"clip_id": "YUUIREWT", "label_ids": [123], "family": "sea_animals"}
+{"clip_id": "YUZBSBQT", "label_ids": [67, 68], "family": "mammals"}
+{"clip_id": "YVJHUHVR", "label_ids": [25, 78], "family": "reptiles"}
+{"clip_id": "YVPWHLSQ", "label_ids": [68], "family": "birds"}
+{"clip_id": "YVQSLRAC", "label_ids": [68], "family": "reptiles"}
+{"clip_id": "YVXOEXGD", "label_ids": [100, 118], "family": "mammals"}
+{"clip_id": "YWDIZADX", "label_ids": [16, 99], "family": "birds"}
+{"clip_id": "YWRRESBA", "label_ids": [2, 48], "family": "birds"}
+{"clip_id": "YXDGCMHZ", "label_ids": [84], "family": "reptiles"}
+{"clip_id": "YXHKRMHZ", "label_ids": [68], "family": "reptiles"}
+{"clip_id": "YXJLYSBA", "label_ids": [2, 67, 102, 135], "family": "birds"}
+{"clip_id": "YXJUCZIE", "label_ids": [40, 52], "family": "birds"}
+{"clip_id": "YXKUSSEB", "label_ids": [15, 102], "family": "birds"}
+{"clip_id": "YXLLBYCR", "label_ids": [52], "family": "birds"}
+{"clip_id": "YXMHJZIE", "label_ids": [102], "family": "birds"}
+{"clip_id": "YXTVXFFP", "label_ids": [40, 102], "family": "mammals"}
+{"clip_id": "YYNJRBME", "label_ids": [40, 133], "family": "mammals"}
+{"clip_id": "YYQOBXSF", "label_ids": [21, 40], "family": "birds"}
+{"clip_id": "YYTNYBME", "label_ids": [102, 133], "family": "mammals"}
+{"clip_id": "YZHZFJIR", "label_ids": [102, 133], "family": "birds"}
+{"clip_id": "YZOQWIQR", "label_ids": [102], "family": "reptiles"}
+{"clip_id": "ZATIWFAU", "label_ids": [58], "family": "insects"}
+{"clip_id": "ZBOUUBXG", "label_ids": [2, 40], "family": "birds"}
+{"clip_id": "ZCABAHGA", "label_ids": [90, 102, 133], "family": "birds"}
+{"clip_id": "ZCBZFYSZ", "label_ids": [47, 102, 120], "family": "insects"}
+{"clip_id": "ZCDBRFFP", "label_ids": [68], "family": "sea_animals"}
+{"clip_id": "ZDFLQWMK", "label_ids": [68], "family": "reptiles"}
+{"clip_id": "ZDUKHIQR", "label_ids": [39, 97], "family": "reptiles"}
+{"clip_id": "ZESLZHEB", "label_ids": [78, 91], "family": "insects"}
+{"clip_id": "ZFENPFFP", "label_ids": [2], "family": "fish"}
+{"clip_id": "ZFIYNRJS", "label_ids": [52], "family": "insects"}
+{"clip_id": "ZFSSXHFB", "label_ids": [102], "family": "birds"}
+{"clip_id": "ZFZNSLWC", "label_ids": [68], "family": "reptiles"}
+{"clip_id": "ZGAQPXGD", "label_ids": [25], "family": "mammals"}
+{"clip_id": "ZGMLJPIF", "label_ids": [57], "family": "birds"}
+{"clip_id": "ZGUPFJKU", "label_ids": [104], "family": "birds"}
+{"clip_id": "ZHENLHEB", "label_ids": [51, 71, 96, 120], "family": "insects"}
+{"clip_id": "ZHFVUPKK", "label_ids": [27, 52, 68, 102, 114, 133], "family": "birds"}
+{"clip_id": "ZHPVLNQN", "label_ids": [15, 102], "family": "birds"}
+{"clip_id": "ZHRUHVKA", "label_ids": [102, 133], "family": "birds"}
+{"clip_id": "ZHSNHXDO", "label_ids": [47, 100, 102], "family": "mammals"}
+{"clip_id": "ZHVGOBRS", "label_ids": [52], "family": "insects"}
+{"clip_id": "ZHYWYXGD", "label_ids": [27, 102], "family": "mammals"}
+{"clip_id": "ZIMVGIWV", "label_ids": [90, 133], "family": "birds"}
+{"clip_id": "ZIZJNZYO", "label_ids": [40, 68, 133], "family": "birds"}
+{"clip_id": "ZJBSFVEI", "label_ids": [103, 133], "family": "birds"}
+{"clip_id": "ZJGFVBLQ", "label_ids": [44], "family": "insects"}
+{"clip_id": "ZJJRHXYT", "label_ids": [48, 104], "family": "birds"}
+{"clip_id": "ZKDDYCEI", "label_ids": [133], "family": "mammals"}
+{"clip_id": "ZKMKQGQD", "label_ids": [68], "family": "amphibians"}
+{"clip_id": "ZLBUXYSZ", "label_ids": [78], "family": "insects"}
+{"clip_id": "ZLFCIFFP", "label_ids": [28, 104, 121, 123], "family": "mammals"}
+{"clip_id": "ZLHZSNQN", "label_ids": [2, 15], "family": "birds"}
+{"clip_id": "ZMBPEZQJ", "label_ids": [2], "family": "birds"}
+{"clip_id": "ZMTCJLSQ", "label_ids": [2, 40, 48, 78, 102], "family": "birds"}
+{"clip_id": "ZNAIJPKK", "label_ids": [52, 69, 102, 133], "family": "birds"}
+{"clip_id": "ZNCYTIFB", "label_ids": [68], "family": "amphibians"}
+{"clip_id": "ZNYSYQRD", "label_ids": [103], "family": "insects"}
+{"clip_id": "ZODPJLSQ", "label_ids": [40, 48, 52, 68, 102], "family": "birds"}
+{"clip_id": "ZOEKYFYY", "label_ids": [2, 133], "family": "mammals"}
+{"clip_id": "ZOKDYXGD", "label_ids": [45], "family": "mammals"}
+{"clip_id": "ZOKGRPIF", "label_ids": [51, 123], "family": "birds"}
+{"clip_id": "ZOVPHDGW", "label_ids": [45, 102, 133], "family": "birds"}
+{"clip_id": "ZPBFFCGB", "label_ids": [58], "family": "amphibians"}
+{"clip_id": "ZPFETBGG", "label_ids": [2, 15], "family": "birds"}
+{"clip_id": "ZPQDVSAA", "label_ids": [68], "family": "birds"}
+{"clip_id": "ZQMXRHIS", "label_ids": [78], "family": "insects"}
+{"clip_id": "ZQTFJVTI", "label_ids": [52, 68], "family": "birds"}
+{"clip_id": "ZQVQASDK", "label_ids": [133], "family": "reptiles"}
+{"clip_id": "ZRXTOPTK", "label_ids": [2, 15, 68], "family": "birds"}
+{"clip_id": "ZSADPKGZ", "label_ids": [123], "family": "sea_animals"}
+{"clip_id": "ZSFTHRLL", "label_ids": [58, 100, 104, 128, 133], "family": "mammals"}
+{"clip_id": "ZSGEHHFB", "label_ids": [15], "family": "birds"}
+{"clip_id": "ZSIDUGCS", "label_ids": [2], "family": "mammals"}
+{"clip_id": "ZSUUEJVY", "label_ids": [40, 48, 69, 102], "family": "birds"}
+{"clip_id": "ZSVRYJYD", "label_ids": [45, 68], "family": "insects"}
+{"clip_id": "ZTHULVKA", "label_ids": [80, 103], "family": "birds"}
+{"clip_id": "ZTKQITKX", "label_ids": [2, 8, 40, 104], "family": "birds"}
+{"clip_id": "ZTMVBTHG", "label_ids": [16, 100, 108], "family": "mammals"}
+{"clip_id": "ZTNDJJKU", "label_ids": [46, 52, 67, 114], "family": "birds"}
+{"clip_id": "ZTQKUXMC", "label_ids": [40, 102], "family": "birds"}
+{"clip_id": "ZUGNNVKA", "label_ids": [15, 102], "family": "birds"}
+{"clip_id": "ZUIQHLHH", "label_ids": [68], "family": "amphibians"}
+{"clip_id": "ZUKMHRAC", "label_ids": [67], "family": "mammals"}
+{"clip_id": "ZULGIFGA", "label_ids": [69], "family": "birds"}
+{"clip_id": "ZUSJMPJK", "label_ids": [123], "family": "fish"}
+{"clip_id": "ZVEQXFJO", "label_ids": [68], "family": "amphibians"}
+{"clip_id": "ZWDEXTEK", "label_ids": [40, 102], "family": "mammals"}
+{"clip_id": "ZWDQBVEI", "label_ids": [2, 40, 48, 49, 90, 103, 104, 133], "family": "birds"}
+{"clip_id": "ZWFYQVTI", "label_ids": [32, 48], "family": "birds"}
+{"clip_id": "ZWYTAVEI", "label_ids": [40, 133], "family": "birds"}
+{"clip_id": "ZXBWTKOU", "label_ids": [48, 102, 133], "family": "birds"}
+{"clip_id": "ZXCMUMHZ", "label_ids": [84], "family": "reptiles"}
+{"clip_id": "ZXRKRXEV", "label_ids": [26, 97], "family": "sea_animals"}
+{"clip_id": "ZXUZICND", "label_ids": [40, 42], "family": "reptiles"}
+{"clip_id": "ZYDYIDAL", "label_ids": [68, 133], "family": "birds"}
+{"clip_id": "ZYGSVGQD", "label_ids": [133], "family": "amphibians"}
+{"clip_id": "ZYKCBDSN", "label_ids": [123], "family": "mammals"}
+{"clip_id": "ZYVRPKGZ", "label_ids": [68], "family": "sea_animals"}
+{"clip_id": "ZYWUWPAB", "label_ids": [21, 45], "family": "reptiles"}
+{"clip_id": "ZZTPWEUL", "label_ids": [68], "family": "reptiles"}
+{"clip_id": "ZZVMNPKK", "label_ids": [38, 67, 68, 90, 104, 133], "family": "birds"}

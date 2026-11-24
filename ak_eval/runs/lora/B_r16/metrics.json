@@ -1,0 +1,68 @@
+{
+ "args": {
+  "name": "B_r16",
+  "rank": 16,
+  "lora_dropout": 0.05,
+  "lr_lora": 0.0001,
+  "lr_head": 0.0001,
+  "wd": 0.01,
+  "epochs": 1,
+  "accum": 16,
+  "eval_every": 450,
+  "val_orders": 1,
+  "max_train": 0,
+  "max_val": 0,
+  "save_every": 50,
+  "head_init": "runs/head/c_ep80/head.pt",
+  "seed": 0,
+  "workers": 6,
+  "check": 0,
+  "eval": "",
+  "orders": 3
+ },
+ "best_val": 0.68,
+ "curve": [
+  {
+   "tag": "init",
+   "step": 0,
+   "mAP": 0.5858,
+   "mAP_head": 0.7446,
+   "mAP_middle": 0.6408,
+   "mAP_tail": 0.5278,
+   "F1_top1": 0.4988,
+   "eval_s": 1964
+  },
+  {
+   "tag": "ep0_step450",
+   "step": 450,
+   "mAP": 0.6371,
+   "mAP_head": 0.7864,
+   "mAP_middle": 0.6778,
+   "mAP_tail": 0.5867,
+   "F1_top1": 0.492,
+   "eval_s": 1993
+  },
+  {
+   "tag": "ep0_step900",
+   "step": 900,
+   "mAP": 0.6592,
+   "mAP_head": 0.8149,
+   "mAP_middle": 0.7117,
+   "mAP_tail": 0.6028,
+   "F1_top1": 0.5262,
+   "eval_s": 1996
+  },
+  {
+   "tag": "ep0_end",
+   "step": 1350,
+   "mAP": 0.68,
+   "mAP_head": 0.8328,
+   "mAP_middle": 0.7274,
+   "mAP_tail": 0.6263,
+   "F1_top1": 0.5436,
+   "eval_s": 1997
+  }
+ ],
+ "skipped": [],
+ "train_seconds": 54459
+}

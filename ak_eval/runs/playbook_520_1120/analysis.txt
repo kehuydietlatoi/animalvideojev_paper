@@ -1,0 +1,26 @@
+n=600 clips, test[520:1120]
+
+arm                         F1      EM  labels/clip  mAP(scores)
+VJ-A top1               0.1654  0.1067         1.00       0.2835
+VJ-A top2               0.2437  0.0017         2.00             
+VJ-R top1               0.3061  0.1767         1.00       0.2954
+VJ-R top2               0.3167  0.0233         2.00             
+Qwen8B-A zero-shot      0.2302  0.1283         1.71             
+Qwen8B-R playbook       0.3519  0.1700         2.92             
+
+paired F1 differences (20k bootstrap):
+  VJ-R top2  - VJ-A top2            +0.0730 [+0.0517,+0.0944] SIG
+  VJ-R top1  - VJ-A top1            +0.1407 [+0.1107,+0.1712] SIG
+  VJ-A top2  - Qwen8B-A zero-shot   +0.0135 [-0.0158,+0.0432] ns
+  VJ-R top2  - Qwen8B-R playbook    -0.0352 [-0.0645,-0.0057] SIG
+  VJ-A top2  - Qwen8B-R playbook    -0.1083 [-0.1383,-0.0784] SIG
+  mAP  VJ-R - VJ-A                 +0.0119 [-0.0214,+0.0340] ns
+
+per family F1 (top2):  family  n  VJ-A  VJ-R  diff
+  amphibians     45 0.261 0.347 +0.087
+  birds         339 0.224 0.278 +0.054
+  fish           13 0.538 0.577 +0.038
+  insects        54 0.308 0.410 +0.102
+  mammals        65 0.285 0.346 +0.061
+  reptiles       78 0.191 0.342 +0.151
+  sea_animals     6 0.222 0.222 +0.000

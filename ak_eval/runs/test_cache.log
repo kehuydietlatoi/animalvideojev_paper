@@ -1,0 +1,35 @@
+12:47:07 attempt 1
+200/6096  2.29 s/clip  eta 3.75 h
+400/6096  2.82 s/clip  eta 4.47 h
+600/6096  3.01 s/clip  eta 4.60 h
+800/6096  2.86 s/clip  eta 4.21 h
+1000/6096  2.62 s/clip  eta 3.70 h
+1200/6096  2.50 s/clip  eta 3.40 h
+1400/6096  2.41 s/clip  eta 3.15 h
+1600/6096  2.35 s/clip  eta 2.93 h
+1800/6096  2.31 s/clip  eta 2.76 h
+2000/6096  2.29 s/clip  eta 2.61 h
+2200/6096  2.27 s/clip  eta 2.45 h
+2400/6096  2.26 s/clip  eta 2.32 h
+2600/6096  2.24 s/clip  eta 2.17 h
+2800/6096  2.22 s/clip  eta 2.04 h
+3000/6096  2.22 s/clip  eta 1.91 h
+3200/6096  2.21 s/clip  eta 1.78 h
+3400/6096  2.19 s/clip  eta 1.64 h
+3600/6096  2.19 s/clip  eta 1.52 h
+3800/6096  2.19 s/clip  eta 1.39 h
+4000/6096  2.17 s/clip  eta 1.26 h
+4200/6096  2.16 s/clip  eta 1.14 h
+4400/6096  2.15 s/clip  eta 1.01 h
+4600/6096  2.14 s/clip  eta 0.89 h
+4800/6096  2.14 s/clip  eta 0.77 h
+5000/6096  2.14 s/clip  eta 0.65 h
+5200/6096  2.14 s/clip  eta 0.53 h
+5400/6096  2.13 s/clip  eta 0.41 h
+5600/6096  2.13 s/clip  eta 0.29 h
+5800/6096  2.13 s/clip  eta 0.18 h
+6000/6096  2.12 s/clip  eta 0.06 h
+done 6096 / 6096 skipped 0 12930 s
+6096/6096 clips cached, 3 order(s); checked 200
+|head(cache) - live logits|: max 0.0000, mean 0.00000; top-1 agreement 1.0000
+zero-shot from cached logits (orders averaged; mAP over the classes in this cache, head/mid/tail n/a for subsets): {"mAP": 0.2161, "active_classes": 127, "mAP_head": 0.4337, "mAP_middle": 0.1351, "mAP_tail": 0.1995, "F1_top1": 0.2319, "F1_top2": 0.2665}

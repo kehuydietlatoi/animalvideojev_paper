@@ -1,0 +1,842 @@
+[
+{
+"index": 0,
+"action": "Abseiling",
+"category": "Movement",
+"segment": "tail"
+},
+{
+"index": 1,
+"action": "Attacking",
+"category": "Aggressive",
+"segment": "head"
+},
+{
+"index": 2,
+"action": "Attending",
+"category": "Sensing",
+"segment": "head"
+},
+{
+"index": 3,
+"action": "Barking",
+"category": "Communication",
+"segment": "tail"
+},
+{
+"index": 4,
+"action": "Being Carried",
+"category": "Transport",
+"segment": "tail"
+},
+{
+"index": 5,
+"action": "Being Carried In Mouth",
+"category": "Transport",
+"segment": "middle"
+},
+{
+"index": 6,
+"action": "Being Dragged",
+"category": "Transport",
+"segment": "tail"
+},
+{
+"index": 7,
+"action": "Being Eaten",
+"category": "Prey",
+"segment": "middle"
+},
+{
+"index": 8,
+"action": "Biting",
+"category": "Feeding",
+"segment": "middle"
+},
+{
+"index": 9,
+"action": "Building nest",
+"category": "Shelter",
+"segment": "tail"
+},
+{
+"index": 10,
+"action": "Calling",
+"category": "Communication",
+"segment": "tail"
+},
+{
+"index": 11,
+"action": "Camouflaging",
+"category": "Defensive",
+"segment": "tail"
+},
+{
+"index": 12,
+"action": "Carrying",
+"category": "Transport",
+"segment": "tail"
+},
+{
+"index": 13,
+"action": "Carrying In Mouth",
+"category": "Transport",
+"segment": "middle"
+},
+{
+"index": 14,
+"action": "Chasing",
+"category": "Aggressive",
+"segment": "tail"
+},
+{
+"index": 15,
+"action": "Chirping",
+"category": "Communication",
+"segment": "head"
+},
+{
+"index": 16,
+"action": "Climbing",
+"category": "Movement",
+"segment": "middle"
+},
+{
+"index": 17,
+"action": "Coiling",
+"category": "Aggressive",
+"segment": "tail"
+},
+{
+"index": 18,
+"action": "Competing For Dominance",
+"category": "Aggressive",
+"segment": "tail"
+},
+{
+"index": 19,
+"action": "Dancing",
+"category": "Sexual",
+"segment": "tail"
+},
+{
+"index": 20,
+"action": "Dancing On Water",
+"category": "Sexual",
+"segment": "tail"
+},
+{
+"index": 21,
+"action": "Dead",
+"category": "Death",
+"segment": "tail"
+},
+{
+"index": 22,
+"action": "Defecating",
+"category": "Maintenance",
+"segment": "tail"
+},
+{
+"index": 23,
+"action": "Defensive Rearing",
+"category": "Defensive",
+"segment": "tail"
+},
+{
+"index": 24,
+"action": "Detaching As A Parasite",
+"category": "Movement",
+"segment": "tail"
+},
+{
+"index": 25,
+"action": "Digging",
+"category": "Movement",
+"segment": "middle"
+},
+{
+"index": 26,
+"action": "Displaying Defensive Pose",
+"category": "Defensive",
+"segment": "middle"
+},
+{
+"index": 27,
+"action": "Disturbing Another Animal",
+"category": "Aggressive",
+"segment": "middle"
+},
+{
+"index": 28,
+"action": "Diving",
+"category": "Movement",
+"segment": "tail"
+},
+{
+"index": 29,
+"action": "Doing A Back Kick",
+"category": "Defensive",
+"segment": "tail"
+},
+{
+"index": 30,
+"action": "Doing A Backward Tilt",
+"category": "Movement",
+"segment": "tail"
+},
+{
+"index": 31,
+"action": "Doing A Chin Dip",
+"category": "Maintenance",
+"segment": "tail"
+},
+{
+"index": 32,
+"action": "Doing A Face Dip",
+"category": "Maintenance",
+"segment": "middle"
+},
+{
+"index": 33,
+"action": "Doing A Neck Raise",
+"category": "Movement",
+"segment": "tail"
+},
+{
+"index": 34,
+"action": "Doing A Side Tilt",
+"category": "Movement",
+"segment": "tail"
+},
+{
+"index": 35,
+"action": "Doing Push Up",
+"category": "Sexual",
+"segment": "tail"
+},
+{
+"index": 36,
+"action": "Doing somersault",
+"category": "Movement",
+"segment": "tail"
+},
+{
+"index": 37,
+"action": "Drifting",
+"category": "Movement",
+"segment": "tail"
+},
+{
+"index": 38,
+"action": "Drinking",
+"category": "Feeding",
+"segment": "head"
+},
+{
+"index": 39,
+"action": "Dying",
+"category": "Death",
+"segment": "middle"
+},
+{
+"index": 40,
+"action": "Eating",
+"category": "Feeding",
+"segment": "head"
+},
+{
+"index": 41,
+"action": "Entering its nest",
+"category": "Movement",
+"segment": "tail"
+},
+{
+"index": 42,
+"action": "Escaping",
+"category": "Defensive",
+"segment": "tail"
+},
+{
+"index": 43,
+"action": "Exiting Cocoon",
+"category": "Life cycle",
+"segment": "tail"
+},
+{
+"index": 44,
+"action": "Exiting Nest",
+"category": "Movement",
+"segment": "tail"
+},
+{
+"index": 45,
+"action": "Exploring",
+"category": "Sensing",
+"segment": "middle"
+},
+{
+"index": 46,
+"action": "Falling",
+"category": "Movement",
+"segment": "tail"
+},
+{
+"index": 47,
+"action": "Fighting",
+"category": "Aggressive",
+"segment": "middle"
+},
+{
+"index": 48,
+"action": "Flapping",
+"category": "Movement",
+"segment": "head"
+},
+{
+"index": 49,
+"action": "Flapping its ears",
+"category": "General",
+"segment": "tail"
+},
+{
+"index": 50,
+"action": "Flapping Tail",
+"category": "Movement",
+"segment": "middle"
+},
+{
+"index": 51,
+"action": "Fleeing",
+"category": "Defensive",
+"segment": "middle"
+},
+{
+"index": 52,
+"action": "Flying",
+"category": "Movement",
+"segment": "head"
+},
+{
+"index": 53,
+"action": "Gasping For Air",
+"category": "General",
+"segment": "tail"
+},
+{
+"index": 54,
+"action": "Getting Bullied",
+"category": "Prey",
+"segment": "tail"
+},
+{
+"index": 55,
+"action": "Giving Birth",
+"category": "Life cycle",
+"segment": "tail"
+},
+{
+"index": 56,
+"action": "Giving Off Light",
+"category": "Communication",
+"segment": "tail"
+},
+{
+"index": 57,
+"action": "Gliding",
+"category": "Movement",
+"segment": "tail"
+},
+{
+"index": 58,
+"action": "Grooming",
+"category": "Maintenance",
+"segment": "middle"
+},
+{
+"index": 59,
+"action": "Hanging",
+"category": "Movement",
+"segment": "tail"
+},
+{
+"index": 60,
+"action": "Hatching",
+"category": "Life cycle",
+"segment": "tail"
+},
+{
+"index": 61,
+"action": "Having A Flehmen Response",
+"category": "Sensing",
+"segment": "tail"
+},
+{
+"index": 62,
+"action": "Hissing",
+"category": "Aggressive",
+"segment": "tail"
+},
+{
+"index": 63,
+"action": "Holding Hands",
+"category": "Affection",
+"segment": "tail"
+},
+{
+"index": 64,
+"action": "Hopping",
+"category": "Movement",
+"segment": "tail"
+},
+{
+"index": 65,
+"action": "Hugging",
+"category": "Affection",
+"segment": "middle"
+},
+{
+"index": 66,
+"action": "Immobilized",
+"category": "Movement",
+"segment": "tail"
+},
+{
+"index": 67,
+"action": "Jumping",
+"category": "Movement",
+"segment": "head"
+},
+{
+"index": 68,
+"action": "Keeping still",
+"category": "General",
+"segment": "head"
+},
+{
+"index": 69,
+"action": "Landing",
+"category": "Movement",
+"segment": "head"
+},
+{
+"index": 70,
+"action": "Lying Down",
+"category": "Movement",
+"segment": "tail"
+},
+{
+"index": 71,
+"action": "Laying Eggs",
+"category": "Life cycle",
+"segment": "tail"
+},
+{
+"index": 72,
+"action": "Leaning",
+"category": "Movement",
+"segment": "tail"
+},
+{
+"index": 73,
+"action": "Licking",
+"category": "Maintenance",
+"segment": "tail"
+},
+{
+"index": 74,
+"action": "Lying on its side",
+"category": "Movement",
+"segment": "tail"
+},
+{
+"index": 75,
+"action": "Lying On Top",
+"category": "General",
+"segment": "tail"
+},
+{
+"index": 76,
+"action": "Manipulating Object",
+"category": "Movement",
+"segment": "middle"
+},
+{
+"index": 77,
+"action": "Molting",
+"category": "Life cycle",
+"segment": "tail"
+},
+{
+"index": 78,
+"action": "Moving",
+"category": "Movement",
+"segment": "head"
+},
+{
+"index": 79,
+"action": "Panting",
+"category": "General",
+"segment": "tail"
+},
+{
+"index": 80,
+"action": "Pecking",
+"category": "Feeding",
+"segment": "middle"
+},
+{
+"index": 81,
+"action": "Performing allo-grooming",
+"category": "Maintenance",
+"segment": "tail"
+},
+{
+"index": 82,
+"action": "Performing allo-preening",
+"category": "Maintenance",
+"segment": "tail"
+},
+{
+"index": 83,
+"action": "Performing copulatory mounting",
+"category": "Sexual",
+"segment": "tail"
+},
+{
+"index": 84,
+"action": "Performing Sexual Display",
+"category": "Sexual",
+"segment": "tail"
+},
+{
+"index": 85,
+"action": "Performing sexual exploration",
+"category": "Sexual",
+"segment": "tail"
+},
+{
+"index": 86,
+"action": "Performing sexual pursuit",
+"category": "Sexual",
+"segment": "tail"
+},
+{
+"index": 87,
+"action": "Playing",
+"category": "Social",
+"segment": "tail"
+},
+{
+"index": 88,
+"action": "Playing Dead",
+"category": "Prey",
+"segment": "tail"
+},
+{
+"index": 89,
+"action": "Pounding",
+"category": "Aggressive",
+"segment": "tail"
+},
+{
+"index": 90,
+"action": "Preening",
+"category": "Maintenance",
+"segment": "head"
+},
+{
+"index": 91,
+"action": "Preying",
+"category": "Aggressive",
+"segment": "tail"
+},
+{
+"index": 92,
+"action": "Puffing its throat",
+"category": "Sexual",
+"segment": "tail"
+},
+{
+"index": 93,
+"action": "Pulling",
+"category": "Movement",
+"segment": "tail"
+},
+{
+"index": 94,
+"action": "Rattling",
+"category": "Aggressive",
+"segment": "tail"
+},
+{
+"index": 95,
+"action": "Resting",
+"category": "Resting",
+"segment": "tail"
+},
+{
+"index": 96,
+"action": "Retaliating",
+"category": "Defensive",
+"segment": "middle"
+},
+{
+"index": 97,
+"action": "Retreating",
+"category": "Defensive",
+"segment": "middle"
+},
+{
+"index": 98,
+"action": "Rolling",
+"category": "Movement",
+"segment": "tail"
+},
+{
+"index": 99,
+"action": "Rubbing its head",
+"category": "Maintenance",
+"segment": "tail"
+},
+{
+"index": 100,
+"action": "Running",
+"category": "Movement",
+"segment": "head"
+},
+{
+"index": 101,
+"action": "Running On Water",
+"category": "Movement",
+"segment": "tail"
+},
+{
+"index": 102,
+"action": "Sensing",
+"category": "Sensing",
+"segment": "head"
+},
+{
+"index": 103,
+"action": "Shaking",
+"category": "Maintenance",
+"segment": "middle"
+},
+{
+"index": 104,
+"action": "Shaking Head",
+"category": "Maintenance",
+"segment": "head"
+},
+{
+"index": 105,
+"action": "Sharing Food",
+"category": "Feeding",
+"segment": "middle"
+},
+{
+"index": 106,
+"action": "Showing Affection",
+"category": "Affection",
+"segment": "tail"
+},
+{
+"index": 107,
+"action": "Sinking",
+"category": "Movement",
+"segment": "tail"
+},
+{
+"index": 108,
+"action": "Sitting",
+"category": "Movement",
+"segment": "tail"
+},
+{
+"index": 109,
+"action": "Sleeping",
+"category": "Resting",
+"segment": "tail"
+},
+{
+"index": 110,
+"action": "Sleeping in its nest",
+"category": "Resting",
+"segment": "tail"
+},
+{
+"index": 111,
+"action": "Spitting",
+"category": "General",
+"segment": "tail"
+},
+{
+"index": 112,
+"action": "Spitting Venom",
+"category": "Aggressive",
+"segment": "middle"
+},
+{
+"index": 113,
+"action": "Spreading",
+"category": "Movement",
+"segment": "tail"
+},
+{
+"index": 114,
+"action": "Spreading Wings",
+"category": "Movement",
+"segment": "middle"
+},
+{
+"index": 115,
+"action": "Squatting",
+"category": "Movement",
+"segment": "tail"
+},
+{
+"index": 116,
+"action": "Standing",
+"category": "Movement",
+"segment": "middle"
+},
+{
+"index": 117,
+"action": "Standing in alert",
+"category": "Defensive",
+"segment": "tail"
+},
+{
+"index": 118,
+"action": "Startled",
+"category": "General",
+"segment": "tail"
+},
+{
+"index": 119,
+"action": "Stinging",
+"category": "General",
+"segment": "tail"
+},
+{
+"index": 120,
+"action": "Struggling",
+"category": "Defensive",
+"segment": "middle"
+},
+{
+"index": 121,
+"action": "Surfacing",
+"category": "Movement",
+"segment": "middle"
+},
+{
+"index": 122,
+"action": "Swaying",
+"category": "Movement",
+"segment": "tail"
+},
+{
+"index": 123,
+"action": "Swimming",
+"category": "Movement",
+"segment": "head"
+},
+{
+"index": 124,
+"action": "Swimming In Circles",
+"category": "Social",
+"segment": "tail"
+},
+{
+"index": 125,
+"action": "Swinging",
+"category": "Movement",
+"segment": "tail"
+},
+{
+"index": 126,
+"action": "Tail Swishing",
+"category": "General",
+"segment": "tail"
+},
+{
+"index": 127,
+"action": "Trapped",
+"category": "Prey",
+"segment": "tail"
+},
+{
+"index": 128,
+"action": "Turning Around",
+"category": "Movement",
+"segment": "middle"
+},
+{
+"index": 129,
+"action": "Undergoing Chrysalis",
+"category": "Life cycle",
+"segment": "tail"
+},
+{
+"index": 130,
+"action": "Unmounting",
+"category": "Movement",
+"segment": "tail"
+},
+{
+"index": 131,
+"action": "Unrolling",
+"category": "Movement",
+"segment": "tail"
+},
+{
+"index": 132,
+"action": "Urinating",
+"category": "Maintenance",
+"segment": "tail"
+},
+{
+"index": 133,
+"action": "Walking",
+"category": "Movement",
+"segment": "head"
+},
+{
+"index": 134,
+"action": "Walking On Water",
+"category": "Movement",
+"segment": "tail"
+},
+{
+"index": 135,
+"action": "Washing",
+"category": "Maintenance",
+"segment": "middle"
+},
+{
+"index": 136,
+"action": "Waving",
+"category": "Communication",
+"segment": "tail"
+},
+{
+"index": 137,
+"action": "Wrapping Itself Around Prey",
+"category": "Aggressive",
+"segment": "tail"
+},
+{
+"index": 138,
+"action": "Wrapping Prey",
+"category": "Aggressive",
+"segment": "tail"
+},
+{
+"index": 139,
+"action": "Yawning",
+"category": "Resting",
+"segment": "tail"
+}
+]

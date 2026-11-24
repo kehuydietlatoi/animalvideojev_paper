@@ -1,0 +1,21 @@
+{
+ "pool": 24003,
+ "n_val": 2400,
+ "cross_fitted_auc_pool_vs_test": 0.6601,
+ "testlike": {
+  "active_classes": 100,
+  "labels_per_clip": 2.334,
+  "from_old_val": 259,
+  "mean_testlike_score": 1.211,
+  "classes_lost_from_train": 0
+ },
+ "random": {
+  "active_classes": 113,
+  "labels_per_clip": 2.167,
+  "from_old_val": 255,
+  "mean_testlike_score": -0.379,
+  "classes_lost_from_train": 0
+ },
+ "test_mean_score": 0.147,
+ "pool_mean_score": -0.365
+}

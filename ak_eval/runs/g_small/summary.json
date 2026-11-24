@@ -1,0 +1,20 @@
+{
+  "custom": {
+    "grounding": {
+      "n": 94,
+      "R1@0.3": 50.0,
+      "R1@0.5": 31.914893617021278,
+      "R1@0.7": 18.085106382978726,
+      "mIoU": 36.237710984427096
+    },
+    "n": 94,
+    "checkpoint_id": "c423395c-4193-4295-bb59-64673acefb11",
+    "manifest_sha256": "2fba660e08c13892134d711431efe3b6a2df478c4216317b148d54c89386f2b7",
+    "grounding_context": 147456,
+    "qa_context": 262144,
+    "threshold": 0.25,
+    "max_frames": 2048,
+    "grounding_fps": 4.0,
+    "qa_fps": 2.0
+  }
+}

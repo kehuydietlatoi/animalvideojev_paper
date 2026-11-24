@@ -1,0 +1,8 @@
+seed 0  (zero-shot unseen floor 16.3)
+head                      all   seen unseen      H  best-ep
+u_A                      32.9   42.2   11.0   17.5  39
+u_nonorm_wide            37.1   48.4   10.2   16.9  30
+u_res_nonorm_wide        37.8   49.7    9.6   16.1  40
+u_hyb                    48.2   61.8   16.0   25.4  36
+u_linear                 42.2   59.2    2.1    4.0  40
+best open-vocab unseen mAP 16.0; continue rule (>= floor+3 = 19.3): FAIL

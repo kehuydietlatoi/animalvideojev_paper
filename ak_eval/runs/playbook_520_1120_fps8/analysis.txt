@@ -1,0 +1,26 @@
+reproducibility A@8fps vs step 9: max |diff| 0.0000, top-1 agreement 1.000
+
+n=600  test[520:1120]  (86% of clips < 10 s use 8 fps under "adapt8")
+
+arm            mAP  F1 top1  EM top1  F1 top2
+A 2fps      0.2835   0.1654   0.1067   0.2437
+R 2fps      0.2954   0.3061   0.1767   0.3167
+A 8fps      0.3088   0.1995   0.1200   0.2718
+R 8fps      0.3044   0.3303   0.1833   0.3387
+A adapt8    0.3123   0.1992   0.1200   0.2704
+R adapt8    0.2998   0.3313   0.1833   0.3380
+Qwen8B R         —            0.1700   0.3519   (own label count, F1 in top-2 column)
+
+paired differences (F1: 20k bootstrap, mAP: 1k bootstrap)
+  R adapt8 - R 2fps    F1top1 +0.0252 [+0.0079,+0.0428] SIG   F1top2 +0.0214 [+0.0084,+0.0347] SIG   mAP +0.0044 [-0.0051,+0.0415] ns   <- does 8 fps still help WITH the playbook?
+  R adapt8 - A adapt8  F1top1 +0.1320 [+0.0986,+0.1653] SIG   F1top2 +0.0677 [+0.0456,+0.0900] SIG   mAP -0.0125 [-0.0334,+0.0211] ns   <- does the playbook still help AT 8 fps?
+  R adapt8 - A 2fps    F1top1 +0.1659 [+0.1340,+0.1976] SIG   F1top2 +0.0944 [+0.0722,+0.1165] SIG   mAP +0.0163 [-0.0049,+0.0534] ns   <- both vs baseline
+  R adapt8 top2 - Qwen8B R   F1 -0.0139 [-0.0438,+0.0160] ns
+  R adapt8 top1 - Qwen8B R   F1 -0.0207 [-0.0549,+0.0130] ns   EM +0.0133 [-0.0167,+0.0433] ns
+
+F1 top1 by clip length:
+duration     n    A 2fps    R 2fps  A adapt8  R adapt8
+0-2s       149    0.1521    0.2438    0.2045    0.2477
+2-4s       166    0.1873    0.3112    0.2309    0.3585
+4-10s      201    0.1793    0.3183    0.2055    0.3517
+>=10s       84    0.1124    0.3768    0.1124    0.3768

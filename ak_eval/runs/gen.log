@@ -1,0 +1,82 @@
+12:52:00 gen val 0..600
+Traceback (most recent call last):
+  File "/home/dpham/Documents/donghungpham/videojev/ak_eval/gen_baseline.py", line 106, in <module>
+    cache = branch(copy.deepcopy(cache0), len(idx))
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/dpham/Documents/donghungpham/videojev/ak_eval/gen_baseline.py", line 48, in branch
+    layer.batch_repeat_interleave(n)
+  File "/home/dpham/anaconda3/envs/videojev/lib/python3.12/site-packages/transformers/cache_utils.py", line 181, in batch_repeat_interleave
+    self.values = self.values.repeat_interleave(repeats, dim=0)
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+torch.OutOfMemoryError: CUDA out of memory. Tried to allocate 1.19 GiB. GPU 0 has a total capacity of 47.35 GiB of which 145.00 MiB is free. Process 3234494 has 14.19 GiB memory in use. Including non-PyTorch memory, this process has 32.86 GiB memory in use. Of the allocated memory 32.10 GiB is allocated by PyTorch, and 263.32 MiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True to avoid fragmentation.  See documentation for Memory Management  (https://pytorch.org/docs/stable/notes/cuda.html#environment-variables)
+--- relaunch 12:54:09 after adaptive-chunk OOM fix
+12:54:09 gen val 0..600
+100/600
+200/600
+300/600
+400/600
+500/600
+600/600
+done
+16:22:54 gen test (all)
+100/6096
+200/6096
+300/6096
+400/6096
+500/6096
+600/6096
+700/6096
+800/6096
+900/6096
+1000/6096
+1100/6096
+1200/6096
+1300/6096
+1400/6096
+1500/6096
+1600/6096
+1700/6096
+1800/6096
+1900/6096
+2000/6096
+2100/6096
+2200/6096
+2300/6096
+2400/6096
+2500/6096
+2600/6096
+2700/6096
+2800/6096
+2900/6096
+3000/6096
+3100/6096
+3200/6096
+3300/6096
+3400/6096
+3500/6096
+3600/6096
+3700/6096
+3800/6096
+3900/6096
+4000/6096
+4100/6096
+4200/6096
+4300/6096
+4400/6096
+4500/6096
+4600/6096
+4700/6096
+4800/6096
+4900/6096
+5000/6096
+5100/6096
+5200/6096
+5300/6096
+5400/6096
+5500/6096
+5600/6096
+5700/6096
+5800/6096
+5900/6096
+6000/6096
+done

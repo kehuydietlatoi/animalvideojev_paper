@@ -1,0 +1,14 @@
+# Large / regenerable data
+ak_eval/cache/
+models/
+*.pt
+*.npy
+*.safetensors
+
+# Upstream VideoJev clone (github.com/MCG-NJU/VideoJev); not vendored
+VideoJev/
+
+# Tooling scratch
+__pycache__/
+*.pyc
+ak_eval/.archify/

@@ -1,0 +1,63 @@
+{
+ "n": 600,
+ "results": {
+  "gen Qwen3.5-4B, mean log-prob": {
+   "mAP": 0.2212,
+   "mAP_head": 0.3805,
+   "mAP_middle": 0.1654,
+   "mAP_tail": 0.1925,
+   "microAP": 0.0685,
+   "F1_top1": 0.1668,
+   "F1_top2": 0.181
+  },
+  "gen Qwen3.5-4B, sum log-prob": {
+   "mAP": 0.2212,
+   "mAP_head": 0.3805,
+   "mAP_middle": 0.1654,
+   "mAP_tail": 0.1925,
+   "microAP": 0.1229,
+   "F1_top1": 0.1845,
+   "F1_top2": 0.2188
+  },
+  "VideoJev zero-shot, order 0": {
+   "mAP": 0.2503,
+   "mAP_head": 0.4098,
+   "mAP_middle": 0.1825,
+   "mAP_tail": 0.2293,
+   "microAP": 0.1668,
+   "F1_top1": 0.227,
+   "F1_top2": 0.2513
+  },
+  "VideoJev zero-shot, 3 orders": {
+   "mAP": 0.2949,
+   "mAP_head": 0.4213,
+   "mAP_middle": 0.1991,
+   "mAP_tail": 0.3053,
+   "microAP": 0.1796,
+   "F1_top1": 0.2444,
+   "F1_top2": 0.2684
+  },
+  "fixed linear head": {
+   "mAP": 0.6993,
+   "mAP_head": 0.7278,
+   "mAP_middle": 0.6839,
+   "mAP_tail": 0.6977,
+   "microAP": 0.7058,
+   "F1_top1": 0.5011,
+   "F1_top2": 0.5247
+  },
+  "hybrid c_ep80": {
+   "mAP": 0.7399,
+   "mAP_head": 0.7704,
+   "mAP_middle": 0.7413,
+   "mAP_tail": 0.7266,
+   "microAP": 0.7621,
+   "F1_top1": 0.5138,
+   "F1_top2": 0.5518
+  }
+ },
+ "gen_time": {
+  "prefix": 1.4549016666666668,
+  "score": 0.97053
+ }
+}

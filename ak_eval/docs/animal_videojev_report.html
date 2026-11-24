@@ -1,0 +1,673 @@
+<title>Animal-VideoJev</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap">
+<style>
+/* Layout: one reading column (max 980px) with a sticky section index on wide screens; charts drawn from data in SVG. */
+:root {
+  --bg: #f5f7f6;
+  --surface: #ffffff;
+  --ink: #16201c;
+  --muted: #5b6863;
+  --line: #d9e0dd;
+  --accent: #0b6e63;      /* VideoJev / ours */
+  --accent-soft: #d9efeb;
+  --second: #b0631a;      /* comparison series: generative / micro-AP / test */
+  --second-soft: #f6e6d6;
+  --good: #1f7a3a; --good-soft: #dcefe1;
+  --warn: #9a6a00; --warn-soft: #f6ecd0;
+  --bad: #a8322d;  --bad-soft: #f5dddb;
+  --f-display: "Schibsted Grotesk", "Helvetica Neue", Arial, sans-serif;
+  --f-body: "Inter", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --f-mono: "JetBrains Mono", ui-monospace, "SFMono-Regular", Menlo, monospace;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #0f1513; --surface: #161e1b; --ink: #e6ece9; --muted: #9aa8a2; --line: #2a3531;
+  --accent: #4cc2b2; --accent-soft: #173a35; --second: #e59a52; --second-soft: #3b2a1a;
+  --good: #6cc98a; --good-soft: #1c3424; --warn: #e0b84f; --warn-soft: #3a311a; --bad: #ec7d76; --bad-soft: #3d2120;
+  color-scheme: dark } }
+:root[data-theme="dark"] {
+  --bg: #0f1513; --surface: #161e1b; --ink: #e6ece9; --muted: #9aa8a2; --line: #2a3531;
+  --accent: #4cc2b2; --accent-soft: #173a35; --second: #e59a52; --second-soft: #3b2a1a;
+  --good: #6cc98a; --good-soft: #1c3424; --warn: #e0b84f; --warn-soft: #3a311a; --bad: #ec7d76; --bad-soft: #3d2120;
+  color-scheme: dark }
+
+body { background: var(--bg); color: var(--ink); font: 15px/1.6 var(--f-body);
+  padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px)); }
+.wrap { max-width: 1180px; margin: 0 auto; display: grid; grid-template-columns: 200px minmax(0, 1fr); gap: 48px; padding-block: 40px 64px; }
+nav.toc { position: sticky; top: calc(env(safe-area-inset-top, 0px) + 24px); align-self: start; font-size: 13px; }
+nav.toc p { font: 600 11px/1 var(--f-display); letter-spacing: .08em; text-transform: uppercase; color: var(--muted); margin: 0 0 12px; }
+nav.toc a { display: block; color: var(--muted); text-decoration: none; padding: 5px 0 5px 12px; border-left: 2px solid var(--line); }
+nav.toc a:hover, nav.toc a:focus-visible { color: var(--accent); border-left-color: var(--accent); outline: none; }
+main { min-width: 0; max-width: 900px; }
+@media (max-width: 900px) { .wrap { grid-template-columns: minmax(0, 1fr); gap: 0; padding-block: 24px 48px; } nav.toc { display: none; } }
+
+h1, h2, h3 { font-family: var(--f-display); text-wrap: balance; line-height: 1.2; margin: 0; }
+h1 { font-size: clamp(30px, 5vw, 44px); font-weight: 700; letter-spacing: -.01em; }
+h2 { font-size: 24px; font-weight: 600; margin-bottom: 6px; }
+h3 { font-size: 16px; font-weight: 600; margin: 22px 0 8px; }
+p { margin: 0 0 12px; max-width: 68ch; }
+.eyebrow { font: 600 11px/1 var(--f-display); letter-spacing: .1em; text-transform: uppercase; color: var(--accent); margin-bottom: 10px; }
+.lede { font-size: 17px; color: var(--ink); max-width: 64ch; margin-top: 14px; }
+.sub { color: var(--muted); font-size: 14px; margin-bottom: 18px; }
+code, .mono { font-family: var(--f-mono); font-size: .86em; }
+code { background: var(--accent-soft); padding: 1px 5px; border-radius: 4px; }
+section { padding-top: 44px; margin-top: 44px; border-top: 1px solid var(--line); scroll-margin-top: 16px; }
+a { color: var(--accent); }
+
+.status { display: inline-flex; align-items: center; gap: 8px; margin-top: 16px; font-size: 13px; color: var(--warn);
+  background: var(--warn-soft); padding: 5px 12px; border-radius: 999px; }
+.status::before { content: ""; width: 8px; height: 8px; border-radius: 50%; background: var(--warn); }
+.meta { color: var(--muted); font-size: 13px; margin-top: 10px; }
+
+.figures { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 12px; margin-top: 28px; }
+.fig { background: var(--surface); border: 1px solid var(--line); border-radius: 10px; padding: 14px 16px; min-width: 0; }
+.fig .v { font: 600 26px/1.1 var(--f-display); font-variant-numeric: tabular-nums; }
+.fig .v small { font-size: 14px; color: var(--muted); font-weight: 500; }
+.fig .k { font-size: 12.5px; color: var(--muted); margin-top: 6px; line-height: 1.4; }
+.fig.hl .v { color: var(--accent); }
+@media (max-width: 720px) { .figures { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+
+.panel { background: var(--surface); border: 1px solid var(--line); border-radius: 10px; padding: 18px 20px; margin: 16px 0; min-width: 0; }
+.panel .cap { font-size: 12.5px; color: var(--muted); margin: 10px 0 0; }
+.scroll { overflow-x: auto; }
+svg { display: block; max-width: 100%; height: auto; }
+svg text { font-family: var(--f-body); fill: var(--ink); }
+svg .lbl { font-size: 12px; } svg .val { font-size: 11px; font-family: var(--f-mono); fill: var(--muted); }
+
+.diagram { overflow-x: auto; }
+.diagram svg { min-width: 680px; width: 100%; }
+.dg .box { fill: var(--surface); stroke: var(--line); stroke-width: 1.2; }
+.dg .frozen { fill: var(--bg); stroke: var(--muted); stroke-width: 1.2; stroke-dasharray: 5 4; }
+.dg .train { fill: var(--accent-soft); stroke: var(--accent); stroke-width: 1.6; }
+.dg .lora { fill: var(--second-soft); stroke: var(--second); stroke-width: 1.4; }
+.dg .layer { fill: var(--surface); stroke: var(--line); }
+.dg .t { font: 600 13.5px var(--f-display); fill: var(--ink); }
+.dg .s { font: 12px var(--f-body); fill: var(--muted); }
+.dg .m { font: 11.5px var(--f-mono); fill: var(--ink); }
+.dg .ma { font: 11.5px var(--f-mono); fill: var(--accent); }
+.dg .mo { font: 11.5px var(--f-mono); fill: var(--second); }
+.dg .edge { stroke: var(--muted); stroke-width: 1.5; fill: none; }
+.dg .edge.hot { stroke: var(--accent); stroke-width: 2; }
+.dg .edge.grad { stroke: var(--second); stroke-dasharray: 4 4; }
+.dg .ah { fill: var(--muted); } .dg .ah.hot { fill: var(--accent); } .dg .ah.grad { fill: var(--second); }
+.dg .el { font: 11.5px var(--f-body); fill: var(--muted); }
+.dg .bracket { stroke: var(--muted); stroke-width: 1; fill: none; stroke-dasharray: 2 3; }
+.dg .sum { fill: var(--surface); stroke: var(--accent); stroke-width: 1.6; }
+.legend .dash::before { background: transparent; border: 1.5px dashed var(--muted); width: 8px; height: 8px; }
+svg .axis { stroke: var(--line); } svg .tick { font-size: 10.5px; fill: var(--muted); font-family: var(--f-mono); }
+.legend { display: flex; flex-wrap: wrap; gap: 16px; font-size: 12.5px; color: var(--muted); margin-bottom: 8px; }
+.legend span::before { content: ""; display: inline-block; width: 10px; height: 10px; border-radius: 2px; margin-right: 6px; vertical-align: -1px; background: var(--c); }
+
+table { border-collapse: collapse; width: 100%; font-size: 14px; }
+th, td { text-align: left; padding: 9px 10px; border-bottom: 1px solid var(--line); vertical-align: top; }
+th { font: 600 11.5px/1.3 var(--f-display); letter-spacing: .05em; text-transform: uppercase; color: var(--muted); }
+td.n, th.n { text-align: right; font-variant-numeric: tabular-nums; font-family: var(--f-mono); font-size: 13px; white-space: nowrap; }
+tr.ours td { background: var(--accent-soft); }
+tr:last-child td { border-bottom: 0; }
+
+.chip { display: inline-block; font-size: 12px; font-weight: 600; padding: 2px 9px; border-radius: 999px; white-space: nowrap; }
+.chip.good { color: var(--good); background: var(--good-soft); }
+.chip.warn { color: var(--warn); background: var(--warn-soft); }
+.chip.bad { color: var(--bad); background: var(--bad-soft); }
+.chip.wait { color: var(--muted); background: var(--bg); border: 1px dashed var(--line); }
+
+.qs { display: grid; gap: 12px; margin-top: 16px; }
+.q { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 6px 16px; background: var(--surface); border: 1px solid var(--line); border-radius: 10px; padding: 14px 18px; }
+.q h3 { margin: 0; font-size: 15.5px; }
+.q p { grid-column: 1 / -1; margin: 0; color: var(--muted); font-size: 14px; }
+
+.seq { display: flex; flex-wrap: wrap; gap: 6px; font-family: var(--f-mono); font-size: 12px; margin: 6px 0 4px; }
+.seq span { padding: 6px 9px; border-radius: 6px; border: 1px solid var(--line); background: var(--bg); white-space: nowrap; }
+.seq .v { background: var(--second-soft); border-color: transparent; }
+.seq .o { background: var(--accent-soft); border-color: transparent; color: var(--accent); font-weight: 500; }
+.seq .d { background: var(--accent); color: var(--surface); border-color: transparent; font-weight: 500; }
+.two { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; }
+.two > div { min-width: 0; }
+@media (max-width: 720px) { .two { grid-template-columns: minmax(0, 1fr); } }
+.how h3 { margin-top: 0; }
+.how p { font-size: 14px; color: var(--muted); }
+.how .cost { font: 500 13px/1.4 var(--f-mono); color: var(--ink); }
+
+ol.timeline { list-style: none; padding: 0; margin: 16px 0 0; display: grid; gap: 0; }
+ol.timeline li { display: grid; grid-template-columns: 92px minmax(0, 1fr); gap: 16px; padding: 10px 0; border-bottom: 1px dashed var(--line); }
+ol.timeline li:last-child { border-bottom: 0; }
+ol.timeline time { font: 500 12px/1.6 var(--f-mono); color: var(--muted); }
+ol.timeline b { font-weight: 600; }
+ol.timeline span { color: var(--muted); font-size: 14px; }
+
+.note { border-radius: 10px; padding: 14px 18px; margin: 16px 0; font-size: 14px; }
+.note.warn { background: var(--warn-soft); }
+.note.wait { background: var(--accent-soft); }
+.note b { display: block; font-family: var(--f-display); margin-bottom: 4px; }
+.note p { margin: 0; }
+ul.plain { margin: 8px 0 0; padding-left: 20px; } ul.plain li { margin: 4px 0; max-width: 68ch; }
+.todo { list-style: none; padding: 0; margin: 12px 0 0; display: grid; gap: 8px; }
+.todo li { display: grid; grid-template-columns: 18px minmax(0, 1fr); gap: 10px; align-items: start; background: var(--surface); border: 1px solid var(--line); border-radius: 8px; padding: 10px 14px; font-size: 14px; }
+.todo li::before { content: ""; width: 14px; height: 14px; margin-top: 3px; border: 1.5px solid var(--muted); border-radius: 3px; }
+.todo li.opt { color: var(--muted); }
+footer { margin-top: 56px; padding-top: 20px; border-top: 1px solid var(--line); font-size: 13px; color: var(--muted); }
+footer ul { padding-left: 18px; margin: 8px 0; }
+@media (prefers-reduced-motion: no-preference) { nav.toc a { transition: color .15s, border-color .15s; } }
+</style>
+
+<div class="wrap">
+<nav class="toc" aria-label="Sections">
+  <p>Contents</p>
+  <a href="#idea">The idea</a>
+  <a href="#arch">Architecture</a>
+  <a href="#questions">Research questions</a>
+  <a href="#method">Method</a>
+  <a href="#head">Retrained head</a>
+  <a href="#results">Animal Kingdom results</a>
+  <a href="#gap">Val vs test</a>
+  <a href="#lora">LoRA B</a>
+  <a href="#mammalnet">MammalNet</a>
+  <a href="#negative">What failed</a>
+  <a href="#next">Next steps</a>
+</nav>
+
+<main>
+<header>
+  <div class="eyebrow">Research log · animal behaviour recognition</div>
+  <h1>Animal-VideoJev</h1>
+  <p class="lede">Can a video LLM that <em>scores</em> answers, instead of writing them, recognise what animals are doing? On Animal Kingdom, a small head trained on frozen VideoJev-4B features reaches <b>51.5 per-class mAP</b> on the official test set, up from 21.6 zero-shot. Adapting the language model with LoRA adds another 5.2 points on val.</p>
+  <div class="status">LoRA B test run in progress · expected around 01:00 on 23 Nov</div>
+  <div class="meta">Status as of 22 Nov 2026, 22:40 · one RTX 6000 Ada (48 GB) · full log in <code>ak_eval/FINDINGS.md</code> (steps 1–30)</div>
+
+  <div class="figures">
+    <div class="fig"><div class="v">21.6</div><div class="k">Zero-shot VideoJev-4B, test per-class mAP</div></div>
+    <div class="fig hl"><div class="v">51.5 <small>± 0.2</small></div><div class="k">Hybrid head on frozen features, test (3 seeds)</div></div>
+    <div class="fig hl"><div class="v">69.5 <small>val</small></div><div class="k">LoRA B after 1 epoch, vs 64.3 for the hybrid head</div></div>
+    <div class="fig"><div class="v">≈ tie</div><div class="k">Scoring vs generating on MammalNet, zero-shot</div></div>
+  </div>
+</header>
+
+<section id="idea">
+  <div class="eyebrow">Where it comes from</div>
+  <h2>A video LLM that scores candidates</h2>
+  <p class="sub">VideoJev (MCG-NJU, arXiv 2610.18615) is built on Qwen3.5-4B. It drops the language model's text output and adds a small scorer.</p>
+  <p>VideoJev reads the video, a question, and a list of candidate answers in one pass. Each candidate ends with an <code>&lt;|option_end|&gt;</code> token, and the list ends with <code>&lt;|decide|&gt;</code>. The scorer projects both hidden states to 512 dimensions and scores each candidate with a cosine similarity times 10, plus one bias.</p>
+  <div class="panel">
+    <div class="seq" aria-label="Input layout">
+      <span class="v">video tokens</span><span>question</span>
+      <span>drinking.</span><span class="o">&lt;|option_end|&gt;</span>
+      <span>eating.</span><span class="o">&lt;|option_end|&gt;</span>
+      <span>… 138 more names</span><span class="o">&lt;|option_end|&gt;</span>
+      <span class="d">&lt;|decide|&gt;</span>
+    </div>
+    <p class="cap">Our input for Animal Kingdom: the 140 behaviour names are the candidates, in a random order per clip. One forward pass gives 140 scores.</p>
+  </div>
+  <p>VideoJev was trained on temporal grounding and video multiple-choice questions. It saw no animal data, and the paper never tests action recognition. Animal Kingdom (CVPR 2022) asks which of 140 behaviours appear in a short clip, often several at once, and is scored with per-class mAP.</p>
+  <div class="two">
+    <div class="panel how">
+      <h3>Generating (the usual way)</h3>
+      <p>Ask Qwen3.5-4B the question, then measure how likely it finds each behaviour name as its answer.</p>
+      <div class="cost">1 video prefix + 140 name continuations</div>
+    </div>
+    <div class="panel how">
+      <h3>Scoring (VideoJev)</h3>
+      <p>Put all names in the prompt and read one score per name from the scorer. A trained head can be swapped or retrained cheaply.</p>
+      <div class="cost">1 forward pass for all 140 names</div>
+    </div>
+  </div>
+</section>
+
+
+<section id="arch">
+  <div class="eyebrow">Model architecture</div>
+  <h2>Our VideoJev setup, end to end</h2>
+  <p class="sub">VideoJev-4B as we use it on Animal Kingdom. Grey dashed parts stay frozen; green parts are trained by us; orange is added only in LoRA B.</p>
+  <div class="panel diagram">
+    <div class="legend"><span class="dash" style="--c: transparent">Frozen</span><span style="--c: var(--accent)">Trained by us (all head runs)</span><span style="--c: var(--second)">Trained in LoRA B only</span></div>
+    <svg class="dg" viewBox="0 0 900 430" role="img" aria-label="VideoJev architecture: video and prompt go through a frozen vision encoder and the Qwen3.5-4B language model; the last-layer option and decide states feed the trained scorer head, which outputs 140 scores">
+      <defs>
+        <marker id="a1" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="ah"/></marker>
+        <marker id="a1h" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="ah hot"/></marker>
+      </defs>
+      <!-- inputs -->
+      <rect class="box" x="16" y="34" width="168" height="66" rx="8"/>
+      <text class="t" x="30" y="60">Video clip</text>
+      <text class="s" x="30" y="80">8 or 4 fps by length</text>
+      <rect class="box" x="16" y="214" width="168" height="150" rx="8"/>
+      <text class="t" x="30" y="240">Text prompt</text>
+      <text class="s" x="30" y="262">Question</text>
+      <text class="m" x="30" y="284">name 1 &lt;|option_end|&gt;</text>
+      <text class="m" x="30" y="304">name 2 &lt;|option_end|&gt;</text>
+      <text class="s" x="30" y="324">… 140 names, shuffled</text>
+      <text class="ma" x="30" y="346">&lt;|decide|&gt;</text>
+      <!-- vision encoder -->
+      <rect class="frozen" x="230" y="26" width="176" height="82" rx="8"/>
+      <text class="t" x="244" y="52">Vision encoder</text>
+      <text class="s" x="244" y="72">Qwen3.5 ViT, 24 layers</text>
+      <text class="s" x="244" y="91">2 frames → 1 token group</text>
+      <path class="edge" d="M184 67 H226" marker-end="url(#a1)"/>
+      <!-- language model -->
+      <rect class="frozen" x="452" y="26" width="214" height="378" rx="10"/>
+      <text class="t" x="466" y="52">Language model</text>
+      <text class="s" x="466" y="72">Qwen3.5-4B, 32 layers, BF16</text>
+      <rect class="layer" x="468" y="88" width="182" height="40" rx="5"/>
+      <text class="m" x="480" y="112">Layers 1–31</text>
+      <text class="s" x="480" y="146">3 linear-attention layers,</text>
+      <text class="s" x="480" y="162">then 1 full-attention layer,</text>
+      <text class="s" x="480" y="178">repeated (24 + 8 in total)</text>
+      <rect class="layer" x="468" y="194" width="182" height="40" rx="5"/>
+      <text class="m" x="480" y="212">Layer 32</text>
+      <text class="s" x="480" y="227">attention only, no MLP</text>
+      <text class="s" x="480" y="258">Text output head removed:</text>
+      <text class="s" x="480" y="274">the model never writes text</text>
+      <rect class="lora" x="468" y="300" width="182" height="88" rx="6"/>
+      <text class="t" x="480" y="322" style="fill: var(--second)">LoRA B adapters</text>
+      <text class="s" x="480" y="342">rank 16 on attention + MLP</text>
+      <text class="s" x="480" y="358">of every layer</text>
+      <text class="mo" x="480" y="376">+29.9M params</text>
+      <path class="edge" d="M406 67 H448" marker-end="url(#a1)"/>
+      <text class="el" x="429" y="56" text-anchor="middle" style="font-size:10.5px">video</text>
+      <text class="el" x="429" y="86" text-anchor="middle" style="font-size:10.5px">tokens</text>
+      <path class="edge" d="M184 289 H448" marker-end="url(#a1)"/>
+      <text class="el" x="300" y="280">text tokens, one sequence</text>
+      <!-- states -->
+      <rect class="box" x="712" y="40" width="172" height="64" rx="8"/>
+      <text class="t" x="726" y="64">140 option states</text>
+      <text class="m" x="726" y="86">2,560-d each</text>
+      <rect class="box" x="712" y="128" width="172" height="58" rx="8"/>
+      <text class="t" x="726" y="152">1 decide state</text>
+      <text class="m" x="726" y="172">2,560-d</text>
+      <path class="edge" d="M666 72 H708" marker-end="url(#a1)"/>
+      <path class="edge" d="M666 157 H708" marker-end="url(#a1)"/>
+      <path class="bracket" d="M700 30 H894 V196 H700"/>
+      <text class="el" x="712" y="214">cached once for head-only runs</text>
+      <!-- head + output -->
+      <rect class="train" x="712" y="246" width="172" height="62" rx="8"/>
+      <text class="t" x="726" y="271">Scorer head</text>
+      <text class="s" x="726" y="291">hybrid, 3.0M params</text>
+      <path class="edge hot" d="M798 222 V242" marker-end="url(#a1h)"/>
+      <rect class="box" x="712" y="336" width="172" height="62" rx="8"/>
+      <text class="t" x="726" y="361">140 scores</text>
+      <text class="s" x="726" y="381">sigmoid → multi-label</text>
+      <path class="edge hot" d="M798 308 V332" marker-end="url(#a1h)"/>
+    </svg>
+    <p class="cap">One forward pass per clip and name order. The states at each <code>&lt;|option_end|&gt;</code> and at <code>&lt;|decide|&gt;</code> are all the head needs, which is why head-only training can run from a cache.</p>
+  </div>
+</section>
+<section id="questions">
+  <div class="eyebrow">What we set out to show</div>
+  <h2>Three research questions</h2>
+  <p class="sub">From the project handoff (18–19 Nov). Status is today's evidence, with the dataset each claim rests on.</p>
+  <div class="qs">
+    <div class="q"><h3>1. Does scoring beat generating on the same backbone?</h3><span class="chip warn">Holds on one dataset</span>
+      <p>Yes on Animal Kingdom: +4.9 mAP and 1.8× faster. On MammalNet the two tie, and the generative model is slightly ahead.</p></div>
+    <div class="q"><h3>2. Where should we adapt the model?</h3><span class="chip good">Head: large gain · LoRA: pending test</span>
+      <p>Training only a head lifts test mAP from 21.6 to 51.5. LoRA on the language model adds 5.2 on val; the test run decides.</p></div>
+    <div class="q"><h3>3. Can it score behaviours it never trained on?</h3><span class="chip bad">Failed so far</span>
+      <p>Trained heads forget how to score unseen names. Unseen mAP ends at 16.0, below the 16.3 zero-shot floor.</p></div>
+  </div>
+</section>
+
+<section id="method">
+  <div class="eyebrow">How we tested it</div>
+  <h2>Method</h2>
+  <p class="sub">Choices are made on a validation split. The official test split is used once per final model, and every test look is logged.</p>
+  <div class="panel">
+    <div class="legend"><span style="--c: var(--accent)">Train 19,170 clips</span><span style="--c: var(--accent-soft)">Val 2,417 (from train)</span><span style="--c: var(--second)">Official test 6,096</span></div>
+    <div id="splits"></div>
+    <p class="cap">Val is 10% of the official train split, stratified so that every class with at least 5 clips has a val positive.</p>
+  </div>
+  <h3>Rules we kept</h3>
+  <ul class="plain">
+    <li>Raw Animal Kingdom behaviour names, never edited.</li>
+    <li>Frame rate chosen on val: 8 fps for clips under 10 s, else 4 fps.</li>
+    <li>Name order matters (top-1 agrees on only 49.6% of clips across orders), so scores average 3 random orders.</li>
+    <li>Frozen-model states are cached once, so each head trains in about 2 minutes. Cached scores match the live model exactly.</li>
+    <li>Main metric: per-class mAP (official). Micro-AP is also reported, because the MSQNet line of work reports micro-AP as "mAP".</li>
+    <li>Differences are tested with a paired bootstrap over clips (1,000 resamples, 95% interval).</li>
+  </ul>
+  <h3>What was trained</h3>
+  <div class="panel scroll">
+    <table>
+      <thead><tr><th>Version</th><th>What trains</th><th class="n">Parameters</th><th class="n">Time</th></tr></thead>
+      <tbody>
+        <tr><td>Zero-shot</td><td>Nothing</td><td class="n">0</td><td class="n">—</td></tr>
+        <tr><td>A: Jev head</td><td>The cosine scorer only (open-vocabulary)</td><td class="n">2.6M</td><td class="n">~2 min</td></tr>
+        <tr><td>Linear head</td><td>One weight vector per class on the decide state</td><td class="n">0.36M</td><td class="n">~2 min</td></tr>
+        <tr class="ours"><td>Hybrid head</td><td>Cosine scorer + per-class linear part</td><td class="n">3.0M</td><td class="n">~2 min</td></tr>
+        <tr class="ours"><td>LoRA B</td><td>Hybrid head + rank-16 LoRA in the language model</td><td class="n">+29.9M</td><td class="n">15 h</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <h3>How the project moved</h3>
+  <ol class="timeline">
+    <li><time>18–19 Nov</time><div><b>Idea and plan.</b> <span>Handoff, scope set to one GPU and head-only training.</span></div></li>
+    <li><time>19 Nov</time><div><b>Splits, frame rate, feature caches.</b> <span>Train 21,586 clips cached with 1 name order, val and test with 3.</span></div></li>
+    <li><time>20 Nov</time><div><b>Head experiments on val.</b> <span>About 60 runs. The hybrid head wins. Unseen-behaviour test fails; closed-set framing chosen.</span></div></li>
+    <li><time>20 Nov</time><div><b>Official test, once.</b> <span>All heads plus the generative baseline and speed.</span></div></li>
+    <li><time>20 Nov</time><div><b>Why val overestimates test.</b> <span>Dataset shift found; test-like val tried and not adopted.</span></div></li>
+    <li><time>21–22 Nov</time><div><b>MammalNet zero-shot.</b> <span>70 GB subset, 695 test clips.</span></div></li>
+    <li><time>22 Nov</time><div><b>LoRA B.</b> <span>One epoch trained; test run in progress.</span></div></li>
+  </ol>
+</section>
+
+
+<section id="head">
+  <div class="eyebrow">The retrained head</div>
+  <h2>How the hybrid head scores each behaviour</h2>
+  <p class="sub">The head we retrain on Animal Kingdom. It adds a per-behaviour linear part to VideoJev's own cosine scorer.</p>
+  <div class="panel diagram">
+    <svg class="dg" viewBox="0 0 900 380" role="img" aria-label="Hybrid head: the decide state feeds a per-class linear score and a 512-d query; each option state gives a 512-d key; cosine times 10 plus bias, plus the linear score, gives the logit for that behaviour, trained with sigmoid and binary cross-entropy">
+      <defs>
+        <marker id="a2" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="ah"/></marker>
+        <marker id="a2h" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="ah hot"/></marker>
+        <marker id="a2g" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="ah grad"/></marker>
+      </defs>
+      <!-- inputs -->
+      <rect class="box" x="16" y="100" width="160" height="60" rx="8"/>
+      <text class="t" x="30" y="125">Decide state d</text>
+      <text class="s" x="30" y="145">the whole clip + list</text>
+      <rect class="box" x="16" y="236" width="160" height="60" rx="8"/>
+      <text class="t" x="30" y="261">Option state o_c</text>
+      <text class="s" x="30" y="281">one per behaviour c</text>
+      <!-- linear part -->
+      <rect class="train" x="232" y="20" width="200" height="62" rx="8"/>
+      <text class="t" x="246" y="45">Linear part</text>
+      <text class="ma" x="246" y="66">w_c · d + b_c</text>
+      <!-- jev part -->
+      <rect class="train" x="232" y="112" width="200" height="62" rx="8"/>
+      <text class="t" x="246" y="137">Query, 512-d</text>
+      <text class="ma" x="246" y="158">q = norm(W_q d)</text>
+      <rect class="train" x="232" y="236" width="200" height="62" rx="8"/>
+      <text class="t" x="246" y="261">Key, 512-d</text>
+      <text class="ma" x="246" y="282">k_c = norm(W_k o_c)</text>
+      <path class="edge" d="M176 122 C204 122 204 51 228 51" marker-end="url(#a2)"/>
+      <path class="edge" d="M176 136 H228" marker-end="url(#a2)"/>
+      <path class="edge" d="M176 266 H228" marker-end="url(#a2)"/>
+      <rect class="train" x="486" y="170" width="190" height="66" rx="8"/>
+      <text class="t" x="500" y="195">Jev score</text>
+      <text class="ma" x="500" y="217">10 · cos(q, k_c) + b</text>
+      <path class="edge" d="M432 143 C460 143 460 196 482 196" marker-end="url(#a2)"/>
+      <path class="edge" d="M432 267 C460 267 460 212 482 212" marker-end="url(#a2)"/>
+      <!-- sum -->
+      <circle class="sum" cx="724" cy="120" r="20"/>
+      <text class="t" x="724" y="125" text-anchor="middle">+</text>
+      <path class="edge" d="M432 51 C640 51 700 70 714 100" marker-end="url(#a2)"/>
+      <path class="edge" d="M676 203 C704 203 716 170 720 142" marker-end="url(#a2)"/>
+      <rect class="box" x="772" y="88" width="116" height="64" rx="8"/>
+      <text class="t" x="786" y="112">Logit s_c</text>
+      <text class="s" x="786" y="132">× 140 behaviours</text>
+      <path class="edge hot" d="M744 120 H768" marker-end="url(#a2h)"/>
+      <rect class="box" x="772" y="190" width="116" height="80" rx="8"/>
+      <text class="t" x="786" y="214">Loss</text>
+      <text class="s" x="786" y="234">sigmoid + BCE,</text>
+      <text class="s" x="786" y="252">summed over 140</text>
+      <path class="edge hot" d="M830 152 V186" marker-end="url(#a2h)"/>
+      <!-- gradient back -->
+      <path class="edge grad" d="M830 270 V340 H332 V302" marker-end="url(#a2g)"/>
+      <text class="el" x="580" y="333" text-anchor="middle" style="fill: var(--second)">gradients update W_q, W_k, b, w_c, b_c (LoRA B: also the LoRA adapters)</text>
+    </svg>
+  </div>
+  <div class="two">
+    <div class="panel">
+      <h3 style="margin-top:0">Two parts, two jobs</h3>
+      <ul class="plain">
+        <li><b>Jev score</b>: compares the clip with the name's own state. It can score any behaviour name, including unseen ones.</li>
+        <li><b>Linear part</b>: one 2,560-weight vector per behaviour. It gives frequent and rare classes their own capacity, which the shared scorer lacks.</li>
+        <li>Alone, the Jev head reaches 35.1 test mAP and the linear head 47.8. Together: 51.5.</li>
+      </ul>
+    </div>
+    <div class="panel">
+      <h3 style="margin-top:0">How it is trained</h3>
+      <ul class="plain">
+        <li><b>Start:</b> <code>W_q</code>, <code>W_k</code> and <code>b</code> come from VideoJev; the linear part starts at zero. At step 0 the head equals zero-shot VideoJev.</li>
+        <li><b>Head only:</b> BCE, AdamW lr 1e-3, weight decay 0.01, 80 epochs, batch 64, on cached states. About 2 minutes per run.</li>
+        <li><b>LoRA B:</b> the same head and loss, run live through the model, so gradients also reach the LoRA adapters. Lr 1e-4, 16 clips per step, 1 epoch.</li>
+      </ul>
+    </div>
+  </div>
+</section>
+<section id="results">
+  <div class="eyebrow">Main result</div>
+  <h2>Animal Kingdom official test</h2>
+  <p class="sub">6,096 test clips, 127 behaviours present. 3 name orders averaged, except the generative baseline (1 order).</p>
+  <div class="panel">
+    <div class="legend"><span style="--c: var(--accent)">Per-class mAP (official)</span><span style="--c: var(--second)">Micro-AP</span></div>
+    <div id="akchart"></div>
+    <p class="cap">Published supervised results are 73–82 micro-AP (MSQNet 73.1 to ARTEMIS2 82.4; self-reported, fully trained). The shaded band marks that range on the micro-AP scale.</p>
+  </div>
+  <div class="panel scroll">
+    <table>
+      <thead><tr><th>Test, per-class mAP</th><th class="n">All</th><th class="n">Head</th><th class="n">Mid</th><th class="n">Tail</th></tr></thead>
+      <tbody>
+        <tr><td>Zero-shot VideoJev</td><td class="n">21.6</td><td class="n">43.4</td><td class="n">13.5</td><td class="n">20.0</td></tr>
+        <tr><td>A: Jev head</td><td class="n">35.1</td><td class="n">64.0</td><td class="n">44.2</td><td class="n">25.8</td></tr>
+        <tr><td>Linear head</td><td class="n">47.8</td><td class="n">64.9</td><td class="n">53.5</td><td class="n">42.2</td></tr>
+        <tr class="ours"><td>Hybrid head (seed 0)</td><td class="n">51.4</td><td class="n">69.5</td><td class="n">58.3</td><td class="n">45.2</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <ul class="plain">
+    <li>The hybrid head beats the linear head by <b>3.6</b> per-class mAP (95% interval 2.1 to 5.0), consistent across 3 seeds.</li>
+    <li>Zero-shot VideoJev beats its own backbone used generatively by <b>4.9</b> (interval 3.4 to 6.2), at 0.70 vs 1.28 s per clip.</li>
+  </ul>
+</section>
+
+<section id="gap">
+  <div class="eyebrow">A caveat we checked</div>
+  <h2>Val overestimates the trained heads</h2>
+  <p class="sub">Each trained head loses 5 to 13 per-class mAP from val to test. Zero-shot does not move.</p>
+  <div class="panel">
+    <div class="legend"><span style="--c: var(--accent)">Val</span><span style="--c: var(--second)">Test</span></div>
+    <div id="gapchart"></div>
+  </div>
+  <p>A probe that tells train clips from val clips scores at chance (AUC 0.50). The same probe tells train from test clips (AUC 0.63), so test is a shifted distribution. Nearest-neighbour label transfer shows the same drop (54.0 val vs 40.9 test). Species novelty is ruled out.</p>
+  <p>A val split picked to look like test shrank the gap only from 11 to 9 points and cost 2–3 test mAP, so we kept the original val. Val still ranks models correctly; only test numbers are quoted as results.</p>
+</section>
+
+<section id="lora">
+  <div class="eyebrow">Adapting the language model</div>
+  <h2>LoRA B: one epoch</h2>
+  <p class="sub">Rank-16 LoRA on attention and MLP layers, trained jointly with the hybrid head. Vision encoder frozen. A fresh random name order for every clip.</p>
+  <div class="two">
+    <div class="panel">
+      <div class="legend"><span style="--c: var(--accent)">Val per-class mAP, 1 name order</span></div>
+      <div id="lorachart"></div>
+      <p class="cap">The starting point equals the frozen hybrid head exactly (58.6), which checks the setup. Still rising at the end of the epoch.</p>
+    </div>
+    <div class="panel scroll">
+      <table>
+        <thead><tr><th>Val, 3 orders</th><th class="n">Hybrid (seed 0)</th><th class="n">LoRA B</th></tr></thead>
+        <tbody>
+          <tr><td>Per-class mAP</td><td class="n">64.2</td><td class="n"><b>69.5</b></td></tr>
+          <tr><td>Head classes</td><td class="n">76.8</td><td class="n">83.6</td></tr>
+          <tr><td>Mid classes</td><td class="n">66.9</td><td class="n">73.5</td></tr>
+          <tr><td>Tail classes</td><td class="n">60.2</td><td class="n">64.7</td></tr>
+          <tr><td>Micro-AP</td><td class="n">74.9</td><td class="n"><b>81.8</b></td></tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+  <p>LoRA B barely depends on name order. Averaging 3 orders adds 5.7 points to the frozen head but only 1.5 to LoRA B. A single pass of LoRA B (68.0) beats three averaged passes of the frozen head (64.3).</p>
+  <div class="note wait"><b>Test result pending</b><p>Scoring the 6,096 test clips with 3 orders takes about 4 hours (started 20:49). With the usual val-to-test drop, about 56–58 test mAP would match the val gain. It counts as a gain only if its bootstrap interval against 51.5 excludes zero.</p></div>
+</section>
+
+<section id="mammalnet">
+  <div class="eyebrow">A second dataset</div>
+  <h2>MammalNet: scoring vs generating, zero-shot</h2>
+  <p class="sub">12 everyday behaviours, one label per clip, long videos. 695 test clips from a 70 GB download; 666 scored by both models.</p>
+  <div class="panel scroll">
+    <table>
+      <thead><tr><th>Zero-shot</th><th class="n">Animal Kingdom</th><th class="n">MammalNet</th></tr></thead>
+      <tbody>
+        <tr><td>VideoJev-4B</td><td class="n">19.9 mAP</td><td class="n">67.9 top-1 · 69.0 mAP</td></tr>
+        <tr><td>Generative Qwen3.5-4B</td><td class="n">15.0 mAP</td><td class="n">70.6 top-1 · 71.1 mAP</td></tr>
+        <tr><td>VideoJev minus generative</td><td class="n"><span class="chip good">+4.9 [3.4, 6.2]</span></td><td class="n"><span class="chip warn">−2.7 [−5.3, 0.0]</span></td></tr>
+        <tr><td>Speed ratio</td><td class="n">1.8× faster</td><td class="n">1.07×</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <div class="panel">
+    <div class="legend"><span style="--c: var(--accent)">VideoJev</span><span style="--c: var(--second)">Generative</span></div>
+    <div id="mnchart"></div>
+    <p class="cap">Top-1 accuracy per behaviour on the 666 shared clips. Vomits has only 6 clips. VideoJev over-predicts grooming: 101 predictions for 26 true clips.</p>
+  </div>
+  <p>Long clips make reading the video dominate the time, so the speed gain disappears. VideoJev handled 29 clips above 200k tokens that the generative model could not fit in 48 GB.</p>
+  <p>Likely reason for the tie, not yet tested: MammalNet names are everyday phrases like "eats food", which a language model scores well. Animal Kingdom names are rarer, more specific words.</p>
+</section>
+
+<section id="negative">
+  <div class="eyebrow">Negative results</div>
+  <h2>What did not work</h2>
+  <div class="panel scroll">
+    <table>
+      <thead><tr><th>Attempt</th><th>Result</th><th>Status</th></tr></thead>
+      <tbody>
+        <tr><td>Score 35 held-out behaviours after training on the other 105</td><td>Unseen mAP rises for 1–2 epochs, then falls to 16.0 (zero-shot 16.3)</td><td><span class="chip bad">Parked</span></td></tr>
+        <tr><td>ACE playbook as a text prefix</td><td>Moves F1 but not mAP; no gain for trained heads</td><td><span class="chip bad">Dropped</span></td></tr>
+        <tr><td>Test-like val split</td><td>Gap 11 → 9 points, costs 2–3 test mAP</td><td><span class="chip warn">Not adopted</span></td></tr>
+        <tr><td>Wider or dot-product scorers</td><td>Better seen classes, worse and unstable on unseen</td><td><span class="chip warn">Not used</span></td></tr>
+      </tbody>
+    </table>
+  </div>
+</section>
+
+<section id="next">
+  <div class="eyebrow">Where it stands</div>
+  <h2>Current claim and next steps</h2>
+  <p><b>Claim today:</b> a frozen candidate-scoring video LLM is a cheap, strong animal behaviour recogniser. Zero-shot, it matches or beats its own generative backbone: clearly on Animal Kingdom, a tie on MammalNet.</p>
+  <ul class="todo">
+    <li>Read the LoRA B test result and its bootstrap against 51.5.</li>
+    <li>If the gain holds, run a second epoch: val was still rising at the end of epoch 1.</li>
+    <li class="opt">Optional: train a head on MammalNet, to test cheap adaptation on a second dataset.</li>
+    <li class="opt">Optional: anti-forgetting fixes to revive the unseen-behaviour claim.</li>
+  </ul>
+</section>
+
+<footer>
+  <b>Sources</b>
+  <ul>
+    <li><a href="https://arxiv.org/abs/2610.18615">VideoJev paper, arXiv 2610.18615</a> · <a href="https://github.com/MCG-NJU/VideoJev">code and weights</a></li>
+    <li><a href="https://openaccess.thecvf.com/content/CVPR2022/html/Ng_Animal_Kingdom_A_Large_and_Diverse_Dataset_for_Animal_Behavior_CVPR_2022_paper.html">Animal Kingdom, CVPR 2022</a> · <a href="https://github.com/Vision-CAIR/MammalNet">MammalNet, CVPR 2023</a></li>
+    <li>All numbers: <code>ak_eval/FINDINGS.md</code>, <code>runs/final_test.json</code>, <code>runs/mn_eval.json</code>, <code>runs/lora/B_r16/</code></li>
+  </ul>
+</footer>
+</main>
+</div>
+
+<script>
+(function () {
+  const NS = 'http://www.w3.org/2000/svg';
+  function el(tag, attrs, text) {
+    const e = document.createElementNS(NS, tag);
+    for (const k in attrs) e.setAttribute(k, attrs[k]);
+    if (text != null) e.textContent = text;
+    return e;
+  }
+  function svg(w, h) { return el('svg', { viewBox: `0 0 ${w} ${h}`, width: w, role: 'img' }); }
+
+  // Grouped horizontal bars: rows [{label, values:[a,b]}], colors per series.
+  function hbars(id, rows, colors, max, opts = {}) {
+    const W = 760, L = opts.left || 190, R = 46, bh = 13, gap = 4, rowH = colors.length * (bh + gap) + 14, top = 6;
+    const H = top + rows.length * rowH + 24, x = v => L + (v / max) * (W - L - R);
+    const s = svg(W, H);
+    if (opts.band) s.appendChild(el('rect', { x: x(opts.band[0]), y: top - 4, width: x(opts.band[1]) - x(opts.band[0]), height: rows.length * rowH, fill: 'var(--second-soft)' }));
+    for (let t = 0; t <= max; t += opts.step || 20) {
+      s.appendChild(el('line', { x1: x(t), x2: x(t), y1: top - 4, y2: top + rows.length * rowH - 4, class: 'axis' }));
+      s.appendChild(el('text', { x: x(t), y: H - 6, 'text-anchor': 'middle', class: 'tick' }, t));
+    }
+    rows.forEach((r, i) => {
+      const y0 = top + i * rowH;
+      s.appendChild(el('text', { x: L - 10, y: y0 + rowH / 2 - 4, 'text-anchor': 'end', class: 'lbl', 'dominant-baseline': 'middle' }, r.label));
+      r.values.forEach((v, j) => {
+        const y = y0 + j * (bh + gap);
+        s.appendChild(el('rect', { x: L, y, width: Math.max(1, x(v) - L), height: bh, rx: 2, fill: colors[j] }));
+        s.appendChild(el('text', { x: x(v) + 5, y: y + bh / 2 + 0.5, class: 'val', 'dominant-baseline': 'middle' }, v.toFixed(1)));
+      });
+    });
+    document.getElementById(id).appendChild(s);
+  }
+
+  // Dumbbell: rows [{label, a, b}] with a = first series, b = second.
+  function dumbbell(id, rows, max, opts = {}) {
+    const W = 760, L = opts.left || 190, R = 30, rowH = 30, top = 10;
+    const H = top + rows.length * rowH + 24, x = v => L + (v / max) * (W - L - R);
+    const s = svg(W, H);
+    for (let t = 0; t <= max; t += opts.step || 20) {
+      s.appendChild(el('line', { x1: x(t), x2: x(t), y1: top - 6, y2: top + rows.length * rowH - 10, class: 'axis' }));
+      s.appendChild(el('text', { x: x(t), y: H - 6, 'text-anchor': 'middle', class: 'tick' }, t));
+    }
+    rows.forEach((r, i) => {
+      const y = top + i * rowH + 6;
+      s.appendChild(el('text', { x: L - 10, y, 'text-anchor': 'end', class: 'lbl', 'dominant-baseline': 'middle' }, r.label));
+      s.appendChild(el('line', { x1: x(Math.min(r.a, r.b)), x2: x(Math.max(r.a, r.b)), y1: y, y2: y, stroke: 'var(--line)', 'stroke-width': 3 }));
+      s.appendChild(el('circle', { cx: x(r.a), cy: y, r: 5.5, fill: 'var(--accent)' }));
+      s.appendChild(el('circle', { cx: x(r.b), cy: y, r: 5.5, fill: 'var(--second)' }));
+      const hiA = r.a >= r.b;
+      s.appendChild(el('text', { x: x(Math.max(r.a, r.b)) + 10, y: y + 0.5, class: 'val', 'dominant-baseline': 'middle' },
+        `${r.a.toFixed(opts.dec ?? 1)} / ${r.b.toFixed(opts.dec ?? 1)}`));
+    });
+    document.getElementById(id).appendChild(s);
+  }
+
+  // Data splits as one stacked bar.
+  (function splits() {
+    const parts = [['Train', 19170, 'var(--accent)', 'var(--surface)'], ['Val', 2417, 'var(--accent-soft)', 'var(--accent)'], ['Test', 6096, 'var(--second)', 'var(--surface)']];
+    // train shown = official train minus val: 21,587 - 2,417 = 19,170
+    const W = 760, H = 44, total = parts.reduce((a, p) => a + p[1], 0), s = svg(W, H);
+    let x0 = 0;
+    parts.forEach(([name, n, fill, txt]) => {
+      const w = n / total * W;
+      s.appendChild(el('rect', { x: x0, y: 4, width: w - 2, height: 34, rx: 3, fill }));
+      s.appendChild(el('text', { x: x0 + 8, y: 22, 'dominant-baseline': 'middle', class: 'lbl', style: `fill:${txt}` }, w > 90 ? `${name}` : ''));
+      x0 += w;
+    });
+    document.getElementById('splits').appendChild(s);
+  })();
+
+  hbars('akchart', [
+    { label: 'Generative Qwen3.5-4B', values: [15.0, 12.0] },
+    { label: 'Zero-shot VideoJev', values: [21.6, 18.0] },
+    { label: 'A: Jev head', values: [35.1, 66.2] },
+    { label: 'Linear head', values: [47.8, 65.5] },
+    { label: 'Hybrid head', values: [51.5, 70.9] },
+  ], ['var(--accent)', 'var(--second)'], 100, { band: [73.1, 82.4] });
+
+  dumbbell('gapchart', [
+    { label: 'Zero-shot', a: 21.1, b: 21.6 },
+    { label: 'A: Jev head', a: 40.1, b: 35.1 },
+    { label: 'Linear head', a: 61.0, b: 47.8 },
+    { label: 'Hybrid head', a: 64.3, b: 51.5 },
+  ], 80);
+
+  // LoRA val curve.
+  (function lora() {
+    const pts = [['Start', 58.6], ['1/3', 63.7], ['2/3', 65.9], ['1 epoch', 68.0]];
+    const W = 360, H = 220, L = 34, R = 16, T = 14, B = 28, lo = 55, hi = 70;
+    const x = i => L + i * (W - L - R) / (pts.length - 1), y = v => T + (hi - v) / (hi - lo) * (H - T - B);
+    const s = svg(W, H);
+    for (let t = lo; t <= hi; t += 5) {
+      s.appendChild(el('line', { x1: L, x2: W - R, y1: y(t), y2: y(t), class: 'axis' }));
+      s.appendChild(el('text', { x: L - 6, y: y(t), 'text-anchor': 'end', 'dominant-baseline': 'middle', class: 'tick' }, t));
+    }
+    s.appendChild(el('polyline', { points: pts.map((p, i) => `${x(i)},${y(p[1])}`).join(' '), fill: 'none', stroke: 'var(--accent)', 'stroke-width': 2.5 }));
+    pts.forEach((p, i) => {
+      s.appendChild(el('circle', { cx: x(i), cy: y(p[1]), r: i === pts.length - 1 ? 5 : 3.5, fill: 'var(--accent)' }));
+      s.appendChild(el('text', { x: x(i), y: y(p[1]) - 10, 'text-anchor': i === 0 ? 'start' : (i === pts.length - 1 ? 'end' : 'middle'), class: 'val' }, p[1].toFixed(1)));
+      s.appendChild(el('text', { x: x(i), y: H - 8, 'text-anchor': i === 0 ? 'start' : (i === pts.length - 1 ? 'end' : 'middle'), class: 'tick' }, p[0]));
+    });
+    document.getElementById('lorachart').appendChild(s);
+  })();
+
+  dumbbell('mnchart', [
+    { label: 'Eats food', a: 86, b: 90 },
+    { label: 'Grooms', a: 88, b: 88 },
+    { label: 'Drinks water', a: 84, b: 91 },
+    { label: 'Nurses its baby', a: 85, b: 89 },
+    { label: 'Sleeps', a: 81, b: 74 },
+    { label: 'Fights', a: 56, b: 56 },
+    { label: 'Poops', a: 53, b: 21 },
+    { label: 'Gives birth', a: 49, b: 44 },
+    { label: 'Pees', a: 44, b: 61 },
+    { label: 'Mates', a: 41, b: 48 },
+    { label: 'Hunts', a: 38, b: 64 },
+    { label: 'Vomits (n=6)', a: 17, b: 33 },
+  ], 100, { dec: 0, left: 150 });
+})();
+</script>

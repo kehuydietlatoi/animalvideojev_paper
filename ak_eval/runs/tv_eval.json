@@ -1,0 +1,50 @@
+{
+ "tv_testlike_linear": {
+  "val_mAP": 0.5063,
+  "test_mAP": 0.4142,
+  "gap": 0.0921,
+  "val_micro": 0.6619,
+  "test_micro": 0.6271,
+  "gap_micro": 0.0348
+ },
+ "tv_testlike_hyb": {
+  "val_mAP": 0.5398,
+  "test_mAP": 0.4516,
+  "gap": 0.0882,
+  "val_micro": 0.6978,
+  "test_micro": 0.6622,
+  "gap_micro": 0.0356
+ },
+ "tv_random_linear": {
+  "val_mAP": 0.5558,
+  "test_mAP": 0.4452,
+  "gap": 0.1106,
+  "val_micro": 0.6984,
+  "test_micro": 0.6564,
+  "gap_micro": 0.042
+ },
+ "tv_random_hyb": {
+  "val_mAP": 0.5842,
+  "test_mAP": 0.4714,
+  "gap": 0.1128,
+  "val_micro": 0.693,
+  "test_micro": 0.6521,
+  "gap_micro": 0.0409
+ },
+ "linear_asl_e40": {
+  "val_mAP": 0.5681,
+  "test_mAP": 0.4496,
+  "gap": 0.1185,
+  "val_micro": 0.6743,
+  "test_micro": 0.6385,
+  "gap_micro": 0.0358
+ },
+ "c_ep80": {
+  "val_mAP": 0.5858,
+  "test_mAP": 0.476,
+  "gap": 0.1098,
+  "val_micro": 0.724,
+  "test_micro": 0.6843,
+  "gap_micro": 0.0397
+ }
+}

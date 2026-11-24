@@ -1,0 +1,14 @@
+{
+ "n": 400,
+ "sec_per_clip": 0.387,
+ "mAP_raw_logits": 0.28943536151873483,
+ "active_classes": 72,
+ "mAP_softmax": 0.26029245736252293,
+ "floor_mAP_predict_nothing": 0.029444444444444447,
+ "floor_mAP_random_scores": 0.0432930741400381,
+ "ACE_binary_mAP_top1": 0.08696995560110377,
+ "ACE_binary_mAP_top2": 0.11875150213865204,
+ "ACE_binary_mAP_top3": 0.12397125828345162,
+ "top1_in_gt_acc": 0.27250000834465027,
+ "top5_hit": 0.6525
+}

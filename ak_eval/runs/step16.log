@@ -1,0 +1,21 @@
+02:24:29 == a_res_bce_lr1e-3 --head jev_res --loss bce --lr 1e-3
+epoch 0 (init) {'epoch': 0, 'mAP': 0.2112, 'mAP_head': 0.4295, 'mAP_middle': 0.1903, 'mAP_tail': 0.1683, 'F1_top1': 0.2264}
+best val {"mAP": 0.4122, "mAP_head": 0.6908, "mAP_middle": 0.5594, "mAP_tail": 0.2909, "F1_top1": 0.4882, "F1_top2": 0.5152, "F1_thr": 0.5932}
+02:25:37 == a_res_bce_lr3e-4 --head jev_res --loss bce --lr 3e-4
+epoch 0 (init) {'epoch': 0, 'mAP': 0.2112, 'mAP_head': 0.4295, 'mAP_middle': 0.1903, 'mAP_tail': 0.1683, 'F1_top1': 0.2264}
+best val {"mAP": 0.4083, "mAP_head": 0.6931, "mAP_middle": 0.5598, "mAP_tail": 0.2838, "F1_top1": 0.4849, "F1_top2": 0.5148, "F1_thr": 0.5893}
+02:26:48 == a_res_asl_lr1e-3 --head jev_res --loss asl --lr 1e-3
+epoch 0 (init) {'epoch': 0, 'mAP': 0.2112, 'mAP_head': 0.4295, 'mAP_middle': 0.1903, 'mAP_tail': 0.1683, 'F1_top1': 0.2264}
+best val {"mAP": 0.4065, "mAP_head": 0.6926, "mAP_middle": 0.5376, "mAP_tail": 0.2896, "F1_top1": 0.49, "F1_top2": 0.5144, "F1_thr": 0.5859}
+02:28:00 == b_hyb_bce_lr1e-3 --head jev_lin --loss bce --lr 1e-3
+epoch 0 (init) {'epoch': 0, 'mAP': 0.2112, 'mAP_head': 0.4295, 'mAP_middle': 0.1903, 'mAP_tail': 0.1683, 'F1_top1': 0.2264}
+best val {"mAP": 0.6347, "mAP_head": 0.7391, "mAP_middle": 0.6404, "mAP_tail": 0.6082, "F1_top1": 0.4827, "F1_top2": 0.5203, "F1_thr": 0.5973}
+02:29:11 == b_hyb_bce_lr3e-4 --head jev_lin --loss bce --lr 3e-4
+epoch 0 (init) {'epoch': 0, 'mAP': 0.2112, 'mAP_head': 0.4295, 'mAP_middle': 0.1903, 'mAP_tail': 0.1683, 'F1_top1': 0.2264}
+best val {"mAP": 0.6083, "mAP_head": 0.7246, "mAP_middle": 0.628, "mAP_tail": 0.5737, "F1_top1": 0.5012, "F1_top2": 0.534, "F1_thr": 0.6093}
+02:30:23 == b_hyb_asl_lr3e-4 --head jev_lin --loss asl --lr 3e-4
+epoch 0 (init) {'epoch': 0, 'mAP': 0.2112, 'mAP_head': 0.4295, 'mAP_middle': 0.1903, 'mAP_tail': 0.1683, 'F1_top1': 0.2264}
+best val {"mAP": 0.6046, "mAP_head": 0.7376, "mAP_middle": 0.643, "mAP_tail": 0.5589, "F1_top1": 0.5022, "F1_top2": 0.5363, "F1_thr": 0.6061}
+02:31:33 == linear_asl_e40_lr1e-3 --head linear --loss asl --lr 1e-3
+epoch 0 (init) {'epoch': 0, 'mAP': 0.0182, 'mAP_head': 0.0992, 'mAP_middle': 0.0115, 'mAP_tail': 0.0019, 'F1_top1': 0.0}
+best val {"mAP": 0.4069, "mAP_head": 0.7455, "mAP_middle": 0.5566, "mAP_tail": 0.2706, "F1_top1": 0.5003, "F1_top2": 0.5159, "F1_thr": 0.5922}

@@ -1,0 +1,27 @@
+{
+ "args": {
+  "name": "B_r16",
+  "rank": 16,
+  "lora_dropout": 0.05,
+  "lr_lora": 0.0001,
+  "lr_head": 0.0001,
+  "wd": 0.01,
+  "epochs": 1,
+  "accum": 16,
+  "eval_every": 450,
+  "val_orders": 1,
+  "max_train": 0,
+  "max_val": 0,
+  "save_every": 50,
+  "head_init": "runs/head/c_ep80/head.pt",
+  "seed": 0,
+  "workers": 6,
+  "check": 0,
+  "eval": "",
+  "orders": 3
+ },
+ "n_train": 21586,
+ "n_val": 2417,
+ "steps_per_epoch": 1350,
+ "n_lora_params": 29908992
+}

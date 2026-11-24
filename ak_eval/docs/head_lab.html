@@ -1,0 +1,325 @@
+<title>Animal-VideoJev Head Lab</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Sora:wght@500;600;700&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap">
+<style>
+/* Layout: one reading column (~760px) with wide blocks for the layer stack, code and tables; frozen = slate, trained = teal */
+:root {
+  --bg: #f4f6f5; --surface: #ffffff; --fg: #17201c; --muted: #5a6661; --line: #d8dfdb;
+  --trained: #0b7a68; --trained-soft: #d7efe9; --frozen: #66728a; --frozen-soft: #e6e9ef;
+  --warn: #a5650f; --warn-soft: #f6ead8; --code-bg: #eef2f0; --bar-2: #8fcabd;
+  --display: "Sora", "Segoe UI", system-ui, sans-serif;
+  --body: "IBM Plex Sans", "Segoe UI", system-ui, sans-serif;
+  --mono: "IBM Plex Mono", ui-monospace, "SFMono-Regular", Menlo, monospace;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #0e1311; --surface: #151c19; --fg: #e4ebe7; --muted: #9aa7a1; --line: #29332f;
+  --trained: #45c7ab; --trained-soft: #133129; --frozen: #8d98ae; --frozen-soft: #1d222c;
+  --warn: #e0a64e; --warn-soft: #30261a; --code-bg: #1a2320; --bar-2: #2f7a69; color-scheme: dark } }
+:root[data-theme="dark"] {
+  --bg: #0e1311; --surface: #151c19; --fg: #e4ebe7; --muted: #9aa7a1; --line: #29332f;
+  --trained: #45c7ab; --trained-soft: #133129; --frozen: #8d98ae; --frozen-soft: #1d222c;
+  --warn: #e0a64e; --warn-soft: #30261a; --code-bg: #1a2320; --bar-2: #2f7a69; color-scheme: dark }
+
+body { background: var(--bg); color: var(--fg); font: 16px/1.6 var(--body); }
+.wrap { max-width: 860px; margin: 0 auto; padding-block: 40px 72px;
+  padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px));
+  display: flex; flex-direction: column; gap: 56px; }
+h1, h2, h3 { font-family: var(--display); text-wrap: balance; line-height: 1.2; margin: 0; }
+h1 { font-size: clamp(30px, 5vw, 42px); font-weight: 700; letter-spacing: -0.01em; }
+h2 { font-size: 24px; font-weight: 600; }
+h3 { font-size: 17px; font-weight: 600; }
+p { margin: 0; max-width: 68ch; }
+section { display: flex; flex-direction: column; gap: 16px; }
+.eyebrow { font: 500 12px/1.4 var(--mono); letter-spacing: 0.08em; text-transform: uppercase; color: var(--muted); }
+.lede { font-size: 18px; color: var(--muted); }
+code { font-family: var(--mono); font-size: 0.9em; background: var(--code-bg); padding: 1px 5px; border-radius: 4px; }
+pre { margin: 0; background: var(--code-bg); border: 1px solid var(--line); border-radius: 8px; padding: 14px 16px;
+  font: 13px/1.55 var(--mono); overflow-x: auto; }
+pre code { background: none; padding: 0; font-size: inherit; }
+.c { color: var(--muted); }               /* code comment */
+.t { color: var(--trained); font-weight: 500; }
+.k { color: var(--warn); font-weight: 500; }
+.tag { display: inline-block; font: 500 11px/1 var(--mono); letter-spacing: 0.06em; text-transform: uppercase;
+  padding: 4px 7px; border-radius: 4px; }
+.tag.fz { background: var(--frozen-soft); color: var(--frozen); }
+.tag.tr { background: var(--trained-soft); color: var(--trained); }
+.note { border-left: 3px solid var(--warn); background: var(--warn-soft); padding: 12px 16px; border-radius: 0 6px 6px 0; max-width: 68ch; }
+.muted { color: var(--muted); }
+
+/* headline numbers */
+.path { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 12px; }
+.step { background: var(--surface); border: 1px solid var(--line); border-radius: 8px; padding: 14px; display: flex; flex-direction: column; gap: 4px; min-width: 0; }
+.step b { font: 600 28px/1.1 var(--display); font-variant-numeric: tabular-nums; }
+.step span { font-size: 13px; color: var(--muted); }
+.step.best { border-color: var(--trained); }
+.step.best b { color: var(--trained); }
+
+/* layer stack */
+.stack { display: flex; flex-direction: column; gap: 0; }
+.layer { display: grid; grid-template-columns: 120px minmax(0, 1fr) auto; gap: 16px; align-items: start;
+  background: var(--surface); border: 1px solid var(--line); border-radius: 8px; padding: 14px 16px; }
+.layer.frozen { border-left: 4px solid var(--frozen); }
+.layer.trained { border-left: 4px solid var(--trained); background: var(--trained-soft); }
+.layer .what { font: 600 14px/1.3 var(--display); }
+.layer .shape { font: 12px/1.4 var(--mono); color: var(--muted); margin-top: 4px; }
+.layer p { font-size: 14.5px; }
+.arrow { text-align: center; font: 12px/1 var(--mono); color: var(--muted); padding: 6px 0; }
+.legend { display: flex; flex-wrap: wrap; gap: 16px; font-size: 13px; color: var(--muted); align-items: center; }
+
+/* head cards */
+.heads { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; }
+.head { background: var(--surface); border: 1px solid var(--line); border-radius: 8px; padding: 18px; display: flex; flex-direction: column; gap: 12px; min-width: 0; }
+.head.win { border-color: var(--trained); }
+.head .row { display: flex; justify-content: space-between; align-items: baseline; gap: 12px; }
+.head .score { font: 600 22px/1 var(--display); font-variant-numeric: tabular-nums; }
+.head.win .score { color: var(--trained); }
+.formula { font: 14px/1.5 var(--mono); background: var(--code-bg); padding: 8px 10px; border-radius: 6px; overflow-x: auto; }
+.meta { font-size: 13px; color: var(--muted); }
+.head pre { font-size: 12px; }
+
+/* tables */
+.tbl { overflow-x: auto; border: 1px solid var(--line); border-radius: 8px; background: var(--surface); }
+table { border-collapse: collapse; width: 100%; font-size: 14px; }
+th, td { padding: 9px 12px; text-align: right; border-bottom: 1px solid var(--line); font-variant-numeric: tabular-nums; white-space: nowrap; }
+th:first-child, td:first-child { text-align: left; white-space: normal; min-width: 220px; }
+th { font: 500 12px/1.3 var(--mono); letter-spacing: 0.04em; text-transform: uppercase; color: var(--muted); }
+tr:last-child td { border-bottom: none; }
+tr.hl td { background: var(--trained-soft); font-weight: 600; }
+tr.ref td { color: var(--muted); }
+
+/* bar chart */
+.bars { display: flex; flex-direction: column; gap: 14px; background: var(--surface); border: 1px solid var(--line); border-radius: 8px; padding: 18px; }
+.bar { display: grid; grid-template-columns: 190px minmax(0, 1fr); gap: 12px; align-items: center; }
+.bar .lab { font-size: 13.5px; line-height: 1.3; }
+.track { position: relative; display: flex; flex-direction: column; gap: 3px; }
+.fill { height: 14px; background: var(--trained); border-radius: 2px; position: relative; }
+.fill.tail { height: 7px; background: var(--bar-2); }
+.fill span { position: absolute; left: calc(100% + 6px); top: 50%; transform: translateY(-50%); font: 12px/1 var(--mono); color: var(--fg); white-space: nowrap; }
+.fill.tail span { color: var(--muted); font-size: 11px; }
+.axis { display: grid; grid-template-columns: 190px minmax(0, 1fr); gap: 12px; }
+.ticks { position: relative; height: 16px; font: 11px/1 var(--mono); color: var(--muted); border-top: 1px solid var(--line); }
+.ticks i { position: absolute; top: 4px; transform: translateX(-50%); font-style: normal; }
+
+.two { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; }
+.box { background: var(--surface); border: 1px solid var(--line); border-radius: 8px; padding: 16px; display: flex; flex-direction: column; gap: 8px; min-width: 0; }
+ul { margin: 0; padding-left: 20px; display: flex; flex-direction: column; gap: 6px; max-width: 68ch; }
+footer { font-size: 13px; color: var(--muted); border-top: 1px solid var(--line); padding-top: 16px; }
+
+@media (max-width: 700px) {
+  .path { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .heads, .two { grid-template-columns: 1fr; }
+  .layer { grid-template-columns: 1fr; gap: 6px; }
+  .bar, .axis { grid-template-columns: 1fr; gap: 4px; }
+  .axis > div:first-child { display: none; }
+  .fill span { font-size: 11px; }
+}
+</style>
+
+<div class="wrap">
+
+<header style="display:flex;flex-direction:column;gap:14px">
+  <div class="eyebrow">Animal Kingdom · 140 behaviours · multi-label · validation split (2,417 clips)</div>
+  <h1>Animal-VideoJev Head Lab</h1>
+  <p class="lede">What we built so far: we froze the whole VideoJev-4B model, ran it once over every clip, saved what its scoring head reads, and then trained only small heads on top. This page shows each piece in the model and in the code, and why some heads work and others don't.</p>
+  <div class="path" role="list">
+    <div class="step" role="listitem"><b>21.1</b><span>zero-shot VideoJev (no training)</span></div>
+    <div class="step" role="listitem"><b>40.1</b><span>A: train VideoJev's own head only</span></div>
+    <div class="step" role="listitem"><b>61.0</b><span>fixed 140-class linear head, same features</span></div>
+    <div class="step best" role="listitem"><b>63.5</b><span>(b) hybrid: VideoJev head + linear head</span></div>
+  </div>
+  <p class="meta">Val mAP (%), official Animal Kingdom per-class AP. The test split has not been used yet.</p>
+</header>
+
+<section>
+  <div class="eyebrow">1 · The model</div>
+  <h2>Layer by layer: what is frozen and what we train</h2>
+  <p>VideoJev is Qwen3.5-4B with the text-generating output removed. Instead of writing an answer, it reads the video plus a list of candidate answers and gives every candidate a score. Only the last box below is trained.</p>
+  <div class="legend"><span class="tag fz">frozen</span> never changes, run once and cached <span class="tag tr">trained</span> the only weights we update</div>
+  <div class="stack">
+    <div class="layer frozen">
+      <div><div class="what">Video frames</div><div class="shape">8 fps if clip &lt; 10 s, else 4 fps</div></div>
+      <p>The clip is decoded into frames. The frame rate was chosen on the val split (step 12): higher fps helps short clips.</p>
+      <span class="tag fz">input</span>
+    </div>
+    <div class="arrow">↓ 16×16-pixel patches, 2 frames per patch</div>
+    <div class="layer frozen">
+      <div><div class="what">Vision encoder</div><div class="shape">24 blocks · 1024-d → 2560-d</div></div>
+      <p>A ViT turns the patches into visual tokens. Neighbouring 2×2 patches are merged, then projected to 2,560 numbers each so they fit the language model.</p>
+      <span class="tag fz">frozen</span>
+    </div>
+    <div class="arrow">↓ visual tokens + the prompt text (next section)</div>
+    <div class="layer frozen">
+      <div><div class="what">Language model</div><div class="shape">32 layers · 2560-d</div></div>
+      <p>Qwen3.5-4B: three linear-attention layers then one full-attention layer, repeated. VideoJev removed the MLP from the last layer. Every token ends up as a vector of 2,560 numbers that has "read" everything before it.</p>
+      <span class="tag fz">frozen</span>
+    </div>
+    <div class="arrow">↓ we keep only 141 of those vectors</div>
+    <div class="layer frozen">
+      <div><div class="what">Marker states</div><div class="shape">options [140, 2560] · decide [2560]</div></div>
+      <p>The vector at each class name's <code>&lt;|option_end|&gt;</code> ("this name, given this video") and the vector at <code>&lt;|decide|&gt;</code> ("the whole video and question"). This is all the head ever sees, so this is what we saved to disk.</p>
+      <span class="tag fz">cached</span>
+    </div>
+    <div class="arrow">↓</div>
+    <div class="layer trained">
+      <div><div class="what">Scoring head</div><div class="shape">0.36M – 3M params</div></div>
+      <p>Turns the 141 vectors into 140 scores, one per behaviour. Section 4 compares the heads we tried. The largest is about 0.07 % of the 4B model.</p>
+      <span class="tag tr">trained</span>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="eyebrow">2 · The input</div>
+  <h2>The prompt the model reads</h2>
+  <p>Built by VideoJev's own <code>processing_videojev.py</code>. The 140 behaviour names are listed as answer options, each followed by an <code>&lt;|option_end|&gt;</code> marker, and the list ends with <code>&lt;|decide|&gt;</code>. We use the raw Animal Kingdom names.</p>
+<pre><code><span class="c">[ ~2,000 visual tokens for the clip ]</span>
+Task: single-choice video question answering
+Question: Which action is the animal performing in this video?
+Options:
+Moving.<span class="k">&lt;|option_end|&gt;</span>        <span class="c">← vector 1 of 140</span>
+Pecking.<span class="k">&lt;|option_end|&gt;</span>       <span class="c">← vector 2 of 140</span>
+…
+Abseiling.<span class="k">&lt;|option_end|&gt;</span>     <span class="c">← vector 140 of 140</span>
+<span class="k">&lt;|decide|&gt;</span>                    <span class="c">← the query vector</span></code></pre>
+  <div class="note"><b>The order of the names matters.</b> The model reads left to right, so each name's vector depends on the names before it. With two different name orders, the top-scoring class matched on only 49.6 % of val clips, and the top class sat in the first 20 positions on about 35 % of clips (14 % expected). That is a primacy bias. To stop a head from learning positions, every training clip was cached with its own random name order, and val scores are averaged over 3 orders.</div>
+</section>
+
+<section>
+  <div class="eyebrow">3 · Caching</div>
+  <h2>Run the frozen model once, save what the head reads</h2>
+  <p>Because nothing before the head changes, there is no reason to run the 4B model again for every training step. <code>cache_feats.py</code> wraps VideoJev's head so that every time the model calls it, the exact inputs are captured:</p>
+<pre><code><span class="c"># ak_eval/cache_feats.py — record exactly what the head reads</span>
+class Capture(nn.Module):
+    def __init__(self, head):
+        super().__init__(); self.inner = head
+    def forward(self, pairs, queries):          <span class="c"># pairs = option_end states, queries = decide state</span>
+        self.pairs, self.queries = pairs, queries
+        return self.inner(pairs, queries)
+model.head = Capture(model.head)
+
+res = model(**batch, visual_features=feats)     <span class="c"># one normal forward pass</span>
+opts[i, o, perm] = model.head.pairs[0, :140]    <span class="c"># stored back in canonical class order</span>
+dec[i, o]        = model.head.queries[0]</code></pre>
+  <div class="two">
+    <div class="box"><h3>What was saved</h3><ul>
+      <li>Train: 21,586 clips × 1 random order · ~15.5 GB · ~6 h</li>
+      <li>Val: 2,417 clips × 3 random orders · ~5.2 GB · ~1.3 h</li>
+      <li>1 corrupt video skipped (<code>ZAKHHVKA</code>)</li></ul></div>
+    <div class="box"><h3>Check</h3><p>Recomputing VideoJev's head from the saved vectors gives the live model's scores with an error of <b>0.0000</b> on 200 clips per split. Training on the cache is identical to training on the live model, but each run takes about 2 minutes instead of hours.</p></div>
+  </div>
+</section>
+
+<section>
+  <div class="eyebrow">4 · The heads</div>
+  <h2>Four ways to turn 141 vectors into 140 scores</h2>
+  <p>All live in <code>ak_eval/train_head.py</code> and train the same way: sigmoid + BCE (multi-label), AdamW, 40 epochs, best epoch picked on val mAP. Notation: <code>d</code> = decide vector, <code>o_c</code> = option vector for class c.</p>
+  <div class="heads">
+    <article class="head">
+      <div class="row"><h3>A · VideoJev's own head</h3><span class="score">40.1</span></div>
+      <div class="formula">s_c = 10 · cos( q(d), k(o_c) ) + b</div>
+      <p>Two shared projections squeeze both vectors to 512 numbers. The score is their angle times 10. Every class goes through the same two matrices, so a new name can be scored too.</p>
+<pre><code>k = F.normalize(self.k(O), dim=-1)   <span class="c"># [B,140,512]</span>
+q = F.normalize(self.q(D), dim=-1)   <span class="c"># [B,512]</span>
+s = einsum('bcd,bd-&gt;bc', k, q) * 10 + self.bias</code></pre>
+      <div class="meta">2.62M params · starts from VideoJev's weights (= zero-shot at epoch 0) · open-vocab ✓</div>
+    </article>
+    <article class="head">
+      <div class="row"><h3>Fixed linear head (baseline)</h3><span class="score">61.0</span></div>
+      <div class="formula">s_c = w_c · d + b_c</div>
+      <p>A plain classifier on the decide vector. Each class has its own 2,560 weights, so it can look in any direction of the video's vector. It ignores the names, so it can never score a behaviour it wasn't trained on.</p>
+<pre><code>self.fc = nn.Linear(2560, 140)
+s = self.fc(D)</code></pre>
+      <div class="meta">0.36M params · loss ASL (BCE 50.2 at 10 epochs) · open-vocab ✗</div>
+    </article>
+    <article class="head">
+      <div class="row"><h3>(a) A + per-class correction</h3><span class="score">41.2</span></div>
+      <div class="formula">s_c = 10 · cos( q(d), k(o_c) + r_c ) + b</div>
+      <p>Each seen class gets a learned 512-d nudge <code>r_c</code> on its key. Unseen classes keep <code>r_c = 0</code>, so they're still scored only from their name.</p>
+<pre><code>k = self.k(O) + self.res * self.seen[:, None]
+k = F.normalize(k, dim=-1)</code></pre>
+      <div class="meta">+71,680 params · barely helps: +1.1 · open-vocab ✓</div>
+    </article>
+    <article class="head win">
+      <div class="row"><h3>(b) Hybrid: A + linear</h3><span class="score">63.5</span></div>
+      <div class="formula">s_c = 10 · cos( q(d), k(o_c) ) + b + seen_c · (w_c · d + b_c)</div>
+      <p>Adds both scores, trained together. Seen classes get both parts; an unseen class has no linear weights and keeps the VideoJev part only.</p>
+<pre><code>s = einsum('bcd,bd-&gt;bc', k, q) * 10 + self.bias
+s = s + self.lin(D) * self.seen      <span class="c"># linear part, seen classes only</span></code></pre>
+      <div class="meta">2.98M params · best model so far · open-vocab ✓ (to be tested)</div>
+    </article>
+  </div>
+</section>
+
+<section>
+  <div class="eyebrow">5 · Results</div>
+  <h2>Val mAP for every head we trained</h2>
+  <div class="bars" role="img" aria-label="Bar chart of val mAP and tail-class mAP per head">
+    <div class="bar"><div class="lab">Zero-shot</div><div class="track"><div class="fill" style="width:26.4%"><span>21.1</span></div><div class="fill tail" style="width:21%"><span>tail 16.8</span></div></div></div>
+    <div class="bar"><div class="lab">A · VideoJev head</div><div class="track"><div class="fill" style="width:50.1%"><span>40.1</span></div><div class="fill tail" style="width:34.6%"><span>tail 27.7</span></div></div></div>
+    <div class="bar"><div class="lab">(a) A + correction</div><div class="track"><div class="fill" style="width:51.5%"><span>41.2</span></div><div class="fill tail" style="width:36.4%"><span>tail 29.1</span></div></div></div>
+    <div class="bar"><div class="lab">A, no cosine, wide, + correction</div><div class="track"><div class="fill" style="width:61.4%"><span>49.1</span></div><div class="fill tail" style="width:49.9%"><span>tail 39.9</span></div></div></div>
+    <div class="bar"><div class="lab">Fixed linear head</div><div class="track"><div class="fill" style="width:76.3%"><span>61.0</span></div><div class="fill tail" style="width:72.5%"><span>tail 58.0</span></div></div></div>
+    <div class="bar"><div class="lab"><b>(b) Hybrid</b></div><div class="track"><div class="fill" style="width:79.4%"><span>63.5</span></div><div class="fill tail" style="width:76%"><span>tail 60.8</span></div></div></div>
+    <div class="axis"><div></div><div class="ticks"><i style="left:0%">0</i><i style="left:25%">20</i><i style="left:50%">40</i><i style="left:75%">60</i><i style="left:100%">80</i></div></div>
+  </div>
+  <div class="tbl"><table>
+    <thead><tr><th>Head</th><th>mAP</th><th>Head cls</th><th>Middle</th><th>Tail</th><th>F1 top-1</th></tr></thead>
+    <tbody>
+      <tr class="ref"><td>Zero-shot (no training)</td><td>21.1</td><td>43.0</td><td>19.0</td><td>16.8</td><td>0.226</td></tr>
+      <tr><td>A · VideoJev head, BCE</td><td>40.1</td><td>69.2</td><td>54.6</td><td>27.7</td><td>0.485</td></tr>
+      <tr><td>A · VideoJev head, ASL</td><td>38.7</td><td>68.4</td><td>51.9</td><td>26.7</td><td>0.482</td></tr>
+      <tr><td>(a) A + per-class correction</td><td>41.2</td><td>69.1</td><td>55.9</td><td>29.1</td><td>0.488</td></tr>
+      <tr><td>Fixed linear head, ASL</td><td>61.0</td><td>72.0</td><td>62.1</td><td>58.0</td><td>0.493</td></tr>
+      <tr class="hl"><td>(b) Hybrid, BCE</td><td>63.5</td><td>73.9</td><td>64.0</td><td>60.8</td><td>0.483</td></tr>
+    </tbody></table></div>
+  <p class="meta">"Head / middle / tail" = Animal Kingdom's frequent, medium and rare behaviour groups (17 / 29 / 94 classes). 40 epochs, best learning rate per head. Full logs: FINDINGS.md steps 15–17.</p>
+</section>
+
+<section>
+  <div class="eyebrow">6 · Why</div>
+  <h2>Why VideoJev's head loses on rare behaviours</h2>
+  <p>On frequent behaviours, A is close to the linear head (69 vs 72). On rare ones it collapses (28 vs 58). We tested three explanations, each by changing one thing in A:</p>
+  <div class="tbl"><table>
+    <thead><tr><th>What we changed in A</th><th>Tests</th><th>mAP</th><th>Tail</th><th>Verdict</th></tr></thead>
+    <tbody>
+      <tr class="ref"><td>Nothing (A, random init)</td><td>control</td><td>40.6</td><td>28.0</td><td></td></tr>
+      <tr><td>Learnable scale instead of fixed ×10</td><td>logit range too small?</td><td>40.7</td><td>28.7</td><td>no</td></tr>
+      <tr><td>Projections 2560-d instead of 512-d</td><td>query too narrow?</td><td>40.6</td><td>27.9</td><td>no</td></tr>
+      <tr><td>Dot product instead of cosine</td><td>normalising loses strength?</td><td>44.2</td><td>33.1</td><td>partly</td></tr>
+      <tr><td>Dot product + 2560-d + per-class correction</td><td>all together</td><td>49.1</td><td>39.9</td><td>helps, still −12</td></tr>
+    </tbody></table></div>
+  <div class="note">Correction: before this test I guessed the shared 512-d query was the bottleneck. That was wrong; making it five times wider changed nothing.</div>
+  <ul>
+    <li><b>The cosine costs about 4 points.</b> It keeps only the direction of each vector and throws away its length, which carries "how strongly" information.</li>
+    <li><b>Per-class freedom helps only once the cosine is gone</b> (41.2 → 49.1), but it still doesn't reach the linear head.</li>
+    <li><b>The rest of the gap is not explained yet.</b> Our best guess: each class's key comes from its <code>&lt;|option_end|&gt;</code> vector, which shifts from clip to clip and with the name's position in the list (the primacy bias). A linear head's weights stay fixed, which matters most for rare classes with few examples. Not tested yet.</li>
+  </ul>
+  <h2 style="margin-top:12px">Why the hybrid wins</h2>
+  <div class="two">
+    <div class="box"><h3>The linear part</h3><p>Reads the full 2,560-d decide vector with its own weights per class. This is what fixes rare behaviours.</p></div>
+    <div class="box"><h3>The VideoJev part</h3><p>Reads each name's own vector: evidence computed after the model read the video <i>together with that name</i>. The linear head never sees that, so the two add up, like a small ensemble.</p></div>
+  </div>
+  <p>Because the VideoJev part still scores from names, the hybrid can still score a behaviour it never trained on. Whether it does that as well as A is the open question below.</p>
+</section>
+
+<section>
+  <div class="eyebrow">7 · Other things we learned</div>
+  <h2>Smaller findings</h2>
+  <ul>
+    <li><b>BCE beats ASL</b> for VideoJev's head (40.1 vs 38.7). ASL beats BCE for the linear head.</li>
+    <li><b>Starting from VideoJev's trained head doesn't help.</b> Random init reaches the same place (40.6 vs 40.1).</li>
+    <li><b>Higher frame rate helps short clips</b>: 2 → 8 fps lifts zero-shot val mAP from 18.0 to 21.4.</li>
+    <li><b>Training is cheap</b>: about 2 minutes per head on the cache, against about 7 hours to build the cache once.</li>
+  </ul>
+</section>
+
+<section>
+  <div class="eyebrow">8 · Next</div>
+  <h2>The test that decides the paper's claim</h2>
+  <p>Hide 35 behaviours during training (3 different random sets), then check how well each head ranks them on val when all 140 names compete. The fixed linear head can't do this at all. The question is whether the hybrid's VideoJev part stays as good at new names as A, or gets lazy because the linear part does the work. That needs a new training cache per hidden set, because the prompts must not contain the hidden names: about 5 hours each.</p>
+  <div class="note"><b>Metric warning (found during the literature check).</b> The often-quoted Animal Kingdom results (MSQNet 73.1, later ARTEMIS ~80) come from code that computes <i>micro</i>-averaged AP, which pools all clip–class pairs and is dominated by frequent behaviours. Our tables use the official per-class mAP. In micro-AP our trained heads all reach about 69–70 on val (A 69.1, linear 69.0, hybrid 68.9), so the large gaps above exist only in per-class mAP, where rare behaviours count equally. Every comparison from now on reports both metrics.</div>
+</section>
+
+<footer>Code: <code>ak_eval/cache_feats.py</code>, <code>check_cache.py</code>, <code>train_head.py</code>, <code>metrics.py</code>, <code>phase1_splits.py</code>. Logs: <code>ak_eval/FINDINGS.md</code> steps 12–17, plan in <code>PLAN.md</code>. Model: VideoJev-4B (Apache-2.0). Data: Animal Kingdom action recognition.</footer>
+</div>

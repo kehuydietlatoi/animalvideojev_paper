@@ -1,0 +1,13 @@
+hybrid_s0 {'mAP': 51.41, 'mAP_head': 69.52, 'mAP_middle': 58.27, 'mAP_tail': 45.15, 'microAP': 70.81, 'F1_top1': 49.65, 'F1_top2': 52.87, 'F1_thr': 60.38, 'val_mAP': 64.18}
+lora_B {'mAP': 57.87, 'mAP_head': 76.02, 'mAP_middle': 65.36, 'mAP_tail': 51.38, 'microAP': 77.65, 'F1_top1': 53.31, 'F1_top2': 57.22, 'F1_thr': 65.73, 'val_mAP': 69.5}
+boot 100
+boot 200
+boot 300
+boot 400
+boot 500
+boot 600
+boot 700
+boot 800
+boot 900
+boot 1000
+LoRA B - hybrid s0: {'mAP': '+6.52 [+4.75, +8.33] (n=1000)', 'mAP_tail': '+6.35 [+3.52, +9.20] (n=1000)', 'microAP': '+6.82 [+6.47, +7.14] (n=200)'}

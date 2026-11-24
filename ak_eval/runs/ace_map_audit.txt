@@ -1,0 +1,6 @@
+predictions                         windowed(10) = ACE reported   global over 400 (binary)
+ACE online predictions                                    0.255                      0.056
+ACE initial predictions                                   0.234                      0.057
+NULL: predict nothing                                     0.155                      0.029
+NULL: always "sensing"                                    0.155                      0.029
+NULL: random label                                        0.163                      0.036

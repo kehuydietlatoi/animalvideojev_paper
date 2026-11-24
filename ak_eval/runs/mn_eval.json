@@ -1,0 +1,189 @@
+{
+ "n_clips": 666,
+ "n_zs": 695,
+ "n_gen": 666,
+ "class_counts": [
+  45,
+  88,
+  153,
+  58,
+  54,
+  18,
+  26,
+  19,
+  115,
+  45,
+  6,
+  39
+ ],
+ "rows": {
+  "VideoJev-4B zero-shot (order 0)": {
+   "top1": 0.6786786786786787,
+   "mean_class_acc": 0.601386501764786,
+   "mAP": 0.6899754701158063
+  },
+  "VideoJev-4B zero-shot (3 orders avg)": {
+   "top1": 0.6831831831831832,
+   "mean_class_acc": 0.6064144293448179,
+   "mAP": 0.6969454684895967
+  },
+  "generative Qwen3.5-4B, sum log-prob": {
+   "top1": 0.7057057057057057,
+   "mean_class_acc": 0.6333171277467803,
+   "mAP": 0.7113749564518814
+  },
+  "generative Qwen3.5-4B, mean log-prob": {
+   "top1": 0.6606606606606606,
+   "mean_class_acc": 0.5807273221650883,
+   "mAP": 0.7113670048593361
+  }
+ },
+ "bootstrap_VJ_minus_gen_sum": {
+  "top1": {
+   "diff": -0.027027027027026973,
+   "ci95": [
+    -0.052552552552552534,
+    0.0
+   ]
+  },
+  "mean_class_acc": {
+   "diff": -0.031930625981994254,
+   "ci95": [
+    -0.08472347119356635,
+    0.01001076620751784
+   ]
+  },
+  "mAP": {
+   "diff": -0.021399486336075135,
+   "ci95": [
+    -0.05950336570840998,
+    0.017306349358682697
+   ]
+  }
+ },
+ "per_class_acc": {
+  "drinks_water": {
+   "VideoJev-4B zero-shot (order 0)": 0.8444444444444444,
+   "VideoJev-4B zero-shot (3 orders avg)": 0.8,
+   "generative Qwen3.5-4B, sum log-prob": 0.9111111111111111
+  },
+  "sleeps": {
+   "VideoJev-4B zero-shot (order 0)": 0.8068181818181818,
+   "VideoJev-4B zero-shot (3 orders avg)": 0.7954545454545454,
+   "generative Qwen3.5-4B, sum log-prob": 0.7386363636363636
+  },
+  "eats_food": {
+   "VideoJev-4B zero-shot (order 0)": 0.8562091503267973,
+   "VideoJev-4B zero-shot (3 orders avg)": 0.869281045751634,
+   "generative Qwen3.5-4B, sum log-prob": 0.9019607843137255
+  },
+  "mates_with_other_animals": {
+   "VideoJev-4B zero-shot (order 0)": 0.41379310344827586,
+   "VideoJev-4B zero-shot (3 orders avg)": 0.41379310344827586,
+   "generative Qwen3.5-4B, sum log-prob": 0.4827586206896552
+  },
+  "nurses_or_breastfeeds_its_baby": {
+   "VideoJev-4B zero-shot (order 0)": 0.8518518518518519,
+   "VideoJev-4B zero-shot (3 orders avg)": 0.8148148148148148,
+   "generative Qwen3.5-4B, sum log-prob": 0.8888888888888888
+  },
+  "pees": {
+   "VideoJev-4B zero-shot (order 0)": 0.4444444444444444,
+   "VideoJev-4B zero-shot (3 orders avg)": 0.4444444444444444,
+   "generative Qwen3.5-4B, sum log-prob": 0.6111111111111112
+  },
+  "grooms/cleans_itself_or_other_animal": {
+   "VideoJev-4B zero-shot (order 0)": 0.8846153846153846,
+   "VideoJev-4B zero-shot (3 orders avg)": 0.8846153846153846,
+   "generative Qwen3.5-4B, sum log-prob": 0.8846153846153846
+  },
+  "poops": {
+   "VideoJev-4B zero-shot (order 0)": 0.5263157894736842,
+   "VideoJev-4B zero-shot (3 orders avg)": 0.5789473684210527,
+   "generative Qwen3.5-4B, sum log-prob": 0.21052631578947367
+  },
+  "fights_against_other_animals": {
+   "VideoJev-4B zero-shot (order 0)": 0.5565217391304348,
+   "VideoJev-4B zero-shot (3 orders avg)": 0.5739130434782609,
+   "generative Qwen3.5-4B, sum log-prob": 0.5565217391304348
+  },
+  "hunts_other_animals": {
+   "VideoJev-4B zero-shot (order 0)": 0.37777777777777777,
+   "VideoJev-4B zero-shot (3 orders avg)": 0.4222222222222222,
+   "generative Qwen3.5-4B, sum log-prob": 0.6444444444444445
+  },
+  "vomits": {
+   "VideoJev-4B zero-shot (order 0)": 0.16666666666666666,
+   "VideoJev-4B zero-shot (3 orders avg)": 0.16666666666666666,
+   "generative Qwen3.5-4B, sum log-prob": 0.3333333333333333
+  },
+  "gives_birth_to_a_baby": {
+   "VideoJev-4B zero-shot (order 0)": 0.48717948717948717,
+   "VideoJev-4B zero-shot (3 orders avg)": 0.5128205128205128,
+   "generative Qwen3.5-4B, sum log-prob": 0.4358974358974359
+  }
+ },
+ "speed": {
+  "vj_mean": 18.65934984984985,
+  "vj_median": 8.063,
+  "gen_mean": 7.244704204204205,
+  "gen_median": 3.4805,
+  "note": "VideoJev time = encode + 3 forwards (3 name orders; MN_ORDERS=1 edit did not reach the already-running runner); gen = prefix + 12 branched names; GPU not shared (sequential jobs)"
+ },
+ "vj_all_clips": {
+  "n": 695,
+  "top1": 0.6776978417266187
+ },
+ "vj_on_gen_skipped": {
+  "n": 29,
+  "top1": 0.6551724137931034,
+  "min_tokens": 168090
+ },
+ "by_tokens": {
+  "[0,20000)": {
+   "n": 326,
+   "vj": 0.6411042944785276,
+   "gen": 0.6748466257668712
+  },
+  "[20000,85000)": {
+   "n": 261,
+   "vj": 0.7318007662835249,
+   "gen": 0.7432950191570882
+  },
+  "[85000,1000000000)": {
+   "n": 79,
+   "vj": 0.6582278481012658,
+   "gen": 0.7088607594936709
+  }
+ },
+ "pred_hist": {
+  "vj": [
+   42,
+   78,
+   150,
+   40,
+   74,
+   22,
+   101,
+   35,
+   67,
+   27,
+   9,
+   21
+  ],
+  "gen": [
+   49,
+   70,
+   171,
+   57,
+   90,
+   21,
+   73,
+   5,
+   65,
+   46,
+   2,
+   17
+  ]
+ }
+}

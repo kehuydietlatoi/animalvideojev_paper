@@ -1,0 +1,48 @@
+{
+ "args": {
+  "name": "smoke",
+  "rank": 16,
+  "lora_dropout": 0.05,
+  "lr_lora": 0.0001,
+  "lr_head": 0.0001,
+  "wd": 0.01,
+  "epochs": 1,
+  "accum": 16,
+  "eval_every": 0,
+  "val_orders": 1,
+  "max_train": 320,
+  "max_val": 60,
+  "save_every": 10,
+  "head_init": "runs/head/c_ep80/head.pt",
+  "seed": 0,
+  "workers": 6,
+  "check": 0,
+  "eval": "",
+  "orders": 3
+ },
+ "best_val": 0.8378,
+ "curve": [
+  {
+   "tag": "init",
+   "step": 0,
+   "mAP": 0.8351,
+   "mAP_head": 0.822,
+   "mAP_middle": 0.8429,
+   "mAP_tail": 0.8452,
+   "F1_top1": 0.512,
+   "eval_s": 44
+  },
+  {
+   "tag": "ep0_end",
+   "step": 20,
+   "mAP": 0.8378,
+   "mAP_head": 0.8136,
+   "mAP_middle": 0.8474,
+   "mAP_tail": 0.8617,
+   "F1_top1": 0.4804,
+   "eval_s": 51
+  }
+ ],
+ "skipped": [],
+ "train_seconds": 895
+}

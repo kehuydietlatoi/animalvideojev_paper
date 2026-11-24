@@ -1,0 +1,55 @@
+{
+ "n_train": 21587,
+ "n_val": 2417,
+ "n_test": 6096,
+ "missing_videos": 0,
+ "val_frac": 0.1007,
+ "classes_moved_to_val": [
+  53,
+  119
+ ],
+ "classes_with_train_pos": 140,
+ "classes_with_val_pos": 118,
+ "classes_with_test_pos": 127,
+ "classes_ge5_without_val": 0,
+ "unseen_eligible": 113,
+ "mean_labels_per_clip": {
+  "train": 2.1671376291286424,
+  "val": 2.147703764997931,
+  "test": 2.121227034120735
+ },
+ "val_share_per_class_median": 0.09973045822102426,
+ "unseen": {
+  "0": {
+   "n": 35,
+   "by_segment": {
+    "tail": 24,
+    "head": 4,
+    "middle": 7
+   },
+   "dropped": 4600,
+   "kept": 16987
+  },
+  "1": {
+   "n": 35,
+   "by_segment": {
+    "head": 4,
+    "middle": 7,
+    "tail": 24
+   },
+   "dropped": 2419,
+   "kept": 19168
+  },
+  "2": {
+   "n": 35,
+   "by_segment": {
+    "tail": 24,
+    "middle": 7,
+    "head": 4
+   },
+   "dropped": 2875,
+   "kept": 18712
+  }
+ },
+ "overlap_seed01": 9
+}

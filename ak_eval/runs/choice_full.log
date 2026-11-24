@@ -1,0 +1,20 @@
+Loading weights:   0%|          | 0/724 [00:00<?, ?it/s]Loading weights:   0%|          | 1/724 [00:00<01:14,  9.65it/s]Loading weights:   6%|▌         | 45/724 [00:00<00:02, 259.03it/s]Loading weights:  13%|█▎        | 95/724 [00:00<00:01, 365.06it/s]Loading weights:  20%|██        | 147/724 [00:00<00:01, 402.21it/s]Loading weights:  27%|██▋       | 199/724 [00:00<00:01, 442.49it/s]Loading weights:  34%|███▎      | 244/724 [00:00<00:01, 418.56it/s]Loading weights:  40%|███▉      | 288/724 [00:00<00:01, 423.72it/s]Loading weights:  47%|████▋     | 340/724 [00:00<00:00, 449.67it/s]Loading weights:  53%|█████▎    | 386/724 [00:00<00:00, 435.45it/s]Loading weights:  71%|███████   | 514/724 [00:01<00:00, 682.68it/s]Loading weights: 100%|██████████| 724/724 [00:01<00:00, 644.42it/s]
+{
+  "custom": {
+    "choice": {
+      "n": 500,
+      "correct": 358,
+      "accuracy": 0.716,
+      "context": 262144
+    },
+    "n": 500,
+    "checkpoint_id": "c423395c-4193-4295-bb59-64673acefb11",
+    "manifest_sha256": "2e2ffc57c62f19784f7d913aa8d74ba4f5a0433e8ecf8c12cff74b67394e269b",
+    "grounding_context": 147456,
+    "qa_context": 262144,
+    "threshold": 0.25,
+    "max_frames": 2048,
+    "grounding_fps": 4.0,
+    "qa_fps": 2.0
+  }
+}

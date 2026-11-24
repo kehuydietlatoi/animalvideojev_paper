@@ -1,0 +1,21 @@
+{
+ "split": "test",
+ "orders": 3,
+ "n": 6096,
+ "ckpt_step": 1350,
+ "seconds": 15040,
+ "report": {
+  "mAP": 0.5787,
+  "active_classes": 127,
+  "mAP_head": 0.7602,
+  "mAP_middle": 0.6536,
+  "mAP_tail": 0.5138,
+  "microAP": 0.7765,
+  "F1_top1": 0.5331,
+  "F1_top2": 0.5722,
+  "thr_tuned_on_this_split": true,
+  "thr": -0.5501,
+  "F1_thr": 0.6591,
+  "floor_random": 0.0179
+ }
+}

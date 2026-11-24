@@ -1,0 +1,24 @@
+02:47:14 == t_rand512 --head jev --init random --lr 1e-3
+best val {"mAP": 0.3998, "mAP_head": 0.694, "mAP_middle": 0.5504, "mAP_tail": 0.2735, "F1_top1": 0.4864, "F1_top2": 0.515, "F1_thr": 0.5897}
+02:48:20 == t_rand512 --head jev --init random --lr 3e-4
+best val {"mAP": 0.4059, "mAP_head": 0.6984, "mAP_middle": 0.5572, "mAP_tail": 0.2798, "F1_top1": 0.4859, "F1_top2": 0.5156, "F1_thr": 0.5914}
+02:49:30 == t_learnscale --head jev --learn_scale --lr 1e-3
+best val {"mAP": 0.4065, "mAP_head": 0.6889, "mAP_middle": 0.5466, "mAP_tail": 0.287, "F1_top1": 0.484, "F1_top2": 0.5152, "F1_thr": 0.5905}
+02:50:41 == t_learnscale --head jev --learn_scale --lr 3e-4
+best val {"mAP": 0.4016, "mAP_head": 0.6974, "mAP_middle": 0.5513, "mAP_tail": 0.2752, "F1_top1": 0.4856, "F1_top2": 0.5151, "F1_thr": 0.5935}
+02:51:53 == t_wide2560 --head jev --proj_dim 2560 --lr 1e-3
+best val {"mAP": 0.404, "mAP_head": 0.6974, "mAP_middle": 0.5536, "mAP_tail": 0.2783, "F1_top1": 0.4859, "F1_top2": 0.5165, "F1_thr": 0.5926}
+02:55:49 == t_wide2560 --head jev --proj_dim 2560 --lr 3e-4
+best val {"mAP": 0.4057, "mAP_head": 0.6968, "mAP_middle": 0.5594, "mAP_tail": 0.279, "F1_top1": 0.4859, "F1_top2": 0.5168, "F1_thr": 0.5938}
+02:59:44 == t_nonorm --head jev --no_norm --init random --lr 1e-3
+best val {"mAP": 0.439, "mAP_head": 0.7057, "mAP_middle": 0.5667, "mAP_tail": 0.328, "F1_top1": 0.4863, "F1_top2": 0.5153, "F1_thr": 0.588}
+03:00:52 == t_nonorm --head jev --no_norm --init random --lr 3e-4
+best val {"mAP": 0.4423, "mAP_head": 0.7114, "mAP_middle": 0.5695, "mAP_tail": 0.3307, "F1_top1": 0.4932, "F1_top2": 0.5261, "F1_thr": 0.5983}
+03:01:58 == t_nonorm_wide --head jev --no_norm --proj_dim 2560 --lr 1e-3
+best val {"mAP": 0.4383, "mAP_head": 0.7025, "mAP_middle": 0.5665, "mAP_tail": 0.3276, "F1_top1": 0.4823, "F1_top2": 0.5184, "F1_thr": 0.5741}
+03:05:21 == t_nonorm_wide --head jev --no_norm --proj_dim 2560 --lr 3e-4
+best val {"mAP": 0.4496, "mAP_head": 0.7158, "mAP_middle": 0.579, "mAP_tail": 0.3379, "F1_top1": 0.4928, "F1_top2": 0.5291, "F1_thr": 0.5992}
+03:08:45 == t_res_nonorm_wide --head jev_res --no_norm --proj_dim 2560 --lr 1e-3
+best val {"mAP": 0.485, "mAP_head": 0.7083, "mAP_middle": 0.5957, "mAP_tail": 0.3905, "F1_top1": 0.4833, "F1_top2": 0.5195, "F1_thr": 0.5866}
+03:12:11 == t_res_nonorm_wide --head jev_res --no_norm --proj_dim 2560 --lr 3e-4
+best val {"mAP": 0.4914, "mAP_head": 0.7152, "mAP_middle": 0.5958, "mAP_tail": 0.3992, "F1_top1": 0.4882, "F1_top2": 0.529, "F1_thr": 0.5996}

@@ -1,0 +1,333 @@
+13:01:56 cut
+{'skipped_missing_source': 3146, 'bad_source': 0, 'too_few_frames': 0, 'kept': 695}
+14:22:44 zs on 695 clips
+50/695
+100/695
+150/695
+200/695
+250/695
+300/695
+350/695
+400/695
+450/695
+500/695
+550/695
+600/695
+650/695
+done
+20:14:56 gen
+100/695
+Traceback (most recent call last):
+  File "/home/dpham/Documents/donghungpham/videojev/ak_eval/mn_gen.py", line 92, in <module>
+    pre = model(**inp, use_cache=True, logits_to_keep=1)   # only the last position (full logits of a long video prefix = 40 GB)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/dpham/anaconda3/envs/videojev/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1773, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/dpham/anaconda3/envs/videojev/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1784, in _call_impl
+    return forward_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/dpham/anaconda3/envs/videojev/lib/python3.12/site-packages/transformers/utils/generic.py", line 911, in wrapper
+    output = func(self, *args, **kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/dpham/anaconda3/envs/videojev/lib/python3.12/site-packages/transformers/models/qwen3_5/modeling_qwen3_5.py", line 1804, in forward
+    outputs = self.model(
+              ^^^^^^^^^^^
+  File "/home/dpham/anaconda3/envs/videojev/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1773, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/dpham/anaconda3/envs/videojev/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1784, in _call_impl
+    return forward_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/dpham/anaconda3/envs/videojev/lib/python3.12/site-packages/transformers/utils/generic.py", line 911, in wrapper
+    output = func(self, *args, **kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/dpham/anaconda3/envs/videojev/lib/python3.12/site-packages/transformers/models/qwen3_5/modeling_qwen3_5.py", line 1565, in forward
+    video_outputs: BaseModelOutputWithPooling = self.get_video_features(
+                                                ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/dpham/anaconda3/envs/videojev/lib/python3.12/site-packages/transformers/utils/generic.py", line 965, in wrapper
+    return func(*args, **translated)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/dpham/anaconda3/envs/videojev/lib/python3.12/site-packages/transformers/utils/generic.py", line 911, in wrapper
+    output = func(self, *args, **kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/dpham/anaconda3/envs/videojev/lib/python3.12/site-packages/transformers/models/qwen3_5/modeling_qwen3_5.py", line 1407, in get_video_features
+    return self.get_image_features(pixel_values_videos, video_grid_thw, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/dpham/anaconda3/envs/videojev/lib/python3.12/site-packages/transformers/utils/generic.py", line 965, in wrapper
+    return func(*args, **translated)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/dpham/anaconda3/envs/videojev/lib/python3.12/site-packages/transformers/utils/generic.py", line 911, in wrapper
+    output = func(self, *args, **kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/dpham/anaconda3/envs/videojev/lib/python3.12/site-packages/transformers/models/qwen3_5/modeling_qwen3_5.py", line 1425, in get_image_features
+    vision_output: BaseModelOutputWithPooling = self.visual(
+                                                ^^^^^^^^^^^^
+  File "/home/dpham/anaconda3/envs/videojev/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1773, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/dpham/anaconda3/envs/videojev/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1784, in _call_impl
+    return forward_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/dpham/anaconda3/envs/videojev/lib/python3.12/site-packages/transformers/utils/generic.py", line 1040, in wrapper
+    output = func(self, *args, **kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/dpham/anaconda3/envs/videojev/lib/python3.12/site-packages/transformers/utils/output_capturing.py", line 262, in wrapper
+    outputs = func(self, *args, **kwargs)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/dpham/anaconda3/envs/videojev/lib/python3.12/site-packages/transformers/models/qwen3_5/modeling_qwen3_5.py", line 1115, in forward
+    hidden_states = blk(
+                    ^^^^
+  File "/home/dpham/anaconda3/envs/videojev/lib/python3.12/site-packages/transformers/modeling_layers.py", line 110, in __call__
+    return super().__call__(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/dpham/anaconda3/envs/videojev/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1773, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/dpham/anaconda3/envs/videojev/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1784, in _call_impl
+    return forward_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/dpham/anaconda3/envs/videojev/lib/python3.12/site-packages/transformers/utils/deprecation.py", line 171, in wrapped_func
+    return func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "/home/dpham/anaconda3/envs/videojev/lib/python3.12/site-packages/transformers/models/qwen3_5/modeling_qwen3_5.py", line 1013, in forward
+    hidden_states = hidden_states + self.attn(
+                                    ^^^^^^^^^^
+  File "/home/dpham/anaconda3/envs/videojev/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1773, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/dpham/anaconda3/envs/videojev/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1784, in _call_impl
+    return forward_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/dpham/anaconda3/envs/videojev/lib/python3.12/site-packages/transformers/utils/deprecation.py", line 171, in wrapped_func
+    return func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "/home/dpham/anaconda3/envs/videojev/lib/python3.12/site-packages/transformers/models/qwen3_5/modeling_qwen3_5.py", line 936, in forward
+    query_states, key_states = apply_rotary_pos_emb_vision(query_states, key_states, cos, sin)
+                               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/dpham/anaconda3/envs/videojev/lib/python3.12/site-packages/transformers/models/qwen3_5/modeling_qwen3_5.py", line 903, in apply_rotary_pos_emb_vision
+    k_embed = (k * cos) + (rotate_half(k) * sin)
+                           ~~~~~~~~~~~~~~~^~~~~
+torch.OutOfMemoryError: CUDA out of memory. Tried to allocate 2.69 GiB. GPU 0 has a total capacity of 47.35 GiB of which 2.11 GiB is free. Including non-PyTorch memory, this process has 45.09 GiB memory in use. Of the allocated memory 44.39 GiB is allocated by PyTorch, and 202.97 MiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True to avoid fragmentation.  See documentation for Memory Management  (https://pytorch.org/docs/stable/notes/cuda.html#environment-variables)
+Traceback (most recent call last):
+  File "/home/dpham/Documents/donghungpham/videojev/ak_eval/mn_gen.py", line 92, in <module>
+    pre = model(**inp, use_cache=True, logits_to_keep=1)   # only the last position (full logits of a long video prefix = 40 GB)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/dpham/anaconda3/envs/videojev/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1773, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/dpham/anaconda3/envs/videojev/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1784, in _call_impl
+    return forward_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/dpham/anaconda3/envs/videojev/lib/python3.12/site-packages/transformers/utils/generic.py", line 911, in wrapper
+    output = func(self, *args, **kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/dpham/anaconda3/envs/videojev/lib/python3.12/site-packages/transformers/models/qwen3_5/modeling_qwen3_5.py", line 1804, in forward
+    outputs = self.model(
+              ^^^^^^^^^^^
+  File "/home/dpham/anaconda3/envs/videojev/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1773, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/dpham/anaconda3/envs/videojev/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1784, in _call_impl
+    return forward_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/dpham/anaconda3/envs/videojev/lib/python3.12/site-packages/transformers/utils/generic.py", line 911, in wrapper
+    output = func(self, *args, **kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/dpham/anaconda3/envs/videojev/lib/python3.12/site-packages/transformers/models/qwen3_5/modeling_qwen3_5.py", line 1565, in forward
+    video_outputs: BaseModelOutputWithPooling = self.get_video_features(
+                                                ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/dpham/anaconda3/envs/videojev/lib/python3.12/site-packages/transformers/utils/generic.py", line 965, in wrapper
+    return func(*args, **translated)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/dpham/anaconda3/envs/videojev/lib/python3.12/site-packages/transformers/utils/generic.py", line 911, in wrapper
+    output = func(self, *args, **kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/dpham/anaconda3/envs/videojev/lib/python3.12/site-packages/transformers/models/qwen3_5/modeling_qwen3_5.py", line 1407, in get_video_features
+    return self.get_image_features(pixel_values_videos, video_grid_thw, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/dpham/anaconda3/envs/videojev/lib/python3.12/site-packages/transformers/utils/generic.py", line 965, in wrapper
+    return func(*args, **translated)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/dpham/anaconda3/envs/videojev/lib/python3.12/site-packages/transformers/utils/generic.py", line 911, in wrapper
+    output = func(self, *args, **kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/dpham/anaconda3/envs/videojev/lib/python3.12/site-packages/transformers/models/qwen3_5/modeling_qwen3_5.py", line 1425, in get_image_features
+    vision_output: BaseModelOutputWithPooling = self.visual(
+                                                ^^^^^^^^^^^^
+  File "/home/dpham/anaconda3/envs/videojev/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1773, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/dpham/anaconda3/envs/videojev/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1784, in _call_impl
+    return forward_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/dpham/anaconda3/envs/videojev/lib/python3.12/site-packages/transformers/utils/generic.py", line 1040, in wrapper
+    output = func(self, *args, **kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/dpham/anaconda3/envs/videojev/lib/python3.12/site-packages/transformers/utils/output_capturing.py", line 262, in wrapper
+    outputs = func(self, *args, **kwargs)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/dpham/anaconda3/envs/videojev/lib/python3.12/site-packages/transformers/models/qwen3_5/modeling_qwen3_5.py", line 1115, in forward
+    hidden_states = blk(
+                    ^^^^
+  File "/home/dpham/anaconda3/envs/videojev/lib/python3.12/site-packages/transformers/modeling_layers.py", line 110, in __call__
+    return super().__call__(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/dpham/anaconda3/envs/videojev/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1773, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/dpham/anaconda3/envs/videojev/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1784, in _call_impl
+    return forward_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/dpham/anaconda3/envs/videojev/lib/python3.12/site-packages/transformers/utils/deprecation.py", line 171, in wrapped_func
+    return func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "/home/dpham/anaconda3/envs/videojev/lib/python3.12/site-packages/transformers/models/qwen3_5/modeling_qwen3_5.py", line 1013, in forward
+    hidden_states = hidden_states + self.attn(
+                                    ^^^^^^^^^^
+  File "/home/dpham/anaconda3/envs/videojev/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1773, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/dpham/anaconda3/envs/videojev/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1784, in _call_impl
+    return forward_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/dpham/anaconda3/envs/videojev/lib/python3.12/site-packages/transformers/utils/deprecation.py", line 171, in wrapped_func
+    return func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "/home/dpham/anaconda3/envs/videojev/lib/python3.12/site-packages/transformers/models/qwen3_5/modeling_qwen3_5.py", line 936, in forward
+    query_states, key_states = apply_rotary_pos_emb_vision(query_states, key_states, cos, sin)
+                               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/dpham/anaconda3/envs/videojev/lib/python3.12/site-packages/transformers/models/qwen3_5/modeling_qwen3_5.py", line 903, in apply_rotary_pos_emb_vision
+    k_embed = (k * cos) + (rotate_half(k) * sin)
+                           ~~~~~~~~~~~~~~~^~~~~
+torch.OutOfMemoryError: CUDA out of memory. Tried to allocate 2.67 GiB. GPU 0 has a total capacity of 47.35 GiB of which 2.23 GiB is free. Including non-PyTorch memory, this process has 44.97 GiB memory in use. Of the allocated memory 44.24 GiB is allocated by PyTorch, and 238.32 MiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True to avoid fragmentation.  See documentation for Memory Management  (https://pytorch.org/docs/stable/notes/cuda.html#environment-variables)
+Traceback (most recent call last):
+  File "/home/dpham/Documents/donghungpham/videojev/ak_eval/mn_gen.py", line 92, in <module>
+    pre = model(**inp, use_cache=True, logits_to_keep=1)   # only the last position (full logits of a long video prefix = 40 GB)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/dpham/anaconda3/envs/videojev/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1773, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/dpham/anaconda3/envs/videojev/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1784, in _call_impl
+    return forward_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/dpham/anaconda3/envs/videojev/lib/python3.12/site-packages/transformers/utils/generic.py", line 911, in wrapper
+    output = func(self, *args, **kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/dpham/anaconda3/envs/videojev/lib/python3.12/site-packages/transformers/models/qwen3_5/modeling_qwen3_5.py", line 1804, in forward
+    outputs = self.model(
+              ^^^^^^^^^^^
+  File "/home/dpham/anaconda3/envs/videojev/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1773, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/dpham/anaconda3/envs/videojev/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1784, in _call_impl
+    return forward_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/dpham/anaconda3/envs/videojev/lib/python3.12/site-packages/transformers/utils/generic.py", line 911, in wrapper
+    output = func(self, *args, **kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/dpham/anaconda3/envs/videojev/lib/python3.12/site-packages/transformers/models/qwen3_5/modeling_qwen3_5.py", line 1586, in forward
+    outputs = self.language_model(
+              ^^^^^^^^^^^^^^^^^^^^
+  File "/home/dpham/anaconda3/envs/videojev/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1773, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/dpham/anaconda3/envs/videojev/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1784, in _call_impl
+    return forward_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/dpham/anaconda3/envs/videojev/lib/python3.12/site-packages/transformers/utils/generic.py", line 1040, in wrapper
+    output = func(self, *args, **kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/dpham/anaconda3/envs/videojev/lib/python3.12/site-packages/transformers/utils/output_capturing.py", line 262, in wrapper
+    outputs = func(self, *args, **kwargs)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/dpham/anaconda3/envs/videojev/lib/python3.12/site-packages/transformers/models/qwen3_5/modeling_qwen3_5.py", line 1212, in forward
+    hidden_states = decoder_layer(
+                    ^^^^^^^^^^^^^^
+  File "/home/dpham/anaconda3/envs/videojev/lib/python3.12/site-packages/transformers/modeling_layers.py", line 110, in __call__
+    return super().__call__(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/dpham/anaconda3/envs/videojev/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1773, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/dpham/anaconda3/envs/videojev/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1784, in _call_impl
+    return forward_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/dpham/anaconda3/envs/videojev/lib/python3.12/site-packages/transformers/models/qwen3_5/modeling_qwen3_5.py", line 788, in forward
+    hidden_states = self.linear_attn(
+                    ^^^^^^^^^^^^^^^^^
+  File "/home/dpham/anaconda3/envs/videojev/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1773, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/dpham/anaconda3/envs/videojev/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1784, in _call_impl
+    return forward_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/dpham/anaconda3/envs/videojev/lib/python3.12/site-packages/transformers/integrations/accelerate.py", line 941, in wrapped
+    output = forward_func(self, *args, **kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/dpham/anaconda3/envs/videojev/lib/python3.12/site-packages/transformers/models/qwen3_5/modeling_qwen3_5.py", line 539, in forward
+    core_attn_out, last_recurrent_state = self.chunk_gated_delta_rule(
+                                          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/dpham/anaconda3/envs/videojev/lib/python3.12/site-packages/torch/_dynamo/eval_frame.py", line 929, in _fn
+    return fn(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^
+  File "/home/dpham/anaconda3/envs/videojev/lib/python3.12/site-packages/fla/ops/gated_delta_rule/chunk.py", line 405, in chunk_gated_delta_rule
+    o, final_state = ChunkGatedDeltaRuleFunction.apply(
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/dpham/anaconda3/envs/videojev/lib/python3.12/site-packages/torch/autograd/function.py", line 576, in apply
+    return super().apply(*args, **kwargs)  # type: ignore[misc]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/dpham/anaconda3/envs/videojev/lib/python3.12/site-packages/fla/utils.py", line 222, in wrapper
+    return fn(*processed_args, **processed_kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/dpham/anaconda3/envs/videojev/lib/python3.12/site-packages/torch/amp/autocast_mode.py", line 517, in decorate_fwd
+    return fwd(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^
+  File "/home/dpham/anaconda3/envs/videojev/lib/python3.12/site-packages/fla/ops/gated_delta_rule/chunk.py", line 247, in forward
+    g, o, A, final_state, initial_state = chunk_gated_delta_rule_fwd(
+                                          ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/dpham/anaconda3/envs/videojev/lib/python3.12/site-packages/fla/ops/gated_delta_rule/chunk.py", line 91, in chunk_gated_delta_rule_fwd
+    o = chunk_fwd_o(
+        ^^^^^^^^^^^^
+  File "/home/dpham/anaconda3/envs/videojev/lib/python3.12/site-packages/fla/ops/common/chunk_o.py", line 519, in chunk_fwd_o
+    o = torch.empty_like(v)
+        ^^^^^^^^^^^^^^^^^^^
+torch.OutOfMemoryError: CUDA out of memory. Tried to allocate 1.50 GiB. GPU 0 has a total capacity of 47.35 GiB of which 1.39 GiB is free. Including non-PyTorch memory, this process has 45.81 GiB memory in use. Of the allocated memory 45.02 GiB is allocated by PyTorch, and 301.96 MiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True to avoid fragmentation.  See documentation for Memory Management  (https://pytorch.org/docs/stable/notes/cuda.html#environment-variables)
+20:47:12 finished
+23:21:05 gen resume (OOM-skip)
+SKIP OOM_PREFIX wJnF6O560LI 201478
+SKIP OOM_PREFIX KkHErmbPBbA 201090
+SKIP OOM_PREFIX E7_2Dd5nhWQ 215158
+SKIP OOM_PREFIX fwgIh3pPslI 202094
+SKIP OOM_PREFIX m0_0Ww1CP3I 211543
+SKIP OOM_PREFIX oc5elA8BcXg 213397
+200/695
+SKIP OOM_PREFIX Sg7xp9lMyZw 212098
+SKIP OOM_PREFIX 7_Ks7bxkItw 201113
+SKIP OOM_PREFIX rSs5pYGvDOQ 213403
+SKIP OOM_PREFIX SQLMMs7U7-g 204687
+SKIP OOM_PREFIX 9vXYtynwPYI_2 210556
+300/695
+400/695
+SKIP OOM_PREFIX T98lcCtL_ms_1 211078
+SKIP OOM_PREFIX FO5af8uz7F0 192678
+SKIP OOM_PREFIX _R9Op47U71g 213432
+SKIP OOM_PREFIX sj-I62ealBs 214950
+500/695
+SKIP OOM_PREFIX W_J4RtPT7-Q 212098
+SKIP OOM_PREFIX owNrlJcZfV4 204688
+SKIP OOM_PREFIX raCuO-tqQsU 198278
+SKIP OOM_PREFIX m8-OCy2-ELA 208144
+SKIP OOM_PREFIX OFiv28SHwRs 201508
+SKIP OOM_PREFIX ZieOSHfY0dI 172278
+SKIP OOM_PREFIX _OCFlyzxqLs 212684
+SKIP OOM_PREFIX uGx-s-FTGtg_2 204082
+SKIP OOM_PREFIX ZwYDg3hUZnU 212720
+SKIP OOM_PREFIX Rqt49mJR0aI 205314
+600/695
+SKIP OOM_PREFIX dQYkVOqyN_0 208430
+SKIP OOM_PREFIX SMWgbBjl5zI 198278
+SKIP OOM_PREFIX 4wnQXP3M2Q8 210838
+SKIP OOM_PREFIX AvGklj9FhbU 209408
+done
+01:19:33 gen resume finished

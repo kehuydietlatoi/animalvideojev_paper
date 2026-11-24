@@ -1,0 +1,145 @@
+{
+ "args": {
+  "name": "A_bce_randinit",
+  "head": "jev",
+  "loss": "bce",
+  "init": "random",
+  "epochs": 10,
+  "bs": 64,
+  "lr": 0.0003,
+  "train": "cache/train_o1",
+  "val": "cache/val_o3",
+  "max_train": 0,
+  "seed": 0,
+  "debug_holdout": 0
+ },
+ "n_train": 21586,
+ "n_val": 2417,
+ "best_val": {
+  "mAP": 0.3494,
+  "active_classes": 118,
+  "mAP_head": 0.632,
+  "mAP_middle": 0.4614,
+  "mAP_tail": 0.2407,
+  "F1_top1": 0.4741,
+  "F1_top2": 0.4956,
+  "thr_tuned_on_this_split": true,
+  "thr": -1.3276,
+  "F1_thr": 0.5572,
+  "floor_random": 0.0204
+ },
+ "init_val": {
+  "mAP": 0.0561,
+  "active_classes": 118,
+  "mAP_head": 0.2085,
+  "mAP_middle": 0.06,
+  "mAP_tail": 0.0191,
+  "F1_top1": 0.0493,
+  "F1_top2": 0.0561,
+  "thr_tuned_on_this_split": true,
+  "thr": -0.4805,
+  "F1_thr": 0.0608,
+  "floor_random": 0.0204
+ },
+ "curve": [
+  {
+   "epoch": 0,
+   "mAP": 0.0561,
+   "mAP_head": 0.2085,
+   "mAP_middle": 0.06,
+   "mAP_tail": 0.0191,
+   "F1_top1": 0.0493
+  },
+  {
+   "epoch": 1,
+   "train_loss": 7.8701,
+   "mAP": 0.2482,
+   "mAP_head": 0.5028,
+   "mAP_middle": 0.2401,
+   "mAP_tail": 0.192,
+   "F1_top1": 0.4075
+  },
+  {
+   "epoch": 2,
+   "train_loss": 6.1369,
+   "mAP": 0.2468,
+   "mAP_head": 0.5208,
+   "mAP_middle": 0.2731,
+   "mAP_tail": 0.173,
+   "F1_top1": 0.4233
+  },
+  {
+   "epoch": 3,
+   "train_loss": 5.9544,
+   "mAP": 0.2723,
+   "mAP_head": 0.5435,
+   "mAP_middle": 0.3189,
+   "mAP_tail": 0.1912,
+   "F1_top1": 0.4298
+  },
+  {
+   "epoch": 4,
+   "train_loss": 5.4766,
+   "mAP": 0.3007,
+   "mAP_head": 0.5644,
+   "mAP_middle": 0.3697,
+   "mAP_tail": 0.2128,
+   "F1_top1": 0.4436
+  },
+  {
+   "epoch": 5,
+   "train_loss": 5.2877,
+   "mAP": 0.3026,
+   "mAP_head": 0.5753,
+   "mAP_middle": 0.3867,
+   "mAP_tail": 0.2068,
+   "F1_top1": 0.4494
+  },
+  {
+   "epoch": 6,
+   "train_loss": 5.0817,
+   "mAP": 0.3203,
+   "mAP_head": 0.5905,
+   "mAP_middle": 0.4232,
+   "mAP_tail": 0.2179,
+   "F1_top1": 0.4444
+  },
+  {
+   "epoch": 7,
+   "train_loss": 4.9112,
+   "mAP": 0.3161,
+   "mAP_head": 0.605,
+   "mAP_middle": 0.4285,
+   "mAP_tail": 0.2057,
+   "F1_top1": 0.4588
+  },
+  {
+   "epoch": 8,
+   "train_loss": 4.7501,
+   "mAP": 0.3399,
+   "mAP_head": 0.6125,
+   "mAP_middle": 0.4467,
+   "mAP_tail": 0.2354,
+   "F1_top1": 0.4647
+  },
+  {
+   "epoch": 9,
+   "train_loss": 4.6488,
+   "mAP": 0.3417,
+   "mAP_head": 0.6206,
+   "mAP_middle": 0.4514,
+   "mAP_tail": 0.2347,
+   "F1_top1": 0.4717
+  },
+  {
+   "epoch": 10,
+   "train_loss": 4.5773,
+   "mAP": 0.3494,
+   "mAP_head": 0.632,
+   "mAP_middle": 0.4614,
+   "mAP_tail": 0.2407,
+   "F1_top1": 0.4741
+  }
+ ],
+ "seconds": 24
+}

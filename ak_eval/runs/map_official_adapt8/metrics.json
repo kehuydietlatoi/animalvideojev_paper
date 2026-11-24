@@ -1,0 +1,44 @@
+{
+ "n_clips": 2802,
+ "clips_at_8fps": 2378,
+ "mAP_overall": 0.19788221213396825,
+ "active_classes": 107,
+ "mAP_head": 0.43889008293121157,
+ "active_head": 17,
+ "mAP_middle": 0.14305562431683763,
+ "active_middle": 29,
+ "mAP_tail": 0.15678118333304447,
+ "active_tail": 61,
+ "floor_predict_nothing": 0.019508762099168152,
+ "floor_random_scores": 0.021057387096623404,
+ "per_family": {
+  "amphibians": {
+   "n": 214,
+   "mAP": 0.3774
+  },
+  "birds": {
+   "n": 1507,
+   "mAP": 0.17
+  },
+  "fish": {
+   "n": 62,
+   "mAP": 0.4549
+  },
+  "insects": {
+   "n": 253,
+   "mAP": 0.3001
+  },
+  "mammals": {
+   "n": 340,
+   "mAP": 0.3527
+  },
+  "reptiles": {
+   "n": 404,
+   "mAP": 0.2982
+  },
+  "sea_animals": {
+   "n": 22,
+   "mAP": 0.499
+  }
+ }
+}

@@ -1,0 +1,17 @@
+{
+  "choice": {
+    "n": 500,
+    "correct": 358,
+    "accuracy": 0.716,
+    "context": 262144
+  },
+  "n": 500,
+  "checkpoint_id": "c423395c-4193-4295-bb59-64673acefb11",
+  "manifest_sha256": "2e2ffc57c62f19784f7d913aa8d74ba4f5a0433e8ecf8c12cff74b67394e269b",
+  "grounding_context": 147456,
+  "qa_context": 262144,
+  "threshold": 0.25,
+  "max_frames": 2048,
+  "grounding_fps": 4.0,
+  "qa_fps": 2.0
+}

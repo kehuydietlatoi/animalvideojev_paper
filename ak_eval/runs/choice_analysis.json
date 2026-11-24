@@ -1,0 +1,70 @@
+{
+ "n": 500,
+ "accuracy": 71.6,
+ "any_gt_label_accuracy": 71.6,
+ "chance": 20.0,
+ "hardest_actions": [
+  [
+   "Shaking Head",
+   16,
+   50.0
+  ],
+  [
+   "Attending",
+   31,
+   54.8
+  ],
+  [
+   "Flying",
+   21,
+   57.1
+  ],
+  [
+   "Sensing",
+   74,
+   60.8
+  ],
+  [
+   "Keeping still",
+   75,
+   76.0
+  ],
+  [
+   "Walking",
+   39,
+   76.9
+  ]
+ ],
+ "easiest_actions": [
+  [
+   "Walking",
+   39,
+   76.9
+  ],
+  [
+   "Chirping",
+   44,
+   81.8
+  ],
+  [
+   "Preening",
+   11,
+   81.8
+  ],
+  [
+   "Eating",
+   24,
+   91.7
+  ],
+  [
+   "Swimming",
+   14,
+   92.9
+  ],
+  [
+   "Moving",
+   32,
+   93.8
+  ]
+ ]
+}
