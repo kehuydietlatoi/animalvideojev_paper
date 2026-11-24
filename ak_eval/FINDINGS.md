@@ -757,7 +757,7 @@ Reading:
 - **Ranking from val holds on test**: hybrid > linear > A > zero-shot, and hybrid beats linear significantly
   (+3.6 per-class, +5.4 micro-AP). Seeds are very stable (std 0.2).
 - **Literature context** (metric stated): per-class mAP 51.5 vs AK paper I3D 16.5 / SlowFast 20.5 / X3D 25.3;
-  micro-AP 70.9 vs MSQNet 73.1 (MSQNet fine-tunes its video backbone; ours is a frozen backbone + 0.7M-param head).
+  micro-AP 70.9 vs MSQNet 73.1 (MSQNet fine-tunes its video backbone; ours is a frozen backbone + ~3.0M-param head [corrected 2026-11-24, was "0.7M"]).
   ARTEMIS-line numbers (78–82) have unverified metric.
 - **Val overestimated the trained heads**: val → test per-class mAP hybrid 64.3 → 51.5, linear 61.0 → 47.8,
   A 40.1 → 35.1; micro-AP 75.1 → 70.9. **Zero-shot did not drop** (21.1 → 21.6), so the test clips are not harder
@@ -813,7 +813,7 @@ generative and "VideoJev zero-shot order 0"; all other rows average 3 name order
 on a 2,802-clip test subset — not comparable.)
 
 Supported:
-1. Frozen VideoJev + ~0.7M-param head is a strong, cheap recogniser: per-class 21.6 → **51.5 ± 0.2** (≈2× AK-paper
+1. Frozen VideoJev + ~3.0M-param head [corrected 2026-11-24, was "~0.7M"] is a strong, cheap recogniser: per-class 21.6 → **51.5 ± 0.2** (≈2× AK-paper
    end-to-end baselines, X3D 25.3); micro-AP **70.9** vs MSQNet 73.1 (which fine-tunes its video backbone).
 2. Scoring beats generating zero-shot (+4.9 per-class, +5.0 micro, significant; 1.8× faster), largest gap on tail.
 Not supported / limits:
@@ -1110,3 +1110,8 @@ one extra test look, reported as such, with val gain vs test gain side by side.
   official test, LoRA B − hybrid seed 0 (LoRA's starting head): **per-class mAP +6.52 [+4.75, +8.33]** (n=1000),
   **tail +6.35 [+3.52, +9.20]**, **micro-AP +6.82 [+6.47, +7.14]** (n=200) — all CIs exclude 0.
   F1 at the val-tuned threshold: 65.7 vs 60.4 (+5.4); top-1 F1 53.3 vs 49.7; top-2 F1 57.2 vs 52.9.
+
+## Correction (2026-11-24) — head parameter count
+Steps 24 and 26 called the hybrid a "~0.7M-param head". Counted from `runs/head/c_ep80/head.pt`: Jev part q+k
+(2 × 2560→512) + scalar bias = 2,622,465; per-class linear part 2560→140 = 358,540; **total ≈ 2.98M trainable**
+(~0.07 % of the 4B model). Linear-only head = 0.36M; pure Jev head A = 2.62M. Fixed inline in steps 24/26.
