@@ -12,3 +12,10 @@ VideoJev/
 __pycache__/
 *.pyc
 ak_eval/.archify/
+
+# LaTeX build artefacts (paper/)
+paper/**/*.log
+paper/*.blg
+paper/*.aux
+paper/*.bbl
+paper/*.out

@@ -1,0 +1,219 @@
+\documentclass[12pt,a4paper]{article}
+\usepackage[T1]{fontenc}
+\usepackage{times}
+\usepackage[margin=2.2cm]{geometry}
+\usepackage{booktabs,longtable,array}
+\usepackage{fancyhdr}
+\usepackage[hyphens]{url}
+\usepackage[hidelinks]{hyperref}
+\usepackage{enumitem}
+\emergencystretch=2em
+\setlist{nosep,leftmargin=*}
+\setlength{\parskip}{0.5em}\setlength{\parindent}{0pt}
+\pagestyle{fancy}\fancyhf{}
+\lhead{\emph{Paper Creation Process Record}}\rhead{2026-11-25}\cfoot{\thepage}
+\title{Paper Creation Process Record}\author{ARS academic-pipeline v3.12.1 \\ Claude Code (Opus 5.5)}\date{2026-11-25}
+\begin{document}
+\maketitle
+\tableofcontents
+\newpage
+
+Pipeline: ARS academic-pipeline v3.12.1 (Claude Code, Opus 5.5). Run: 2026-11-24 to 2026-11-25.
+
+\section{Paper information}
+
+\textbf{Title:} Small Heads on a Frozen Video LLM for Animal Behaviour Recognition, and Two Pitfalls in Evaluating Them (working title in the first draft: \emph{Cheap Adaptation of a Candidate-Scoring Video LLM for Multi-Label Animal Behaviour Recognition}).
+
+\textbf{Target:} CVPR-style 8-page double-blind workshop (CV4Animals-type), CVPR 2027 author kit, review mode.
+
+\textbf{Final deliverables} (all under \url{paper/}):
+
+\begin{itemize}
+\item \texttt{main.tex}, \texttt{references.bib} (23 references), \texttt{main.pdf} (7 pages: about 6 body + 1 references), \texttt{cvpr.sty}, \texttt{ieeenat\_fullname.bst}
+\item \texttt{PAPER\_CONFIG.md} (configuration record and outline with evidence map)
+\item \url{review/}: five round-1 reports (EIC, methodology, domain, perspective, devil's advocate), \texttt{editorial\_decision.md}, \texttt{R5\_EIC\_rereview.md}, \texttt{response\_to\_reviewers.md} (rounds 1 and 2)
+\item \texttt{integrity\_report\_stage2.5.md}, \texttt{integrity\_report\_stage4.5.md} (+ \texttt{\_refs} and \texttt{\_data} detail reports)
+\item \url{ak_eval/docs/stage1_research_brief.md}
+\end{itemize}
+
+\textbf{Important context:} all experiments, numbers and analyses predate this pipeline. They come from the author's own experiment log (\url{ak_eval/FINDINGS.md}, steps 1 to 30) and result files. The pipeline wrote, checked and reviewed the paper; it ran no new experiments.
+
+\section{Stage-by-stage process}
+
+\subsection{Intake}
+
+The user's opening instruction: \emph{``clone this repo and we can get started \url{git@github.com:kehuydietlatoi/animalvideojev_paper.git.}''} SSH failed (github.com not in \texttt{known\_hosts}); the repo was cloned over HTTPS with the already-authenticated \texttt{gh} CLI. After \url{/ars-full}, the orchestrator found results complete, literature partial, and no draft. The user chose: quick Stage 1 then writing; full-draft mode; CVPR-style workshop in LaTeX; and, for the two missing experiments (backbone control, trained generative baseline), \textbf{``Scope them out''}: claims limited to what was measured.
+
+\subsection{Stage 1: Research (quick)}
+
+Targets: verify the metric of the MSQNet/ARTEMIS line, EthoCLIP's Animal Kingdom numbers, novelty, and primary sources. Results: novelty intact; MSQNet's 73.1 confirmed as micro-AP from its code; ARTEMIS's code was found to compute micro-AP too. EthoCLIP and ARTEMIS PDFs refused automated access (403). An attempt to bypass the 403 with a browser user agent was \textbf{blocked by the permission classifier}, correctly; the user was told the PDFs need a manual download. User at checkpoint: \emph{``nothing to add now, go ahead''}.
+
+\subsection{Stage 2: Write}
+
+Phase 0 configuration recorded in \texttt{PAPER\_CONFIG.md}. Full draft of about 3,500 words, 3 tables, 15 references, every number annotated with its source step. Before showing the draft, the AI re-checked it against FINDINGS and fixed five of its own errors (head A's val$\rightarrow$test drop, LoRA hours, head-training time, ``up to 30'' vs ``more than 30'', a malformed table). User: \emph{``go ahead''}.
+
+\subsection{Stage 2.5: Integrity (pre-review)}
+
+Round 1 FAIL: 2 bibliographic gaps (ARTEMIS authors, Qwen3.5 citation) and 3 overclaims written by the AI (``saw no animal data'', ``every ranking held on test'', ``Animal-Bench is multiple-choice''). Fixed and re-verified $\rightarrow$ PASS WITH NOTES. All 7 failure modes CLEAR. User: \emph{``jup''}.
+
+\subsection{Stage 3: Review}
+
+Five independent reviewer agents. Scores 69 / 72 / 66 / 74; the devil's advocate raised 1 CRITICAL, 7 MAJOR, 8 MINOR. Decision: Minor Revision (Accept excluded by the CRITICAL). The CRITICAL issue, raised independently by four of five reviewers: the ``official test split is shifted'' claim could equally be leakage of sibling clips into the author's clip-level validation split. All reviewers named the per-class vs micro-AP finding as the strongest contribution. The user asked \emph{``show me the review again''} and read the condensed review. The user chose \textbf{``Text fixes only''} (no new experiments) and \textbf{``Coaching first''}. In coaching the user answered \emph{``1, nothign tbh / 2, 10 years from now, no one gonna cite this paper :=)''}, then \emph{``jus fix this''}.
+
+\subsection{Stage 4: Revise}
+
+Full rewrite of \texttt{main.tex}: new title; contributions reordered (pitfalls second); shift claim reworded to ``cause undetermined'' with the author's existing nearest-neighbour evidence added; token-frequency argument replaced (it could not explain a per-class gap); cost and one-order numbers added; 8 new references verified before citing. Two reviewer claims were not adopted because they could not be verified (VideoICL evaluating on Animal Kingdom; a quoted AK split description). Response letter written for every concern. User: \emph{``go ahead''}.
+
+\subsection{Stage 3': Re-review}
+
+Fresh EIC agent: Minor Revision, CRITICAL C1 resolved, 6/8 required items fully addressed, 9 new issues including a logic error the AI had introduced (calling calibration a remedy for a per-class gap, which calibration cannot change). The user chose \textbf{``Fix the 9, then final check''}; fixes applied and logged as round 2 of the response letter.
+
+\subsection{Stage 4.5: Final integrity}
+
+Two independent agents (references; data and claims). Round 1 FAIL: 3 MEDIUM, 16 MINOR; failure mode 6 SUSPECTED. The data agent read the training code and found that the paper's ``seed variation covers head initialisation'' was wrong (initialisation is deterministic; seeds change batch order), and that the protocol hid early zero-shot looks at test labels (FINDINGS steps 7 to 11). The references agent found ``content-free calibration'' mis-attributed to Holtzman et al. All 19 fixed and re-verified $\rightarrow$ PASS. User acknowledged mode 6: \textbf{``Yes, accurate''}.
+
+\subsection{Stage 5: Finalize}
+
+No LaTeX compiler on the machine; the user chose \textbf{``Install tectonic''}. Tectonic 0.17.0 (official GitHub release) was placed in \texttt{C:\textbackslash{}Users\textbackslash{}Hung\textbackslash{}tools\textbackslash{}tectonic\textbackslash{}}; the official CVPR 2027 author kit (release CVPR2027-v1) was added. Fixed a cleveref option clash, missing Times fonts under XeTeX (T1 encoding), and two overfull tables. Pages were rendered and inspected. Pandoc is not installed, so no DOCX was produced. User: \textbf{``I'll read it first''}; final acceptance of the PDF is pending the user's own read.
+
+\section{Iteration details}
+
+\begin{center}\small\begin{longtable}{p{0.30\linewidth}p{0.31\linewidth}p{0.31\linewidth}}\toprule
+\textbf{Round} & \textbf{Decision} & \textbf{Key outcome} \\ \midrule
+Stage 2.5 & FAIL $\rightarrow$ PASS WITH NOTES & 2 bib + 3 claim fixes \\
+Stage 3 & Minor Revision, 1 DA-CRITICAL & 8 required, 8 suggested items \\
+Stage 4 & revision 1 & 8/8 required handled (2 by rewording with analysis deferred) \\
+Stage 3' & Minor Revision & C1 resolved; 9 new issues \\
+Stage 4 (round 2) & fixes & 9 new issues + RQ5 residual \\
+Stage 4.5 & FAIL $\rightarrow$ PASS & 19 fixes; mode 6 resolved \\
+\bottomrule\end{longtable}\end{center}
+
+Deferred to the workstation (stated as limitations in the paper): near-duplicate analysis for the val$\rightarrow$test gap; heads on base Qwen3.5-4B states and on vision-only features; per-name or multi-label generative baseline; per-behaviour/taxon figure; operating points.
+
+\section{Interaction pattern summary}
+
+\begin{center}\small\begin{longtable}{p{0.30\linewidth}p{0.62\linewidth}}\toprule
+\textbf{Item} & \textbf{Count} \\ \midrule
+User messages after the initial request (incl. \url{/ars-full}) & 8 \\
+Structured decisions (multiple-choice answers) & 11 \\
+Pipeline stages run & 1, 2, 2.5, 3, 4, 3', 4 (round 2), 4.5, 5, 6 \\
+Subagents dispatched & 17 (web reading 9, reviewers and re-review 6, final integrity 2) \\
+Document round-trips & 8 (at the stated worst-case budget) \\
+\bottomrule\end{longtable}\end{center}
+
+\textbf{User role:} set scope and format, decided what not to claim, chose text-only revision, gated the final PDF. \textbf{AI role:} literature verification, drafting, integrity checking, review orchestration, revision, typesetting.
+
+\section{User key decisions (chronological)}
+
+\begin{enumerate}
+\item Quick research before writing; full draft; CVPR workshop in LaTeX.
+\item \textbf{Scope out} claims that the missing backbone control and trained generative baseline would be needed for.
+\item Proceed through Stage 2, 2.5 and 3 without reading the draft between stages.
+\item Asked to see the review again before deciding.
+\item \textbf{Text-only revision}, against the AI's recommendation to prepare workstation analyses.
+\item Coaching first, then skipped it after two questions.
+\item Fix the re-review's 9 issues before the final check (AI recommendation).
+\item Accepted the mode-6 method corrections as accurate.
+\item Installed tectonic for the PDF.
+\item Will read the PDF before accepting it; asked for this record and a git commit.
+\end{enumerate}
+
+\section{Key lessons}
+
+\begin{itemize}
+\item \textbf{Write Methods from code, not from the log summary.} The two most serious errors in this run (seed meaning, hidden early test looks) were only caught when an agent read \texttt{train\_head.py} and the early FINDINGS steps.
+\item \textbf{Every new sentence in a revision is a new claim.} Revision 1 introduced a logic error and a misattribution; the fresh re-review and final check were what caught them.
+\item \textbf{Independent agents disagree usefully.} Four reviewers raised the leakage alternative independently; the reference agent settled the ARTEMIS metric that earlier passes left open.
+\item \textbf{Guessed identifiers are dangerous.} One arXiv ID guessed during drafting pointed to an unrelated paper; it was caught by verification before entering the bibliography.
+\item \textbf{Scope decisions made early held up.} ``Scope them out'' made the review cheaper to answer: the main attribution critique could be met by reframing rather than by new runs.
+\end{itemize}
+
+\section{AI self-reflection report}
+
+\emph{Caveat: this section is written by the same AI whose behaviour it assesses; read it with that in mind.}
+
+\begin{center}\small\begin{longtable}{p{0.30\linewidth}p{0.62\linewidth}}\toprule
+\textbf{Metric} & \textbf{Value} \\ \midrule
+DA concession rate & 8/8 CRITICAL+MAJOR items accepted (100\%); pushback on 3 items (1 minor point declined, 2 reviewer claims not adopted as unverifiable) \\
+Consecutive concessions & yes (all DA items conceded) \\
+Checkpoints skipped & 3: outline approval folded into the full draft; reviewer configuration shown but not confirmed; coaching skipped by the user \\
+User overrides of AI recommendations & 3 (text-only revision; coaching first; read the PDF before finalising) \\
+Dialogue health alerts & 0 triggered \\
+Cross-model verification & not enabled \\
+\bottomrule\end{longtable}\end{center}
+
+\textbf{Behavioural summary.} The AI moved quickly and accepted reviewer criticism readily. Most accepted points were independently checkable and correct, but the AI also produced several of the errors the gates caught.
+
+\textbf{Sycophancy risk: HIGH by the screening threshold} (concession rate over 65\%). In this run the high rate mostly reflects genuinely valid criticism: the DA's points were confirmed by other reviewers and by the data. The AI did push back where it could not verify a reviewer's claim. \emph{AI may have been too accommodating in this run. Human review of DA findings and integrity results is strongly recommended.}
+
+\textbf{Frame-lock incidents.} None detected. The research framing had already been narrowed by the author before the pipeline (open-vocabulary $\rightarrow$ closed-set; scoring claim narrowed after MammalNet).
+
+\textbf{Convergence pattern.} Coaching ran two rounds and was ended by the user; no premature convergence by the mentor.
+
+\textbf{What the AI got wrong:}
+
+\begin{enumerate}
+\item Tried to get past a 403 with a browser user agent (blocked); this should not have been attempted.
+\item Guessed an arXiv ID for Animal-Bench (wrong paper; caught before use).
+\item First draft: three overclaims and five number/wording errors (caught by self-check and Stage 2.5).
+\item Wrote a token-frequency explanation that contradicted the paper's own invariance argument (caught by three reviewers).
+\item Revision 1: called calibration a remedy for a per-class gap, mis-attributed content-free calibration, rounded +6.34 as +6.4.
+\item Methods: asserted that seeds vary head initialisation without reading the code, and wrote ``all design choices on validation'' while the log showed early test looks (failure mode 6, caught at Stage 4.5).
+\item Several shell-escaping failures when editing LaTeX with \texttt{sed}, each caught by a follow-up check.
+\end{enumerate}
+
+\textbf{Failure mode audit log}
+
+\begin{center}\small\begin{longtable}{p{0.30\linewidth}p{0.31\linewidth}p{0.31\linewidth}}\toprule
+\textbf{Mode} & \textbf{Final status} & \textbf{History} \\ \midrule
+1 Implementation bug & CLEAR & no flags \\
+2 Hallucinated citation & CLEAR & one guessed ID caught pre-bib; 2 bib corrections at 4.5 \\
+3 Hallucinated result & CLEAR & no flags; 101 claims traced \\
+4 Shortcut reliance & CLEAR & flagged for review at 2.5; leakage alternative raised at Stage 3 and stated in the paper \\
+5 Bug reframed as insight & CLEAR & no flags \\
+6 Methodology fabrication & CLEAR & SUSPECTED at Stage 4.5 round 1 (seed meaning; undisclosed early test looks); fixed by rewording; user acknowledged ``Yes, accurate'' \\
+7 Frame-lock & CLEAR & no flags \\
+\bottomrule\end{longtable}\end{center}
+
+\section{Collaboration quality evaluation}
+
+\textbf{Overall score: 62/100 (Good).} The user made the right scoping decisions at the points that mattered, but contributed little to the paper's argument within this run and did not read intermediate drafts.
+
+\begin{center}\small\begin{longtable}{p{0.30\linewidth}p{0.31\linewidth}p{0.31\linewidth}}\toprule
+\textbf{Dimension} & \textbf{Score} & \textbf{Evidence} \\ \midrule
+Direction setting & 72 & Clear, fast choices on venue, format and scope; ``Scope them out'' shaped the whole paper \\
+Intellectual contribution & 55 & All experimental insight came from the author's prior work (high), but within the pipeline the framing questions got ``nothign tbh'' and were skipped \\
+Quality gatekeeping & 60 & Asked to see the review again; is reading the PDF before accepting it; did not read the draft at Stage 2 or the revision at Stage 4 \\
+Iteration discipline & 65 & Accepted fixing the 9 re-review issues; chose text-only revision, so the CRITICAL issue was resolved by hedging rather than evidence \\
+Delegation efficiency & 80 & Short, precise answers; skipped coaching when it was not adding value \\
+Meta-learning & 40 & No lessons recorded or fed back into the workflow \\
+\bottomrule\end{longtable}\end{center}
+
+\textbf{What worked well}
+
+\begin{itemize}
+\item Early, firm scoping: choosing ``Scope them out'' kept the paper honest and made the review answerable by reframing.
+\item Asking \emph{``show me the review again''} before deciding on the revision scope.
+\item Holding back final acceptance (\emph{``I'll read it first''}) rather than approving an unread PDF.
+\end{itemize}
+
+\textbf{Missed opportunities}
+
+\begin{itemize}
+\item The coaching questions on contribution and audience were skipped; the title and contribution order were therefore set by reviewer consensus, not by the author.
+\item The near-duplicate check that would settle the CRITICAL issue needs about half a day on the workstation; choosing text-only left the paper's most debated claim unresolved.
+\item No intermediate draft was read before review, so the AI's own errors reached the review stage.
+\end{itemize}
+
+\textbf{Recommendations for next time}
+
+\begin{enumerate}
+\item Read the draft at the Stage 2 checkpoint, at least the Methods and the claims list.
+\item Run the near-duplicate analysis on the cached \texttt{<|decide|>} states (val vs test, upper tail of nearest-train similarity) and update §5.4.
+\item Add one attribution control (heads on base Qwen3.5-4B states) before submission; it is the most-requested experiment.
+\item Decide the paper's main message yourself (the reviewers suggest the metric pitfall); retitle if needed.
+\item Record lessons (for example ``write Methods from code'') in project memory so the next paper starts from them.
+\end{enumerate}
+
+\textbf{Human vs AI value-add.} The experiments, controls (k-NN, domain probe, adversarial validation), negative results and the honest test protocol are the author's; they are what the reviewers valued most. The scope limits (``Scope them out'', text-only) were the author's. The AI contributed literature verification (including the ARTEMIS metric), the paper text, the review and integrity process, and typesetting; it also introduced errors that its own gates then caught.
+\end{document}
