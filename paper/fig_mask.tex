@@ -1,0 +1,32 @@
+% What each readout token can see under causal attention (TikZ). Included from main.tex with \input{fig_mask};
+% needs \oemark/\decmark from fig_arch.
+\begin{figure}[t]
+\centering
+\resizebox{\columnwidth}{!}{%
+\begin{tikzpicture}[font=\small, x=1.25cm, y=0.62cm]
+% column headers: the input, left to right
+\foreach \c/\t in {0/video, 1/question, 2/Flying\,\oemark, 3/Eating\,\oemark, 4/Walking\,\oemark}
+  \node[font=\footnotesize, anchor=base] at (\c+0.5, 0.3) {\t};
+\draw[->, black!50, line width=0.8pt] (0, 1.05) -- (5, 1.05) node[midway, above, font=\scriptsize, text=black!55] {input, read left to right};
+% rows: the readout tokens
+\foreach \r/\t/\n/\col in {1/Flying\,\oemark/3/oeD, 2/Eating\,\oemark/4/oeD, 3/Walking\,\oemark/5/oeD, 4/decision\,\decmark/5/decD} {
+  \node[anchor=east, font=\footnotesize] at (-0.1, -\r+0.5) {state at \t};
+  \foreach \c in {0,...,4} {
+    \pgfmathtruncatemacro{\seen}{\c < \n ? 1 : 0}
+    \ifnum\seen=1
+      \fill[\col!35] (\c+0.04, -\r+0.06) rectangle (\c+0.96, -\r+0.94);
+      \node[text=\col, font=\footnotesize] at (\c+0.5, -\r+0.5) {sees};
+    \else
+      \draw[black!25] (\c+0.04, -\r+0.06) rectangle (\c+0.96, -\r+0.94);
+      \node[text=black!40, font=\footnotesize] at (\c+0.5, -\r+0.5) {--};
+    \fi
+  }
+}
+\end{tikzpicture}}
+\caption{\textbf{What each marker token sees.} The language model reads the input left to right, and each token can
+only attend to what came before it. The marker after a name (\protect\oemark) therefore sees the video, the question,
+that name and all names listed before it, but none after it; only the decision token (\protect\decmark) at the end sees
+the whole list. A behaviour's state thus depends on which names precede it, which is why the order of the names
+changes the scores (\cref{sec:candidate}) and why we average over several random orders.}
+\label{fig:mask}
+\end{figure}

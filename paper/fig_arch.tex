@@ -1,0 +1,72 @@
+% Architecture overview (TikZ), deliberately simple. Included from main.tex with \input{fig_arch}.
+\newcommand{\oemark}{\textcolor{oeD}{\rule{1.5mm}{1.5mm}}}
+\newcommand{\decmark}{\textcolor{decD}{$\blacklozenge$}}
+\begin{figure*}[t]
+\centering
+\resizebox{\textwidth}{!}{%
+\begin{tikzpicture}[
+  font=\small, >={Stealth[length=2mm]},
+  frozen/.style={draw=frzD, fill=frzL, rounded corners=3pt, align=center, thick},
+  train/.style={draw=trnD, fill=trnL, rounded corners=3pt, align=center, thick},
+  state/.style={draw=#1, fill=white, rounded corners=1.5pt, minimum width=1.7cm, minimum height=4.6mm,
+                font=\footnotesize, line width=0.9pt},
+  flow/.style={->, line width=1.1pt, draw=black!65},
+  stagelbl/.style={font=\footnotesize\bfseries, text=black!55},
+]
+% ---------------------------------------------------------------- 1. input
+\node[stagelbl] at (2.35, 3.55) {1.\ Ask about all behaviours};
+\foreach \i in {2,1,0}
+  \draw[fill=frzL!50!white, draw=gray!70] (1.15+0.12*\i, 1.75+0.12*\i) rectangle ++(1.9, 1.15);
+\node at (2.1, 2.33) {video clip};
+\node[draw=gray!70, fill=white, rounded corners=3pt, align=left, font=\footnotesize, inner sep=4pt]
+  (prompt) at (2.35, 0.75)
+  {Which action is the animal performing?\\[2pt]
+   Flying \oemark\ \ Eating \oemark\ \ $\cdots$\ \ Walking \oemark\ \ \decmark};
+
+% ---------------------------------------------------------------- 2. frozen video LLM
+\node[stagelbl] at (6.9, 3.55) {2.\ One forward pass};
+\node[frozen, minimum width=2.6cm, minimum height=2.7cm] (lm) at (6.9, 1.55)
+  {\textbf{Video LLM}\\(VideoJev)\\[6pt]{\footnotesize\color{frzD}frozen}};
+\draw[flow] (3.35, 2.33) -- (3.35, 2.33 -| lm.west);
+\draw[flow] (prompt.east) -- (prompt.east -| lm.west);
+
+% ---------------------------------------------------------------- hidden states
+\node[stagelbl] at (10.35, 3.55) {3.\ One state per behaviour};
+\node[state=oeD]  (s1) at (10.35, 2.65) {Flying \oemark};
+\node[state=oeD]  (s2) at (10.35, 2.05) {Eating \oemark};
+\node[font=\small] at (10.35, 1.58) {$\vdots$};
+\node[state=oeD]  (s3) at (10.35, 1.05) {Walking \oemark};
+\node[state=decD] (sd) at (10.35, 0.30) {question \decmark};
+\draw[flow] (lm.east) -- ++(0.95, 0);
+\node[draw=gray!60, dashed, rounded corners=3pt, fit=(s1)(sd), inner sep=1.5mm] (cache) {};
+\node[font=\scriptsize, text=black!55, anchor=north] at (cache.south) {saved once per clip};
+
+% ---------------------------------------------------------------- trained head
+\node[stagelbl] at (13.85, 3.55) {4.\ Score each behaviour};
+\node[train, minimum width=2.5cm, minimum height=2.7cm] (head) at (13.85, 1.55)
+  {\textbf{Scoring head}\\[3pt]{\footnotesize VideoJev scorer}\\[-1pt]{\footnotesize $+$}\\[-1pt]{\footnotesize linear probe}\\[6pt]{\footnotesize\color{trnD}trained}};
+\draw[flow] (cache.east) -- (cache.east -| head.west);
+
+% ---------------------------------------------------------------- output scores
+\begin{scope}[shift={(15.65, 0)}]
+  \foreach \y/\n/\w in {2.65/Flying/1.35, 2.05/Eating/0.25, 1.05/Walking/0.75} {
+    \node[anchor=east, font=\footnotesize] at (1.0, \y) {\n};
+    \fill[trnD!80] (1.08, \y-0.13) rectangle ++(\w, 0.26);
+  }
+  \node[font=\small] at (1.55, 1.58) {$\vdots$};
+  \node[font=\scriptsize, text=black!55, align=center] at (1.55, 0.35) {one score per\\behaviour};
+\end{scope}
+\draw[flow] (head.east) -- ++(0.55, 0);
+\end{tikzpicture}}
+\caption{\textbf{How Animal-VideoJev recognises behaviours.} (1) All Animal Kingdom behaviours are listed as answer
+options, each followed by a marker token (\protect\oemark), and the list ends with a decision token (\protect\decmark);
+both are special tokens introduced by VideoJev~\cite{zhu2026videojev}. (2) A single
+pass of the frozen VideoJev model reads the video and the list. (3) The hidden state at each marker summarises that
+behaviour in the context of the video; the state at the decision token summarises the question. These states are saved
+once per clip. (4) A trained scoring head, a small output layer, turns the saved states into an independent score
+for every behaviour, so several behaviours can be present at once. Shown is our best head, which adds VideoJev's
+original scorer (comparing the question state with each behaviour state) to a per-behaviour linear probe
+(\cref{eq:jev,eq:hybrid}, \cref{fig:heads}). Only the head is trained; in the LoRA variant the video LLM is also
+adapted.}
+\label{fig:arch}
+\end{figure*}
