@@ -23,10 +23,8 @@
   }
 }
 \end{tikzpicture}}
-\caption{\textbf{What each marker token sees.} The language model reads the input left to right, and each token can
-only attend to what came before it. The marker after a name (\protect\oemark) therefore sees the video, the question,
-that name and all names listed before it, but none after it; only the decision token (\protect\decmark) at the end sees
-the whole list. A behaviour's state thus depends on which names precede it, which is why the order of the names
-changes the scores (\cref{sec:candidate}) and why we average over several random orders.}
+\caption{\textbf{What each readout state sees.} Attention runs left to right only: the state at a name's marker
+(\protect\oemark) sees the video, the question, that name and the names before it; only the decision state
+(\protect\decmark) sees the whole list (\cref{sec:candidate}).}
 \label{fig:mask}
 \end{figure}

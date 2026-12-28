@@ -61,8 +61,8 @@
 \caption{\textbf{How Animal-VideoJev recognises behaviours.} (1) All Animal Kingdom behaviours are listed as answer
 options, each followed by a marker token (\protect\oemark), and the list ends with a decision token (\protect\decmark);
 both are special tokens introduced by VideoJev~\cite{zhu2026videojev}. (2) A single
-pass of the frozen VideoJev model reads the video and the list. (3) The hidden state at each marker summarises that
-behaviour in the context of the video; the state at the decision token summarises the question. These states are saved
+pass of the frozen VideoJev model reads the video and the list. (3) The hidden state at each marker, $h_c$, summarises that
+behaviour in the context of the video; the state at the decision token, $h_d$, summarises the whole question. These states are saved
 once per clip. (4) A trained scoring head, a small output layer, turns the saved states into an independent score
 for every behaviour, so several behaviours can be present at once. Shown is our best head, which adds VideoJev's
 original scorer (comparing the question state with each behaviour state) to a per-behaviour linear probe

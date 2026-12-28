@@ -1,0 +1,12 @@
+all dataset noch mal erklären im abstract
+noch mal klarer scoring head erkären
+"Video- 054
+Jev’s own candidate scorer is one such head" umschreiben klarer
+nur minimal training, wie viel haben wir verbessert -> rq3
+RQ4-> open vocab wiederein
+" it consists of at most two linear projections and one 164
+linear layer" -> formel rein
+noch mal hd, hc schauen
+-Figure 3 klarer schreiben, den unterschied zwischen videojev scorer und linear probe
+machen klarer das problem mit dem test set -> action felht
+open vocab kleine teil in related work.

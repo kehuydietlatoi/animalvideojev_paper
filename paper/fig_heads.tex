@@ -4,43 +4,49 @@
 \centering
 \resizebox{\columnwidth}{!}{%
 \begin{tikzpicture}[
-  font=\small, >={Stealth[length=1.8mm]},
-  train/.style={draw=trnD, fill=trnL, rounded corners=3pt, align=center, thick, minimum height=7mm},
-  state/.style={draw=#1, fill=white, rounded corners=1.5pt, minimum width=1.75cm, minimum height=5.5mm,
-                line width=0.9pt},
+  font=\footnotesize, >={Stealth[length=1.8mm]},
+  train/.style={draw=trnD, fill=trnL, rounded corners=3pt, align=center, thick, minimum height=9mm, minimum width=3.3cm},
+  state/.style={draw=#1, fill=white, rounded corners=1.5pt, minimum width=1.55cm, minimum height=6mm, line width=0.9pt},
   flow/.style={->, line width=1pt, draw=black!65},
-  hname/.style={font=\bfseries, anchor=west, align=left},
-  note/.style={font=\footnotesize, text=black!60, anchor=west, align=left},
-  score/.style={anchor=west, font=\footnotesize},
+  rowl/.style={font=\footnotesize\bfseries, text=black!55, anchor=east},
+  box/.style={draw=black!55, rounded corners=2pt, minimum height=6mm},
 ]
-% ---------------------------------------------------------------- VideoJev scorer
-\node[hname] at (-1.0, 3.05) {VideoJev\\scorer};
-\node[state=decD] (qa) at (2.25, 3.35) {question \decmark};
-\node[state=oeD]  (ea) at (2.25, 2.75) {Eating \oemark};
-\node[train, minimum width=2.0cm] (ma) at (4.85, 3.05) {do they match?};
-\draw[flow] (qa.east) -- (ma.west |- qa.east);
-\draw[flow] (ea.east) -- (ma.west |- ea.east);
-\draw[flow] (ma) -- ++(1.35, 0) node[score] {score for Eating};
-\node[note] at (-1.0, 2.0) {VideoJev's original output layer, shared by all behaviours\\$\Rightarrow$ can also score names never seen in training};
-
-% ---------------------------------------------------------------- Linear probe
-\node[hname] at (-1.0, 1.0) {Linear\\probe};
-\node[state=decD] (ql) at (2.25, 1.0) {question \decmark};
-\node[train, minimum width=2.0cm] (dl) at (4.85, 1.0) {Eating detector};
+% column titles
+\node[font=\small\bfseries] at (2.0, 4.2) {VideoJev scorer};
+\node[font=\small\bfseries] at (6.0, 4.2) {Linear probe};
+% reads
+\node[rowl] at (-0.05, 3.3) {reads};
+\node[state=decD] (qa) at (1.15, 3.3) {$h_d$ \decmark};
+\node[state=oeD]  (ea) at (2.85, 3.3) {$h_{\text{Eating}}$ \oemark};
+\node[state=decD] (ql) at (6.0, 3.3) {$h_d$ \decmark};
+% does
+\node[rowl] at (-0.05, 1.95) {does};
+\node[train] (ma) at (2.0, 1.95) {compares the two:\\how similar are they?};
+\node[train] (dl) at (6.0, 1.95) {applies weights\\$w_{\text{Eating}}$ to $h_d$};
+\draw[flow] (qa.south) -- (qa.south |- ma.north);
+\draw[flow] (ea.south) -- (ea.south |- ma.north);
 \draw[flow] (ql) -- (dl);
-\draw[flow] (dl) -- ++(1.35, 0) node[score] {score for Eating};
-\node[note] at (-1.0, 0.2) {one learned detector per known behaviour $\Rightarrow$ only the 140 trained ones};
-
-% ---------------------------------------------------------------- Hybrid
-\node[hname] at (-1.0, -0.75) {Hybrid};
-\node[anchor=west] at (1.4, -0.75) {score from VideoJev scorer \ $+$ \ score from linear probe};
-\node[note] at (-1.0, -1.35) {best of both; starts exactly from the released VideoJev model};
-
-\draw[black!20] (-1.05, 1.65) -- (8.75, 1.65);
-\draw[black!20] (-1.05, -0.25) -- (8.75, -0.25);
+% output
+\node[box] (a) at (2.0, 0.65) {score A};
+\node[box] (b) at (6.0, 0.65) {score B};
+\draw[flow] (ma) -- (a);
+\draw[flow] (dl) -- (b);
+% learns / new names
+\node[rowl] at (-0.05, -0.25) {learns};
+\node at (2.0, -0.25) {one rule for all behaviours};
+\node at (6.0, -0.25) {separate weights for each};
+\node[rowl] at (-0.05, -0.85) {new name?};
+\node at (2.0, -0.85) {can score it};
+\node at (6.0, -0.85) {cannot score it};
+\draw[black!20] (4.0, 4.4) -- (4.0, -1.1);
+\draw[black!35] (-1.5, -1.25) -- (8.0, -1.25);
+% hybrid
+\node[rowl] at (-0.05, -1.75) {\textbf{Hybrid}};
+\node at (4.0, -1.75) {final score for Eating \ $=$ \ score A \ $+$ \ score B};
 \end{tikzpicture}}
-\caption{\textbf{The three scoring heads}, shown for one behaviour (\emph{Eating}). Every head does this for all 140
-behaviours at once and gives each its own independent score, so several behaviours can be detected in the same clip.
-The heads read the states saved in step~3 of \cref{fig:arch}; the hybrid is the head drawn in step~4.}
+\caption{\textbf{The two basic scoring heads and their combination}, shown for one behaviour (\emph{Eating}). The
+VideoJev scorer reads two states and asks whether they match (\cref{eq:jev}). The linear probe reads only the decision
+state and has its own weights for Eating (\cref{eq:probe}). The hybrid adds both scores (\cref{eq:hybrid}). All 140
+behaviours are scored this way, each independently.}
 \label{fig:heads}
 \end{figure}

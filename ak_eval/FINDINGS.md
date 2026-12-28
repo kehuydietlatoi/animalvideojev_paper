@@ -359,9 +359,19 @@ same rule as step 11, now justified on val; 8 fps on long clips buys +0.2 mAP fo
 
 **Candidate order matters a lot per clip:** median per-clip Spearman between orders 0.78 (10th pct 0.66); the top-1
 class agrees on only **49.6 %** of clips. mAP A − B = +1.9 (bootstrap CI includes 0), mostly from tail (17.2 vs 14.4).
-**Primacy bias:** the top-1 class sits in the first 20 of 140 positions on 33 % (A) / 37 % (B) of clips (14 % expected);
+**Primacy bias (withdrawn 2026-12-09, see correction below):** the top-1 class sits in the first 20 of 140 positions on 33 % (A) / 37 % (B) of clips (14 % expected);
 under the random order B this cannot be explained by which classes come first. Averaging the two orders keeps mAP and
 gives the best F1.
+**Correction (2026-12-09): primacy-bias claim withdrawn, removed from the paper.** It can no longer be traced to the
+original experimental result. (1) The 33 % for order A is not reproduced from the saved scores
+(`runs/phase1_zs_val/scores.jsonl`, adaptive fps); recomputing gives 32.4 %. The 37 % for order B is reproduced (37.1 %).
+No saved script or metrics file holds the first-20 rate (`analyze_phase1.py` does not compute it). (2) The 14 % reference
+(20/140) only holds if every clip gets its own random order. Orders A and B were each the same for all clips, so the first
+20 positions always hold the same 20 classes, and the rate also depends on how frequent those classes are; the sentence
+"under the random order B this cannot be explained by which classes come first" does not follow. A correct reference was
+not recorded. What still stands: the top-1 agrees between orders on only 49.6 %, which is enough to justify averaging
+orders. To restore the claim: compute the first-20 rate on the val_o3 cache (a different random order per clip, so 14 %
+is the right reference) and save it with the script.
 → **Caching decision (per PLAN rule): cache ~3 shuffled orders**, train the head on shuffled orders, average orders
 at eval. Disk conflict: 3 orders × ~17 GB for the main cache, plus the strict unseen caches (3 seeds) would exceed
 the 163 GB free if each also gets 3 orders — open decision.
@@ -492,7 +502,7 @@ Reading:
   with the cosine, step 16). Still 12 points below the linear head, although with the residual this head could in
   principle express a linear classifier (score includes q(d)·r_c, i.e. a per-class direction in the full 2560-d).
 - Remaining gap: not explained yet. Candidates: the class side `k(option_end state)` changes from clip to clip and
-  with the name position (step 12: primacy bias), adding noise a fixed per-class weight does not have; and the
+  with the name position (step 12: order sensitivity; the primacy-bias figure there is withdrawn), adding noise a fixed per-class weight does not have; and the
   1/√dim scaling slows learning of the per-class path. Untested.
 - Practical conclusion unchanged: the hybrid (b) — a plain linear part for seen classes plus the Jev score — is the
   best model (63.5); the modified Jev heads mainly matter for what they do on unseen classes.

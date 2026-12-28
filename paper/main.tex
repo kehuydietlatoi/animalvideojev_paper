@@ -37,17 +37,20 @@
 
 % ---------------------------------------------------------------- abstract
 \begin{abstract}
-We study a video large language model (LLM) as a multi-label animal behaviour recogniser when only small parts of it
-are trained. We use VideoJev-4B, which replaces the language-model output head with a scorer that reads one hidden
-state per candidate name, on Animal Kingdom (140 behaviours, long-tailed). With the backbone frozen, a 3.0M-parameter
-scoring head (a small trainable output layer) trained in minutes on cached hidden states reaches $51.5\pm0.2$ per-class mAP on the official test split, above
-the 2022 supervised baselines reported with the dataset (best 30.6); most of this comes from a linear probe on
-the frozen state. LoRA on the language model reaches 57.9 per-class mAP. We also report micro-averaged AP (70.9 and
-77.7), which pools all predictions and reflects a deployed system that applies one threshold to every behaviour, and
-we find that a validation split carved at random from the training clips overstates test per-class mAP by 11 to 13
-points for per-class heads and $k$-nearest neighbours, for reasons the released data cannot settle. Zero-shot, VideoJev beats its generative base model on Animal Kingdom ($+4.9$ per-class mAP) and,
-because it scores all 140 behaviours in one forward pass, is 1.8$\times$ faster with one name order; on a MammalNet
-subset it is slightly less accurate.
+We study how much a video large language model (LLM) needs to be trained to recognise animal behaviour. We use two
+datasets: Animal Kingdom, about 30K video clips of more than 850 species, where each clip is labelled with one or more
+of 140 behaviours and most behaviours are rare; and MammalNet, videos of mammals labelled with one of 12 broad
+behaviours, which we use only to test without training. Our model, VideoJev-4B, stays frozen. We train only a
+\emph{scoring head}, a small last layer that turns the model's internal vectors into one score per behaviour. With a
+3.0M-parameter head, per-class mAP on the official Animal Kingdom test split rises from 21.6 without training to
+$51.5\pm0.2$, above the 2022 supervised baselines reported with the dataset (best 30.6); adapting the language model
+with LoRA reaches 57.9. Most of the gain comes from a linear probe, which learns separate weights for each behaviour.
+The gain does not extend to unseen behaviours: on 35 behaviours held out from training, the trained heads are no
+better than the untrained model. We also find that checking a model on clips set aside from the
+training data makes it look too good: our hybrid head scores 64.3 per-class mAP on such clips, but only 51.5 on the
+official test split. Without training,
+VideoJev beats its generative base model on Animal Kingdom ($+4.9$ per-class mAP, 1.8$\times$ faster) but not on
+MammalNet.
 \end{abstract}
 
 % ---------------------------------------------------------------- 1 intro
@@ -69,33 +72,31 @@ the end of the list, so one forward pass scores every candidate. VideoJev was tr
 action recognition, and its listed training data include no animal-behaviour dataset.
 
 \textbf{Our goal} is to find out whether such a model can be turned into a practical animal-behaviour recogniser
-cheaply: without retraining the large model, only by training a \emph{scoring head} on top of it. By a scoring head
-we mean a small trainable output layer (0.4M to 3M parameters, under 0.1\% of the 4B model) that reads the hidden
-states of the frozen model and returns one score per behaviour; VideoJev's own candidate scorer is one such
-head~\cite{zhu2026videojev}. We ask three questions.
+cheaply, without retraining the large model. We keep the model frozen and train only a \emph{scoring head}. The idea
+is as follows. When the model reads a clip and a list of behaviour names, it produces vectors that summarise what it
+has read. A scoring head is the small last step that turns these vectors into one number per behaviour, saying how
+likely that behaviour is in the clip. It has 0.4M to 3M parameters, under 0.1\% of the 4B model. VideoJev is released
+with one such head, which its authors call the candidate scorer~\cite{zhu2026videojev}. We first use it without any
+training, then retrain it on animal behaviours and compare it with two other heads. We ask four questions.
 \begin{list}{}{\setlength{\leftmargin}{2.0em}\setlength{\labelwidth}{1.6em}\setlength{\labelsep}{0.4em}\setlength{\itemsep}{1pt}\setlength{\parsep}{0pt}\setlength{\topsep}{2pt}}
-\item[\textbf{Q1}] How far do scoring heads on the frozen model go, which kind of head works best, and how much does
-  adapting the model itself add?
-\item[\textbf{Q2}] How should such a recogniser be evaluated? A researcher cares about every behaviour, including
-  rare ones, which the dataset's per-class mAP measures; a deployed monitoring system keeps every prediction above
-  one threshold, which micro-averaged AP measures. Without an official validation split, one also has to check
-  whether a split carved from the training clips predicts test performance.
-\item[\textbf{Q3}] Without any training, does scoring every behaviour in one pass beat asking the generative base
-  model, in accuracy and in speed?
+\item[\textbf{Q1}] Which kind of scoring head works best?
+\item[\textbf{Q2}] How should such a recogniser be evaluated, with per-class mAP, which counts every behaviour
+  equally, or micro-averaged AP, which counts every prediction equally? And does a validation split carved from the
+  training clips predict test performance?
+\item[\textbf{Q3}] How much does a small amount of training improve the recogniser over no training at all?
+\item[\textbf{Q4}] Can a trained head still recognise behaviours it never saw during training
+  (\emph{open vocabulary})?
 \end{list}
-Answering each question gives one contribution of this paper:
+Answering these questions gives our contributions:
 \begin{enumerate}
-\item \textbf{A recogniser from scoring heads on a frozen video LLM.} We train three scoring heads of at most 3M
-  parameters on cached hidden states of VideoJev-4B, compare them with the supervised baselines released with the
-  dataset~\cite{ng2022animal}, and show that a head with its own detector for each behaviour beats one that only
-  compares behaviour names with the question, above all on rare behaviours. We also adapt the language model
-  with LoRA~\cite{hu2022lora} to see how much a frozen backbone leaves on the table.
-\item \textbf{Two views of accuracy and a validation pitfall.} We evaluate every model with per-class mAP and
-  micro-AP, show where they disagree and what each tells a practitioner, and show that a validation split carved at
-  random from the training clips overstates test performance.
-\item \textbf{Scoring vs.\ generating, zero-shot.} With identical frames, prompt and name order, we compare
-  VideoJev's direct scoring with log-likelihood scoring by its own generative base model, on Animal Kingdom and on
-  MammalNet~\cite{chen2023mammalnet}, for both accuracy and speed.
+\item \textbf{A comparison of scoring heads.} A head with its own weights for each behaviour beats one that only
+  compares behaviour names with the video, above all on rare behaviours.
+\item \textbf{Two views of accuracy and a validation pitfall.} We show where per-class mAP and micro-AP disagree, and
+  that a validation split carved at random from the training clips overstates test performance.
+\item \textbf{The gain from minimal training.} We measure the step from no training (where we also compare VideoJev
+  with its generative base model) to a trained head, and to LoRA~\cite{hu2022lora} on the language model.
+\item \textbf{An open-vocabulary test.} We hold out 35 behaviours from training and show that training improves the
+  behaviours it sees but not the unseen ones.
 \end{enumerate}
 
 % ---------------------------------------------------------------- 2 related
@@ -113,6 +114,14 @@ and ARTEMIS~\cite{artemis2025}. EthoCLIP~\cite{jing2026ethoclip} pretrains a vid
 corpus built partly from existing datasets; we found no result of it on the official Animal Kingdom action split to
 compare with.
 
+\paragraph{Open-vocabulary recognition.}
+An open-vocabulary classifier scores a class from its name, so it can be asked about classes without training
+examples. For video, ActionCLIP~\cite{wang2021actionclip} and X-CLIP~\cite{ni2022xclip} match videos against label
+text, and Gupta et al.~\cite{gupta2024ovmlvc} extend this to multi-label video. Training on a fixed set of classes can
+damage this ability: prompts learned for some classes generalise poorly to unseen ones~\cite{zhou2022cocoop}, and
+fine-tuning can make zero-shot models less robust, which averaging old and new weights reduces~\cite{wortsman2022wiseft}.
+We test whether VideoJev's scorer keeps the ability after training on animal behaviours (\cref{sec:openvocab}).
+
 \paragraph{Video LLMs and animals.}
 Animal-Bench~\cite{jing2024animalbench} evaluates eight multimodal video models on 13 animal-centric tasks spanning
 819 species, and VideoICL~\cite{kim2025videoicl} adapts video LLMs to out-of-distribution domains by in-context
@@ -125,8 +134,7 @@ information is present in their hidden states and a linear probe trained on them
 out~\cite{zhang2024vlmclassify}. VideoJev~\cite{zhu2026videojev} trains a candidate
 scorer on Qwen backbones (Qwen3.5-4B~\cite{qwen35} and a larger Qwen3.6 model) and reports that direct readout outperforms autoregressive answering on the
 same data; HiProbe-VAD~\cite{cai2025hiprobe} probes hidden states of tuning-free multimodal LLMs for anomaly
-detection; open-vocabulary multi-label video classifiers score label-text queries against video
-features~\cite{gupta2024ovmlvc}. LLMs that choose among listed options are sensitive to option order and
+detection. LLMs that choose among listed options are sensitive to option order and
 position~\cite{zheng2024mcq}, which we also observe (\cref{sec:method}).
 
 % ---------------------------------------------------------------- 3 method
@@ -135,10 +143,8 @@ position~\cite{zheng2024mcq}, which we also observe (\cref{sec:method}).
 
 \input{fig_arch}
 Our method has two parts. First, we use VideoJev~\cite{zhu2026videojev} as a frozen video model that already knows
-how to score a list of answers. We chose it because its interface fits multi-label recognition: it reads a score for
-every listed candidate directly from a hidden state, without generating text, so all 140 behaviours of Animal
-Kingdom receive a score from a single forward pass. A generative video LLM would instead need extra decoding work for
-every behaviour (\cref{sec:intro}). Second, we train a scoring head on VideoJev's hidden states so that its scores fit
+how to score a list of answers. We chose it because its interface fits multi-label recognition: all 140 behaviours of Animal
+Kingdom receive a score from a single forward pass, without generating text (\cref{sec:intro}). Second, we train a scoring head on VideoJev's hidden states so that its scores fit
 the Animal Kingdom behaviours. The video LLM itself stays frozen, unlike the animal-behaviour models that fine-tune
 their video backbone~\cite{mondal2023msqnet,zhong2025animalmotionclip,artemis2025}; only in one experiment do we also
 adapt it, with LoRA (\cref{sec:lora}).
@@ -151,10 +157,13 @@ a whole, taken at the decision token. (4)~The scoring head turns these 141 vecto
 behaviour. The scores are independent of each other, not normalised to sum to one, so a clip can contain several
 behaviours at once, as Animal Kingdom's multi-label annotation requires. The figure also shows why the approach is
 cheap. The expensive step~(2) runs only once per clip, and its output is saved (dashed box), so every scoring head is
-trained on the saved states in minutes (\cref{sec:heads}). And because step~(4) is the only part we train, the
-differences between our frozen-backbone models in \cref{sec:results} are differences between scoring heads alone.
-The scoring head is not an attention layer or another transformer block: it consists of at most two linear
-projections and one linear layer.
+trained on the saved states in minutes (\cref{sec:heads}). The scoring head is not an attention layer or another transformer block. It is built only from \emph{linear
+layers}~\cite{goodfellow2016deeplearning}, each of which multiplies a vector $x$ by a learned matrix $W$ and adds a
+learned vector $b$~\cite{goodfellow2016deeplearning}:
+\begin{equation}
+  f(x) = Wx + b.
+  \label{eq:linear}
+\end{equation}
 
 \subsection{VideoJev in brief}
 \input{fig_mask}
@@ -164,8 +173,16 @@ encoder and merger frozen. VideoJev adds two special tokens to the vocabulary, \
 and \texttt{<|decide|>} (the decision token), both initialised from Qwen's end-of-turn token \texttt{<|im\_end|>}
 and learned during its training~\cite{zhu2026videojev}; we use them unchanged. The input is the video tokens, a task
 instruction, the query, then the candidates, each followed by an \texttt{<|option\_end|>} token, and finally a
-\texttt{<|decide|>} token. Let $h_d$ be the last-layer
-state at \texttt{<|decide|>} and $h_c$ the state at the marker after candidate $c$. The language model keeps its
+\texttt{<|decide|>} token. A \emph{hidden state} is the vector that the model computes for one token; it encodes what the model
+has understood up to that token. Its length, 2,560, is fixed by the backbone (Qwen3.5-4B). We use two kinds, both from
+the last layer:
+\begin{itemize}
+\item $h_d \in \mathbb{R}^{2560}$, the \emph{decision state}, at the \texttt{<|decide|>} token: one vector per clip,
+  summarising the video, the question and the whole list of names.
+\item $h_c \in \mathbb{R}^{2560}$, the \emph{candidate state}, at the marker after the name of behaviour $c$: one
+  vector per behaviour (140 per clip), summarising that name in the context of the video.
+\end{itemize}
+The language model keeps its
 ordinary causal attention, with no special mask between candidates~\cite{zhu2026videojev}: $h_c$ sees the video, the query, candidate $c$
 and all candidates listed before it, and only $h_d$ sees the whole list.
 
@@ -174,38 +191,44 @@ the input, and a shaded cell means that the state can attend to that part. Going
 like a staircase: the state at \emph{Flying}, listed first, sees the video, the question and \emph{Flying} only; the
 state at \emph{Eating} also sees \emph{Flying}; and only the decision state in the last row sees every name. This has
 two consequences for our work. First, $h_d$ is the only state that has seen the complete list, which makes it a
-summary of the clip and the whole question; it is the input of our linear probe (\cref{sec:heads}). Second, the
+summary of the clip and the whole question; it is the input of our linear probe (\cref{sec:heads}; \cref{fig:mask} shows only what each state can see, the
+probe itself is drawn in \cref{fig:heads}). Second, the
 state of a behaviour depends on which names come before it, so the same clip can receive different scores when the
 names are listed in another order; we measure and counter this in \cref{sec:candidate}.
 
-VideoJev's original output layer, its candidate scorer~\cite{zhu2026videojev}, turns these states into scores. Two
-linear maps $q$ and $k$ project $h_d$ and $h_c$ to 512 dimensions, a bar denotes $\ell_2$ normalisation, and the
-score of candidate $c$ is the scaled cosine similarity
+VideoJev's original output layer, its candidate scorer, turns these states into scores. The formula is not ours: it
+is Eq.~(1) of the VideoJev paper~\cite{zhu2026videojev} (its Sec.~2.1), restated in shorter notation. Two linear layers
+(\cref{eq:linear}) first shrink both states from 2,560 to 512 numbers~\cite{zhu2026videojev},
+\begin{equation}
+  q(h_d) = W_q h_d + b_q, \qquad k(h_c) = W_k h_c + b_k,
+  \label{eq:proj}
+\end{equation}
+with $W_q, W_k \in \mathbb{R}^{512 \times 2560}$. The score of behaviour $c$ then measures how similar the two results
+are~\cite{zhu2026videojev}:
 \begin{equation}
   s^{\text{jev}}_c = 10\, \bar q(h_d)^{\top} \bar k(h_c) + b,
   \label{eq:jev}
 \end{equation}
-with fixed scale 10 and one learned scalar bias $b$. We call this layer the \emph{VideoJev scorer}. With its
-released weights it is our zero-shot model.
+where a bar means scaling the vector to length one, so the product is a cosine similarity, and $b$ is one learned
+number. We call this layer the \emph{VideoJev scorer}. With its released weights it is our zero-shot model.
 
 \subsection{Animal Kingdom as candidate scoring}
 \label{sec:candidate}
-We list all 140 official behaviour names, unedited apart from a trailing period, as candidates of a single question
-and use the raw logits $s_c$ as per-class scores. Softmax probabilities make co-occurring behaviours compete and gave
+We list all 140 official behaviour names as candidates of a single question, in their original wording with a full
+stop appended (\emph{Flying.}), and use the raw logits $s_c$ as per-class scores. Softmax probabilities make co-occurring behaviours compete and gave
 lower mAP in a pilot on 400 training clips with an earlier 139-name list (26.0 vs.\ 28.9). % step 5
 Animal Kingdom clips are short (median 3.7\,s), so VideoJev's default of 2 frames per second leaves only a few
 temporal steps; we use 8\,fps for clips shorter than 10\,s and 4\,fps otherwise, at native resolution, a rule we
 confirmed on our validation split (\cref{sec:setup}). % step 9, 12
 
 \paragraph{The order of the names matters.}
-As \cref{fig:mask} shows, the state of a behaviour depends on the names listed before it. If \emph{Eating} were
-listed before \emph{Flying} instead of after it, its state would no longer include \emph{Flying}, and its score could
-change. Scores can therefore depend on the order in which names are listed, as for LLMs choosing among
-options~\cite{zheng2024mcq}. VideoJev anticipates this and randomly permutes
+As \cref{fig:mask} shows, the state of a behaviour depends on the names listed before it. Scores can therefore change when the names are reordered, as for LLMs choosing among options~\cite{zheng2024mcq}. VideoJev anticipates this and randomly permutes
 the options of its training questions to reduce position bias~\cite{zhu2026videojev}, but does not report how much
 order sensitivity remains. We measured it: between the canonical order and a random
-order, the zero-shot top-1 behaviour agrees on only 49.6\% of validation clips, and the top-1 falls among the first 20 listed names on
-33--37\% of clips instead of the expected 14\%. Seen as an annotator, the zero-shot model is thus unreliable from one
+order, the zero-shot top-1 behaviour agrees on only 49.6\% of validation clips.
+% 2026-12-09: primacy-bias claim (top-1 in the first 20 names on 33-37% vs 14% expected) removed: it cannot be
+% traced to the saved step-12 results (see FINDINGS.md, step 12, correction).
+Seen as an annotator, the zero-shot model is thus unreliable from one
 order to the next. Because a single order mixes a behaviour's evidence with the position it happens to get, we score
 each clip under three random name orders and average the scores, unless stated otherwise; three is a compromise
 between this averaging and the cost of one forward pass and cached state per order. We report one-order numbers
@@ -221,29 +244,37 @@ random order for every clip, so that across the training set each name is seen a
 fixed place. Building the cache took about 11 GPU-hours on one RTX 6000 Ada (48\,GB) and 34\,GB of disk
 for 30K clips. % steps 13, 23, 24
 \input{fig_heads}
-On this cache we train three scoring heads. \Cref{fig:heads} shows how each one scores a single behaviour,
-\emph{Eating}; every head does the same for all 140 behaviours at once. The heads differ in which states they read
+On this cache we train three scoring heads. \Cref{fig:heads} shows how each one scores a single behaviour, \emph{Eating}. The heads differ in which states they read
 and in whether they hold parameters for each behaviour, and comparing them shows which kind of head works best
 (\cref{sec:head}).
 \begin{itemize}
 \item \textbf{VideoJev scorer (retrained).} VideoJev's original output layer, \cref{eq:jev}, initialised from
-  VideoJev-4B and retrained with binary cross-entropy (BCE); 2.62M parameters. As the top row of \cref{fig:heads}
+  VideoJev-4B and retrained on the Animal Kingdom training clips (21,587 clips with their behaviour labels,
+  \cref{sec:setup}) with binary cross-entropy (BCE); 2.62M parameters. We retrain it because its released weights
+  were learned on temporal grounding and multiple-choice questions, not on animal behaviour~\cite{zhu2026videojev}. As the left side of \cref{fig:heads}
   shows, it compares the question state with the behaviour's own marker state through projections shared by all
-  behaviours. It has no parameters of its own for any behaviour and can therefore score any name, also one never seen
-  in training.
-\item \textbf{Linear probe.} A 140-way linear layer on the frozen $h_d$, trained with the asymmetric loss
-  (ASL)~\cite{ridnik2021asl}; 0.36M parameters. A linear layer trained on the hidden states of a frozen model is
+  behaviours. It has no parameters of its own for any behaviour, so it accepts any name, also one never seen in
+  training; accepting a name does not mean that it scores it well.
+\item \textbf{Linear probe.} A single linear layer with 140 outputs on the frozen $h_d$, trained on the same clips
+  with the asymmetric loss (ASL)~\cite{ridnik2021asl}; 0.36M parameters. A linear layer trained on the hidden states of a frozen model is
   called a \emph{linear probe}; it is the standard test of what a frozen representation
-  encodes~\cite{alain2017probes,radford2021clip}. As the middle row shows, it ignores the marker states and learns one
-  weight vector per behaviour, a detector that is applied to the question state. It can score only the 140 trained
-  behaviours, but it gives each of them, rare ones included, its own decision direction.
-\item \textbf{Hybrid.} The sum of both scores (bottom row),
+  encodes~\cite{alain2017probes,radford2021clip}. It ignores the candidate states $h_c$. For each behaviour it learns its own weight vector
+  $w_c \in \mathbb{R}^{2560}$ and number $b_c$, and the score is~\cite{alain2017probes}
   \begin{equation}
-    s_c = s^{\text{jev}}_c + w_c^{\top} h_d + b_c,
+    s^{\text{lin}}_c = w_c^{\top} h_d + b_c.
+    \label{eq:probe}
+  \end{equation}
+  The probe can score only the 140 trained behaviours, but each of them, rare ones included, has weights that no other
+  behaviour shares.
+\item \textbf{Hybrid.} Both heads are evaluated on the same cached clip, and for each behaviour their two numbers
+  are added (bottom of \cref{fig:heads}),
+  \begin{equation}
+    s_c = s^{\text{jev}}_c + s^{\text{lin}}_c = s^{\text{jev}}_c + w_c^{\top} h_d + b_c,
     \label{eq:hybrid}
   \end{equation}
   with the VideoJev scorer initialised from its released weights and the per-class part $(w_c, b_c)$ initialised at
-  zero, so training starts exactly at the zero-shot model; 2.98M parameters. Like label-query models, it combines a
+  zero, so training starts exactly at the zero-shot model. Both parts are then trained together on the summed score;
+  2.98M parameters. Like label-query models, it combines a
   per-class classifier with a score computed from the label text. This is the scoring head drawn in step~4 of
   \cref{fig:arch}.
 \end{itemize}
@@ -273,16 +304,17 @@ settings were not tuned: one epoch takes about 16 hours on one 48\,GB GPU (peak 
 budget allowed a single run. % step 30
 
 \subsection{Generative baseline}
-The generative baseline is the original Qwen3.5-4B with thinking disabled. It receives the same frames and question,
-followed by the 140 names in the same order as VideoJev's first order and the instruction to answer with the name of
-the action from the list. The score of behaviour $c$ is the summed log-probability of its name as the answer. We
+The generative baseline is the original Qwen3.5-4B. It receives the same frames and question, followed by the 140
+names (without the full stop) in the same order as VideoJev's first order and the instruction to answer with the name
+of the action from the list. We switch off its \emph{thinking} mode, in which the model writes out its reasoning before
+answering, because we score each name as the immediate answer; reasoning text would add generation time and a different
+context for every clip. VideoJev generates no text at all, and its released processor opens no answer turn, so it has no
+reasoning step either. The score of behaviour $c$ is the summed log-probability of its name as the answer. We
 compute all 140 scores from one shared prefix by branching the cached key-value and recurrent states, which matches a
-full forward pass with the name appended (difference $\le 0.007$). Summed and length-normalised scores give identical
-\pc{} (shifting or rescaling a name's scores by a per-name amount does not change the ranking of clips within a
-class); the sum is better for micro-AP, so we use it. This baseline asks for a single answer, uses one name order, is
-uncalibrated, and its frames and prompt were chosen for VideoJev. Domain-conditional PMI~\cite{holtzman2021surface}
-subtracts a per-name prior and would therefore change only micro-AP and top-1; a per-name yes/no or multi-label prompt
-could also change \pc{}. % step 23
+full forward pass with the name appended (difference $\le 0.007$). We use the sum: length normalisation gives identical
+\pc{} and the sum is better for micro-AP. This baseline asks for a single answer, uses one name order, is
+uncalibrated, and its frames and prompt were chosen for VideoJev. A prior correction such as domain-conditional PMI~\cite{holtzman2021surface} would change only micro-AP and top-1;
+a per-name yes/no or multi-label prompt could also change \pc{}. % step 23
 
 % ---------------------------------------------------------------- 4 setup
 \section{Experimental Setup}
@@ -292,10 +324,14 @@ could also change \pc{}. % step 23
 From the official Animal Kingdom training split (24,004 clips) we carve a validation split of 2,417 clips by
 iterative multi-label stratification at clip level with a fixed seed, and train on the remaining 21,587 (one corrupt
 video skipped). Animal Kingdom releases no source-video identifiers, so clips cut from the same source video may fall
-on both sides of this split. All reported test numbers use the official test split (6,096 clips; 127 of the 140
-behaviours have at least one positive). For MammalNet~\cite{chen2023mammalnet} we use 695 of its 3,841 test clips:
-those whose source videos were in the first 70\,GB of the video archive we streamed, an availability subset rather
-than a random sample. % steps 12, 29
+on both sides of this split. All reported test numbers use the official test split (6,096 clips).
+\textbf{13 of the 140 behaviours are missing from this test split}: not a single test clip shows them, among them
+\emph{Molting}, \emph{Spitting} and \emph{Lying Down}. Average precision cannot be computed for them, so all test
+scores are averages over the other 127. All 13 are rare behaviours, so the tail score covers only 81 of the 94 tail
+behaviours, and our results say nothing about how well these 13 are recognised. For
+MammalNet~\cite{chen2023mammalnet} we use 695 of its 3,841 test clips. We downloaded only the first 70\,GB of its video
+archive, and these are the test clips whose videos were in that part; they were therefore not drawn at random and may
+not represent the full test split. % steps 12, 29
 
 \paragraph{Metrics.}
 Our main metric is per-class mAP: average precision per behaviour, averaged over behaviours with at least one
@@ -358,13 +394,14 @@ LoRA + hybrid$^{\ddagger}$ & LoRA & 29.9M + 2.98M & 57.9 & 76.0 / 65.4 / 51.4 & 
 \end{tabular}
 \end{table*}
 
-\subsection{A strong recogniser from scoring heads}
+\subsection{How much does minimal training improve? (Q3)}
 \label{sec:recog}
-\cref{tab:main} gives the main results. Zero-shot, VideoJev-4B reaches 21.6 \pc{}, between supervised SlowFast and
-X3D, although Animal Kingdom is not among its listed training data. (Its base model's pretraining data are not
-disclosed, and Animal Kingdom clips come from public online video, so we cannot rule out exposure to some source
-videos.) Training a scoring head on the frozen states lifts it to $51.5\pm0.2$ (hybrid, 3 seeds), above every 2022 baseline
-reported with the dataset, with the tail rising from 20.0 to 45.3. % step 24
+\cref{tab:main} gives the main results. The starting point is no training: zero-shot, VideoJev-4B reaches 21.6 \pc{},
+between supervised SlowFast and X3D, although Animal Kingdom is not among its listed training data. (Its base model's
+pretraining data are not disclosed, and Animal Kingdom clips come from public online video, so we cannot rule out
+exposure to some source videos.) Training only the scoring head, under 0.1\% of the model's parameters and a few
+minutes on cached states, raises this to $51.5\pm0.2$ (hybrid, 3 seeds): \textbf{$+29.9$ points}, more than doubling
+the score and passing every 2022 baseline reported with the dataset. Rare behaviours gain too (tail 20.0 to 45.3). % step 24
 These baselines are trained CNNs from a different generation, and they are the only published Animal Kingdom
 results whose per-class protocol we could confirm, so we compare only with them.
 
@@ -387,29 +424,12 @@ LoRA model,
 which suggests that training on shuffled orders reduces order sensitivity; we did not measure this on test.
 % step 30
 
-\subsection{Which head works best}
-\label{sec:head}
-A head needs its own parameters for each behaviour. On test, the retrained VideoJev scorer, which has none, is the
-weakest trained model (35.1), below the linear probe (47.8); the gap
-lies in the middle (44.2 vs.\ 53.5) and above all the tail (25.8 vs.\ 42.2), while the head segment is level. The
-frozen states contain the information; the shared scorer in \cref{eq:jev}, which must place every behaviour through
-one projection of its name state, does not extract it as well. A validation ablation points the same way: against a
-randomly initialised VideoJev scorer (40.6 validation \pc{}), widening the projection from 512 to 2,560 dimensions or learning the
-scale changed nothing (40.6, 40.7), removing the $\ell_2$ normalisation helped a little (44.2), and per-class capacity
-helped only without normalisation (49.1), still below the linear probe (61.0). These are validation numbers, which overstate
-methods with per-class parameters more than the VideoJev scorer (\cref{tab:shift}), so they indicate direction rather than size. The
-hybrid gives each seen behaviour its own direction while keeping the name-based score, and is the best
-frozen-backbone model in every segment on test. Whether the name-based score adds anything beyond a better-trained
-probe remains open, since the hybrid and the probe also differ in loss, schedule and size (\cref{sec:limits}).
-% steps 15-17 (val), 24 (test)
-
-\subsection{Scoring vs.\ generating, zero-shot}
-\label{sec:scoring}
+\paragraph{The starting point: scoring vs.\ generating without training.}
 
 \begin{table}[t]
 \centering
 \small
-\caption{Zero-shot, same frames, prompt and name order (one order). AK: official test, 6,096 clips.
+\caption{Zero-shot, same frames, question and name order (one order). AK: official test, 6,096 clips.
 MammalNet: 666 clips of the availability subset that both models could process. Speed rows: 195 AK clips and 60
 MammalNet clips. Differences: VideoJev minus generative, paired bootstrap 95\% CI.}
 \label{tab:scoring}
@@ -442,29 +462,70 @@ every name, even with shared-prefix branching. Averaging three orders, as in \cr
 language-model cost (about 2 to 2.5\,s per clip in our runs), which removes the speed advantage unless the model is
 trained to be order-robust. % step 25, 30
 On the MammalNet subset the generative model is slightly better (top-1 $-2.7$, interval touching zero; mAP difference
-not significant), and the speed advantage shrinks to 1.07$\times$ because encoding long clips (median 36\,s in our subset)
-dominates. VideoJev also processed 29 clips of more than 168K tokens that the generative path could not fit in
-48\,GB (65.5 top-1 on these; 67.8 on all 695 clips). % step 29
-Per-class AP is unaffected by any fixed per-name offset, so the Animal Kingdom gap reflects how well each model ranks
-clips within a behaviour, not a bias towards frequent names. Why the advantage does not carry over to MammalNet is
-open: the setups differ in label count and wording (12 everyday phrases), in single- vs.\ multi-label targets, which
-suit the baseline's single-answer prompt differently, and in clip length. We therefore claim an advantage only on
-Animal Kingdom's fine-grained multi-label task, against this uncalibrated baseline.
+not significant), and the speed advantage shrinks to 1.07$\times$ because encoding long clips dominates. % step 29
+Why the advantage does not carry over is open: the datasets differ in the number and wording of labels, in single- vs.\
+multi-label targets and in clip length. We therefore claim an advantage only on Animal Kingdom, against this
+uncalibrated baseline.
 
-\subsection{Evaluating on Animal Kingdom}
+
+
+\subsection{Which head works best? (Q1)}
+\label{sec:head}
+A head needs its own parameters for each behaviour. On test, the retrained VideoJev scorer, which has none, is the
+weakest trained model (35.1), below the linear probe (47.8); the gap
+lies in the middle (44.2 vs.\ 53.5) and above all the tail (25.8 vs.\ 42.2), while the head segment is level. The
+frozen states contain the information; the shared scorer in \cref{eq:jev}, which must place every behaviour through
+one projection of its name state, does not extract it as well. A validation ablation points the same way: against a
+randomly initialised VideoJev scorer (40.6 validation \pc{}), widening the projection from 512 to 2,560 dimensions or learning the
+scale changed nothing (40.6, 40.7), removing the $\ell_2$ normalisation helped a little (44.2), and per-class capacity
+helped only without normalisation (49.1), still below the linear probe (61.0). These are validation numbers, which overstate
+methods with per-class parameters more than the VideoJev scorer (\cref{tab:shift}), so they indicate direction rather than size. The
+hybrid gives each seen behaviour its own weights while keeping the name-based score, and is the best
+frozen-backbone model in every segment on test. Whether the name-based score adds anything beyond a better-trained
+probe remains open, since the hybrid and the probe also differ in loss, schedule and size (\cref{sec:limits}).
+% steps 15-17 (val), 24 (test)
+
+\subsection{Can trained heads recognise unseen behaviours? (Q4)}
+\label{sec:openvocab}
+The VideoJev scorer scores a behaviour from its name (\cref{eq:jev}), so after training it could in principle also
+score behaviours it never saw. To test this, we hold out 35 of the 140 behaviours: they appear neither in the training
+prompts nor in the training labels. At evaluation all 140 names are listed, and we report mAP separately for the 105
+seen and the 35 unseen behaviours (\cref{tab:openvocab}).
+
+\begin{table}[t]
+\centering
+\small
+\caption{Open-vocabulary test: per-class mAP on validation, one split with 105 seen and 35 unseen behaviours. The
+training epoch is chosen on the seen behaviours only.}
+\label{tab:openvocab}
+\begin{tabular}{lcc}
+\toprule
+ & Seen (105) & Unseen (35) \\
+\midrule
+Zero-shot (no training) & 23.1 & \textbf{16.3} \\
+VideoJev scorer, retrained & 42.2 & 11.0 \\
+Linear probe & 59.2 & 2.1 \\
+Hybrid & \textbf{61.8} & 16.0 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+Training helps the seen behaviours a lot but not the unseen ones. The linear probe has no weights for an unseen
+behaviour and is at chance. The retrained VideoJev scorer falls from 16.3 to 11.0: its unseen score rises for the first
+one or two epochs and then drops while the seen score keeps rising, so it adapts to the names it is trained on. The
+hybrid keeps almost the zero-shot level (16.0), probably because its linear part takes over most of the fitting to the
+seen behaviours. So our trained models should not yet be used for new behaviours. This is one split on validation data,
+so it indicates a problem rather than measuring its size. % step 18
+
+\subsection{How to evaluate on Animal Kingdom (Q2)}
 \label{sec:pitfalls}
 
 \paragraph{Per-class mAP and micro-AP answer different questions.}
-Every trained model in \cref{tab:main} scores far higher on micro-AP than on \pc{}, because micro-AP weighs
-behaviours by how often they occur and the frequent ones are the easiest to learn. The zero-shot models are the
-exception (micro-AP 3 to 4 points below \pc{}): without training, their scores for different behaviours are not on a
-common scale, which only micro-AP penalises. The two metrics also rank models differently. The retrained VideoJev scorer scores 35.1 \pc{}
-but 66.2 micro-AP, nearly the same micro-AP as the linear probe (65.5) although it is 12.7 points lower per class: it
-handles common behaviours as well as the linear probe but misses rare ones (tail 25.8 vs.\ 42.2). For a practitioner who must
-find rare behaviours, per-class mAP is the right guide and the linear probe is clearly better; for a system that
-applies one threshold to a stream of mostly common behaviours, the two are about equal. The hybrid is best on
-both, and LoRA improves both by a similar amount ($+6.3$ \pc{}, $+6.8$ micro-AP), so the gains we report are not an
-artefact of either metric. We report both and recommend stating which averaging a number uses.
+Micro-AP is far higher than \pc{} for every trained model in \cref{tab:main}, because frequent behaviours count more
+and are easier to learn. The two also rank models differently: the retrained VideoJev scorer matches the linear probe
+on micro-AP (66.2 vs.\ 65.5) but is 12.7 points lower on \pc{}, because it misses rare behaviours. So \pc{} is the
+right guide when rare behaviours matter, and micro-AP when one threshold is applied to mostly common ones. We recommend
+reporting both.
 
 \begin{table}[t]
 \centering
@@ -533,29 +594,18 @@ but caching takes about 11 GPU-hours, inference needs a large GPU, and three-ord
 clip. We report ranking metrics only, not operating points or calibration, and we did not break results down by
 behaviour type or taxon. Order agreement was measured for the zero-shot model only.
 
-\paragraph{Open vocabulary did not survive training.}
-Because \cref{eq:jev} scores names, a trained head could in principle score behaviours it never saw. In a strict test
-(35 behaviours held out of training prompts and labels, all 140 competing at test), unseen-behaviour mAP rose for one
-or two epochs and then fell below zero-shot (VideoJev scorer: 11.0; hybrid: 16.0; zero-shot: 16.3; validation, one split) while
-seen-behaviour mAP kept rising: the scorer overfits the training names. % step 18
-
 \paragraph{Test-time context hurts trained heads.}
-Prepending a learned textual guide of behaviour descriptions (6K to 16K tokens) at test time left zero-shot
-\pc{} unchanged ($+0.8$, not significant) and lowered every trained head by 13 to 18 points on validation: heads
-trained on question-only states do not transfer to states shifted by long context. % step 21
+Adding a long text description of the behaviours (6K to 16K tokens) at test time lowered
+every trained head by 13 to 18 points on validation. % step 21
 
 % ---------------------------------------------------------------- 7 conclusion
 \section{Conclusion}
-With its backbone frozen, a video LLM becomes a strong Animal Kingdom recogniser through a 3.0M-parameter scoring head trained
-in minutes on cached states (51.5 \pc{}), mostly through a linear probe on one hidden state; LoRA raises this to 57.9.
-Zero-shot, VideoJev beats its generative base model on Animal Kingdom and is 1.8$\times$ faster with one name order,
-since it scores every behaviour in one forward pass; on a MammalNet subset it is not more accurate. Averaging over
-name orders recovers accuracy but costs this speed advantage.
-Per-class mAP and micro-AP answer different questions, about rare behaviours and about a deployed system with one
-threshold, and both are worth reporting; absolute numbers from a validation split carved at random from the
-training clips should not be trusted. The next steps are controls that
-attribute the gains (base-model and vision-only features), a per-name or multi-label generative baseline, and field
-footage.
+With its backbone frozen, a video LLM becomes a strong Animal Kingdom recogniser through minimal training: a
+3.0M-parameter scoring head raises \pc{} from 21.6 to 51.5, mostly through a linear probe on one hidden state, and LoRA
+raises it to 57.9. The trained heads do not carry this gain to unseen behaviours. Per-class mAP and micro-AP are both
+worth reporting, and absolute numbers from a random validation split should not be trusted. Next, we want to keep the
+model open to unseen behaviours, and to test whether the trained model transfers to a new domain (such as MammalNet)
+and a new task (temporal grounding).
 
 % ---------------------------------------------------------------- statements
 \section*{Data, Ethics and AI Use}
